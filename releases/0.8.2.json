@@ -1,0 +1,93 @@
+{
+  "status": "published",
+  "version": "0.8.2",
+  "build": 1721,
+  "source_sha": "3d2735ce8d6fd10801c88c68ac2d060c02e5228d",
+  "metadataSHA256": "6640959160cad7097e6c194333ac2beac709f11f41a0f286f2457e4187d0c80b",
+  "publishedOn": "2026-11-29",
+  "changes": [
+    {
+      "type": "improved",
+      "items": {
+        "en": [
+          "Clarified the Hyperliquid missing-account error message across all eleven languages to list likely causes—an incorrectly copied address, an address belonging to another wallet, or an address not yet activated on Hyperliquid mainnet (for example, via a deposit)."
+        ],
+        "zh-Hans": [
+          "优化全部十一语下的 Hyperliquid 账户未找到错误提示，明确列出常见原因：地址复制有误、粘贴了其他钱包地址，或该地址尚未在 Hyperliquid 主网通过入金等方式激活。"
+        ],
+        "zh-Hant": [
+          "改善全部十一語下的 Hyperliquid 帳戶找不到錯誤提示，明確列出常見原因：地址複製有誤、貼上了其他錢包地址，或該地址尚未在 Hyperliquid 主網透過入金等方式啟用。"
+        ],
+        "ko": [
+          "11개 모든 언어에서 Hyperliquid 계정을 찾을 수 없을 때의 오류 메시지를 개선해 주소 복사 오류, 다른 지갑 주소 입력, 또는 입금 등을 통한 Hyperliquid 메인넷 미활성화 등 주요 원인을 명확히 안내합니다."
+        ],
+        "ru": [
+          "Уточнено сообщение об ошибке отсутствующего аккаунта Hyperliquid на всех одиннадцати языках: теперь перечислены вероятные причины — ошибка при копировании адреса, адрес другого кошелька или ещё не активированный в основной сети Hyperliquid аккаунт (например, пополнением)."
+        ],
+        "pt-BR": [
+          "Aprimoramos a mensagem de erro de conta não encontrada da Hyperliquid em todos os onze idiomas para listar as causas mais prováveis: endereço copiado incorretamente, endereço pertencente a outra carteira ou conta ainda não ativada na mainnet da Hyperliquid (por exemplo, por meio de um depósito)."
+        ],
+        "tr": [
+          "On bir dilin tamamında Hyperliquid hesap bulunamadı hata mesajı, olası nedenleri (adresin yanlış kopyalanması, başka bir cüzdana ait olması veya Hyperliquid ana ağında örneğin para yatırma işlemiyle henüz etkinleştirilmemiş olması) açıkça belirtecek şekilde netleştirildi."
+        ],
+        "ja": [
+          "全 11 言語で Hyperliquid のアカウント未検出エラーメッセージを改善し、アドレスのコピーミス、別のウォレットアドレスの入力、または入金などによる Hyperliquid メインネットでの未有効化といった主な原因を明示するようにしました。"
+        ],
+        "de": [
+          "Die Fehlermeldung bei nicht gefundenem Hyperliquid-Konto in allen elf Sprachen präzisiert, sodass nun wahrscheinliche Ursachen genannt werden – eine fehlerhaft kopierte Adresse, eine Adresse einer anderen Wallet oder ein im Hyperliquid-Mainnet noch nicht aktiviertes Konto (z. B. durch eine Einzahlung)."
+        ],
+        "fr": [
+          "Clarification du message d’erreur de compte Hyperliquid introuvable dans les onze langues afin d’indiquer les causes probables : adresse mal copiée, adresse appartenant à un autre portefeuille ou compte pas encore activé sur le réseau principal Hyperliquid (par exemple via un dépôt)."
+        ],
+        "es": [
+          "Se aclaró el mensaje de error de cuenta de Hyperliquid no encontrada en los once idiomas para indicar las causas probables: una dirección mal copiada, una dirección de otra billetera o una cuenta aún no activada en la mainnet de Hyperliquid (por ejemplo, mediante un depósito)."
+        ]
+      }
+    }
+  ],
+  "artifact": {
+    "appName": "PositionBar.app",
+    "bundleIdentifier": "com.positionbar.app",
+    "version": "0.8.2",
+    "build": "1721",
+    "architectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "minimumSystemVersion": "26.0.0",
+    "teamID": "TX6HZR5RB7",
+    "entitlements": {
+      "com.apple.application-identifier": "TX6HZR5RB7.com.positionbar.app",
+      "com.apple.developer.team-identifier": "TX6HZR5RB7",
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.application-groups": [
+        "TX6HZR5RB7.com.positionbar.app.widgets"
+      ],
+      "com.apple.security.network.client": true,
+      "com.apple.security.network.server": true,
+      "com.apple.security.temporary-exception.mach-lookup.global-name": [
+        "com.positionbar.app-spks",
+        "com.positionbar.app-spki"
+      ],
+      "keychain-access-groups": [
+        "TX6HZR5RB7.com.positionbar.app"
+      ]
+    },
+    "developerIDVerified": true,
+    "sparkleEmbedded": true,
+    "sparkleFeedURL": "https://positionbar.com/updates/macos/appcast.xml",
+    "sparklePublicEDKey": "VoAIW8gggrVrGAWdI0Zsvln6tOD9GHXQoHubQ+oG9KM=",
+    "notarizationStatus": "Accepted",
+    "stapled": true,
+    "gatekeeperVerified": true,
+    "name": "PositionBar-0.8.2-1721.dmg",
+    "url": "https://github.com/PositionBar/releases/releases/download/positionbar-0.8.2-1721/PositionBar-0.8.2-1721.dmg",
+    "sha256": "eb905d1ce2465d6f6d0b29c528559557da09bae8ed568ac141fd57544f5536a6",
+    "length": 32125815
+  },
+  "appcast": "https://positionbar.com/updates/macos/appcast.xml",
+  "appcastSHA256": "2ea81a4b53411e61b9d107850cb7c1f53c4cdf2b6bd2a5253a2a7a4a0938b400",
+  "appcastLength": 4065,
+  "tapCommit": "ae875321931ec2226f9b54b95f5126f08ceadf7e",
+  "releaseTarget": "a3d964940f29c685196c48f5a1d976b2232b8dbf"
+}
