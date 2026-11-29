@@ -1,0 +1,4 @@
+PositionBar 0.8.2
+
+Mejoras
+- Se aclaró el mensaje de error de cuenta de Hyperliquid no encontrada en los once idiomas para indicar las causas probables: una dirección mal copiada, una dirección de otra billetera o una cuenta aún no activada en la mainnet de Hyperliquid (por ejemplo, mediante un depósito).

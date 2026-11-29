@@ -1,0 +1,4 @@
+PositionBar 0.8.2
+
+Improved
+- Clarified the Hyperliquid missing-account error message across all eleven languages to list likely causes—an incorrectly copied address, an address belonging to another wallet, or an address not yet activated on Hyperliquid mainnet (for example, via a deposit).

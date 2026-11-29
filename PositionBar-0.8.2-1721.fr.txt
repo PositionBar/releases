@@ -1,0 +1,4 @@
+PositionBar 0.8.2
+
+Améliorations
+- Clarification du message d’erreur de compte Hyperliquid introuvable dans les onze langues afin d’indiquer les causes probables : adresse mal copiée, adresse appartenant à un autre portefeuille ou compte pas encore activé sur le réseau principal Hyperliquid (par exemple via un dépôt).

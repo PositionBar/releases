@@ -1,0 +1,4 @@
+PositionBar 0.8.2
+
+Verbessert
+- Die Fehlermeldung bei nicht gefundenem Hyperliquid-Konto in allen elf Sprachen präzisiert, sodass nun wahrscheinliche Ursachen genannt werden – eine fehlerhaft kopierte Adresse, eine Adresse einer anderen Wallet oder ein im Hyperliquid-Mainnet noch nicht aktiviertes Konto (z. B. durch eine Einzahlung).

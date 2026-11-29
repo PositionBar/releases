@@ -1,0 +1,4 @@
+PositionBar 0.8.2
+
+İyileştirildi
+- On bir dilin tamamında Hyperliquid hesap bulunamadı hata mesajı, olası nedenleri (adresin yanlış kopyalanması, başka bir cüzdana ait olması veya Hyperliquid ana ağında örneğin para yatırma işlemiyle henüz etkinleştirilmemiş olması) açıkça belirtecek şekilde netleştirildi.

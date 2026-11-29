@@ -1,0 +1,4 @@
+PositionBar 0.8.2
+
+Melhorado
+- Aprimoramos a mensagem de erro de conta não encontrada da Hyperliquid em todos os onze idiomas para listar as causas mais prováveis: endereço copiado incorretamente, endereço pertencente a outra carteira ou conta ainda não ativada na mainnet da Hyperliquid (por exemplo, por meio de um depósito).
