@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "version": "0.9.0",
+  "build": 1778,
+  "source_sha": "955be0e275c34e6ed649d0919407a2a0a569595f",
+  "metadataSHA256": "5714da9143c76d6fe1d221ccd03c3697ccecaafd6d5625e2e2820bd0156eae9f",
+  "publishedOn": "2026-11-30",
+  "changes": [
+    {
+      "type": "new",
+      "items": {
+        "en": [
+          "Added a three-step Setup Wizard on macOS and iOS for first-time setup: welcome new installs with grouped read-only onboarding across all 14 supported platforms (including multi-site selection for Binance, OKX, and Bybit), automatically detect and restore iCloud Keychain–synced accounts with duplicate-entry reminders, configure launch at login, automatic updates, and anonymous usage statistics before opening the menu bar panel, and silently skip for existing users on upgrade.",
+          "Added global time zone configuration in Settings and local MCP: choose System default, UTC, or any known IANA time zone with automatic daylight saving handling to unify both the daily P&L midnight boundary and timestamps across the app, charts, and widgets, synced via iCloud Keychain.",
+          "Expanded display currencies to all 31 supported fiat currencies (30 ECB reference currencies plus RUB) with commonly used currencies pinned first, localized name plus ISO code labels, a native menu picker on macOS, and a searchable currency picker on iOS.",
+          "Renamed P&L colors to Up/down colors across all eleven languages and added a Red up, blue down palette alongside Green up, red down and Red up, green down across the app, detail price charts, widgets, iCloud Keychain sync, and local MCP."
+        ],
+        "zh-Hans": [
+          "新增 macOS 与 iOS 端三步首次引导向导（Setup Wizard）：新装引导按分组展示全部 14 个支持平台的只读接入（支持币安、OKX 与 Bybit 多站点选择），自动检测并恢复 iCloud Keychain 同步账户且提供重复副本提醒，在就绪页配置登录时启动、自动更新与匿名使用统计后直接打开菜单栏主面板；老用户升级自动静默跳过。",
+          "新增全局时区设置（同步开放至本机 MCP）：默认「跟随系统」，支持选择 UTC 或全部系统已知 IANA 时区并自动处理夏令时，统一控制当日盈亏零点日切以及全应用、图表与桌面小组件的时间展示，并支持 iCloud Keychain 同步。",
+          "将展示货币扩展至全部 31 种受支持法币（ECB 30 种参考法币及俄罗斯卢布 RUB），常用货币置顶并统一以「本地化名称 (ISO 代码)」展示；macOS 使用原生菜单选择器，iOS 提供可搜索货币选择器。",
+          "将全部十一语中的「盈亏配色」更名为「涨跌颜色」，并在「绿涨红跌」「红涨绿跌」之外新增「红涨蓝跌」配色方案，覆盖主界面、详情走势图、桌面小组件、iCloud Keychain 同步与本机 MCP。"
+        ],
+        "zh-Hant": [
+          "新增 macOS 與 iOS 端三步首次引導精靈（Setup Wizard）：新安裝可依分組檢視全部 14 個支援平台的唯讀接入（含幣安、OKX 與 Bybit 多站點選擇），自動偵測並還原 iCloud Keychain 同步帳戶且提供重複副本提醒，在就緒頁設定登入時啟動、自動更新與匿名使用統計後直接開啟選單列主面板；既有使用者升級時自動靜默略過。",
+          "新增全域時區設定（同步開放至本機 MCP）：預設「跟隨系統」，支援選擇 UTC 或全部系統已知 IANA 時區並自動處理夏令時間，統一控制當日損益零點日切以及全應用程式、圖表與桌面小工具的時間顯示，並支援 iCloud Keychain 同步。",
+          "將顯示貨幣擴展至全部 31 種支援法幣（ECB 30 種參考法幣及俄羅斯盧布 RUB），常用貨幣置頂並統一以「本地化名稱 (ISO 代碼)」顯示；macOS 使用原生選單選擇器，iOS 提供可搜尋貨幣選擇器。",
+          "將全部十一語中的「損益配色」更名為「漲跌顏色」，並在「綠漲紅跌」「紅漲綠跌」之外新增「紅漲藍跌」配色方案，涵蓋主介面、詳情走勢圖、桌面小工具、iCloud Keychain 同步與本機 MCP。"
+        ],
+        "ko": [
+          "macOS 및 iOS에 첫 실행용 3단계 설정 마법사(Setup Wizard)를 추가했습니다. 신규 설치 시 지원되는 14개 플랫폼 전체를 그룹별 읽기 전용 흐름으로 안내하고(Binance, OKX, Bybit 다중 사이트 선택 포함), iCloud 키체인에 동기화된 계좌를 자동 감지·복원하며 중복 항목 알림을 제공합니다. 로그인 시 실행, 자동 업데이트, 익명 사용 통계를 설정한 뒤 메뉴 막대 패널을 바로 열며, 기존 사용자의 업그레이드 시에는 조용히 건너뜁니다.",
+          "설정과 로컬 MCP에 전역 시간대 구성을 추가했습니다. 「시스템 기본값」, UTC 또는 시스템에 등록된 모든 IANA 시간대(서머타임 자동 처리)를 선택해 일일 손익 자정 기준과 앱·차트·위젯 전반의 시간 표시를 일원화할 수 있으며 iCloud 키체인으로 동기화됩니다.",
+          "표시 통화를 지원되는 31개 법정 통화 전체(ECB 기준 통화 30종 및 RUB)로 확대했습니다. 자주 사용하는 통화를 상단에 배치하고 현지화 이름과 ISO 코드를 함께 표시하며, macOS에서는 네이티브 메뉴 선택기를, iOS에서는 검색 가능한 통화 선택기를 제공합니다.",
+          "11개 모든 언어에서 손익 색상 항목을 「등락 색상」으로 변경하고, 「상승 초록색, 하락 빨간색」 및 「상승 빨간색, 하락 초록색」에 더해 「상승 빨간색, 하락 파란색」 구성을 추가해 앱, 상세 가격 차트, 위젯, iCloud 키체인 동기화 및 로컬 MCP 전반에 적용했습니다."
+        ],
+        "ru": [
+          "Добавлен трёхшаговый мастер первоначальной настройки (Setup Wizard) для macOS и iOS: при новой установке он группирует подключение только для чтения для всех 14 поддерживаемых платформ (включая выбор региональной площадки для Binance, OKX и Bybit), автоматически обнаруживает и восстанавливает счета из Связки ключей iCloud с напоминанием о возможных дубликатах, позволяет настроить запуск при входе, автообновления и анонимную статистику использования перед открытием панели строки меню, а при обновлении у существующих пользователей незаметно пропускается.",
+          "Добавлена глобальная настройка часового пояса в Настройках и локальном MCP: выберите «Как в системе», UTC или любой известный часовой пояс IANA с автоматическим учётом летнего времени — единая настройка задаёт полуночную границу дневного P&L и отображение времени в приложении, графиках и виджетах и синхронизируется через Связку ключей iCloud.",
+          "Список валют отображения расширен до всех 31 поддерживаемой фиатной валюты (30 справочных валют ЕЦБ и RUB): популярные валюты закреплены вверху, названия отображаются с ISO-кодом, на macOS используется нативное выпадающее меню, а на iOS — список с поиском.",
+          "Настройка цветов P&L переименована в «Цвета роста и падения» на всех одиннадцати языках, а к существующим схемам добавлена палитра «Рост — красный, падение — синий» для приложения, графиков цен, виджетов, синхронизации iCloud Keychain и локального MCP."
+        ],
+        "pt-BR": [
+          "Adicionamos um Assistente de Configuração em três etapas no macOS e iOS para o primeiro uso: novas instalações contam com integração somente leitura agrupada para todas as 14 plataformas compatíveis (incluindo seleção de site para Binance, OKX e Bybit), detecção e restauração automática de contas sincronizadas pelo Chaves do iCloud com alertas de duplicidade e configuração de iniciar ao fazer login, atualizações automáticas e estatísticas anônimas de uso antes de abrir o painel da barra de menus; usuários existentes pulam a etapa silenciosamente ao atualizar.",
+          "Adicionamos configuração global de fuso horário nos Ajustes e no MCP local: escolha «Padrão do sistema», UTC ou qualquer fuso horário IANA conhecido com ajuste automático de horário de verão para unificar tanto a virada de meia-noite do P&L diário quanto os horários exibidos no app, gráficos e widgets, com sincronização via Chaves do iCloud.",
+          "Expandimos as moedas de exibição para todas as 31 moedas fiduciárias compatíveis (30 moedas de referência do BCE mais RUB), com as mais usadas no topo, rótulos com nome localizado e código ISO, menu nativo no macOS e seletor pesquisável no iOS.",
+          "Renomeamos as cores de P&L para «Cores de alta/baixa» em todos os onze idiomas e adicionamos a paleta «Alta em vermelho, baixa em azul» ao lado das opções existentes no app, gráficos detalhados de preço, widgets, sincronização do Chaves do iCloud e MCP local."
+        ],
+        "tr": [
+          "macOS ve iOS’ta ilk kurulum için üç adımlı Kurulum Sihirbazı eklendi: yeni kurulumlarda desteklenen 14 platformun tamamı için gruplanmış salt okunur bağlantı akışı (Binance, OKX ve Bybit için bölge/site seçimi dâhil) sunar, iCloud Anahtar Zinciri ile eşzamanlanan hesapları otomatik algılayıp yinelenen kayıt hatırlatmasıyla geri yükler ve menü çubuğu panelini açmadan önce girişte başlatma, otomatik güncelleme ve anonim kullanım istatistikleri tercihlerini yapılandırır; mevcut kullanıcılar yükseltmede sessizce atlar.",
+          "Ayarlar ve yerel MCP’ye genel saat dilimi yapılandırması eklendi: günlük kâr/zarar gece yarısı sınırını ve uygulama, grafikler ile araç takımlarındaki tüm zaman damgalarını tek noktadan birleştirmek için «Sistem saptanmışı», UTC veya otomatik yaz saati destekli tüm bilinen IANA saat dilimlerini seçebilir ve iCloud Anahtar Zinciri üzerinden eşzamanlayabilirsiniz.",
+          "Görüntüleme para birimleri desteklenen 31 itibari para biriminin tamamına (30 ECB referans para birimi ve RUB) genişletildi; sık kullanılan para birimleri en üstte sabitlenir, yerelleştirilmiş ad ve ISO koduyla gösterilir, macOS’ta yerel menü seçici ve iOS’ta aranabilir seçici sunulur.",
+          "On bir dilin tamamında kâr/zarar renkleri «Yükseliş/düşüş renkleri» olarak yeniden adlandırıldı ve uygulama, ayrıntı fiyat grafikleri, araç takımları, iCloud Anahtar Zinciri eşzamanlaması ve yerel MCP genelinde «Yükseliş kırmızı, düşüş mavi» renk düzeni eklendi."
+        ],
+        "ja": [
+          "macOS および iOS に初回起動向けの 3 ステップセットアップウィザードを追加しました。新規インストールでは対応する全 14 プラットフォームをグループ別の読み取り専用フローで案内し（Binance、OKX、Bybit の複数サイト選択に対応）、iCloud キーチェーン同期済みアカウントを自動検出・復元して重複時のリマインダーも表示します。ログイン時起動・自動アップデート・匿名使用統計を設定してからメニューバーパネルを開き、既存ユーザーのアップデート時は静かにスキップされます。",
+          "設定およびローカル MCP にグローバルタイムゾーン設定を追加しました。「システムに従う」、UTC、またはサマータイムに自動対応するすべての既知 IANA タイムゾーンを選択でき、当日損益の日次区切りとアプリ・チャート・ウィジェット全体の時刻表示を統一して iCloud キーチェーンで同期します。",
+          "表示通貨を対応する全 31 法定通貨（ECB 基準通貨 30 種および RUB）へ拡大しました。よく使われる通貨を上部に固定し「ローカライズ名 (ISO コード)」形式で表示、macOS ではネイティブメニューピッカー、iOS では検索可能な通貨ピッカーを提供します。",
+          "全 11 言語で損益カラーを「上昇・下落の色」へ名称変更し、既存の配色に加えて「上昇を赤、下落を青」を追加しました。アプリ本体、詳細価格チャート、ウィジェット、iCloud キーチェーン同期、ローカル MCP のすべてに適用されます。"
+        ],
+        "de": [
+          "Dreistufigen Einrichtungsassistenten (Setup Wizard) unter macOS und iOS für die Ersteinrichtung hinzugefügt: Neuinstallationen erhalten eine gruppierte schreibgeschützte Anbindung aller 14 unterstützten Plattformen (inkl. Standortauswahl für Binance, OKX und Bybit), automatische Erkennung und Wiederherstellung über den iCloud-Schlüsselbund synchronisierter Konten mit Duplikathinweis sowie die Konfiguration von Anmeldeobjekt, automatischen Updates und anonymen Nutzungsstatistiken vor dem Öffnen des Menüleisten-Panels; bei Upgrades bestehender Nutzer wird der Assistent lautlos übersprungen.",
+          "Globale Zeitzoneneinstellung in den Einstellungen und im lokalen MCP hinzugefügt: Wählen Sie „Systemstandard“, UTC oder eine beliebige bekannte IANA-Zeitzone mit automatischer Sommerzeitumstellung, um sowohl den Mitternachts-Tageswechsel des Tages-GuV als auch alle Zeitangaben in App, Diagrammen und Widgets einheitlich zu steuern und über den iCloud-Schlüsselbund zu synchronisieren.",
+          "Anzeigewährungen auf alle 31 unterstützten Fiat-Währungen erweitert (30 EZB-Referenzwährungen plus RUB), mit häufig genutzten Währungen ganz oben, lokalisiertem Namen samt ISO-Code, nativem Menü-Auswahlfeld unter macOS und durchsuchbarer Währungsauswahl unter iOS.",
+          "GuV-Farben in allen elf Sprachen in „Farben für Anstieg/Rückgang“ umbenannt und neben den bestehenden Schemata die Palette „Anstieg rot, Rückgang blau“ für App, Detail-Preisdiagramme, Widgets, iCloud-Schlüsselbund-Sync und lokales MCP hinzugefügt."
+        ],
+        "fr": [
+          "Ajout d’un assistant de configuration en trois étapes sur macOS et iOS pour la première utilisation : les nouvelles installations bénéficient d’une connexion groupée en lecture seule pour les 14 plateformes prises en charge (avec sélection du site pour Binance, OKX et Bybit), de la détection et restauration automatiques des comptes synchronisés via le trousseau iCloud avec rappel en cas de doublon, ainsi que du réglage de l’ouverture à la session, des mises à jour automatiques et des statistiques d’utilisation anonymes avant l’ouverture du panneau ; l’assistant est silencieusement ignoré lors d’une mise à niveau.",
+          "Ajout du réglage global de fuseau horaire dans les Réglages et le MCP local : choisissez « Par défaut du système », UTC ou tout fuseau horaire IANA reconnu avec gestion automatique de l’heure d’été pour unifier la bascule de minuit du P&L du jour et l’ensemble des horodatages dans l’app, les graphiques et les widgets, avec synchronisation via le trousseau iCloud.",
+          "Extension des devises d’affichage aux 31 devises fiduciaires prises en charge (30 devises de référence de la BCE plus RUB), avec les devises courantes en tête, un libellé combinant nom localisé et code ISO, un menu natif sur macOS et un sélecteur avec recherche sur iOS.",
+          "Renommage des couleurs de P&L en « Couleurs hausse/baisse » dans les onze langues et ajout de la palette « Hausse en rouge, baisse en bleu » aux côtés des options existantes dans l’app, les graphiques de prix détaillés, les widgets, la synchronisation trousseau iCloud et le MCP local."
+        ],
+        "es": [
+          "Se añadió un asistente de configuración en tres pasos en macOS e iOS para la primera puesta en marcha: las instalaciones nuevas ofrecen incorporación agrupada de solo lectura para las 14 plataformas compatibles (con selección de sitio para Binance, OKX y Bybit), detección y restauración automáticas de cuentas sincronizadas mediante el Llavero de iCloud con avisos de duplicados y configuración de inicio al abrir sesión, actualizaciones automáticas y estadísticas anónimas de uso antes de abrir el panel de la barra de menús; en actualizaciones de usuarios existentes se omite silenciosamente.",
+          "Se añadió la configuración global de zona horaria en Ajustes y en el MCP local: elige «Predeterminado del sistema», UTC o cualquier zona horaria IANA conocida con ajuste automático del horario de verano para unificar tanto el corte de medianoche del P&L diario como las marcas de tiempo en la app, los gráficos y los widgets, sincronizado mediante el Llavero de iCloud.",
+          "Se ampliaron las divisas de visualización a las 31 divisas fiduciarias compatibles (30 divisas de referencia del BCE más RUB), con las más usadas fijadas al principio, etiquetas con nombre localizado y código ISO, selector nativo en menú para macOS y selector con búsqueda en iOS.",
+          "Se renombraron los colores de P&L a «Colores de subida/bajada» en los once idiomas y se añadió la paleta «Subida en rojo, bajada en azul» junto a las opciones existentes en la app, los gráficos de precio detallados, los widgets, la sincronización del Llavero de iCloud y el MCP local."
+        ]
+      }
+    },
+    {
+      "type": "improved",
+      "items": {
+        "en": [
+          "Reorganized macOS Settings General into Basics and Appearance sections with an inline menu bar preview example and cleaner control alignment.",
+          "Upgraded the custom menu bar template editor on macOS with live syntax highlighting, floating autocomplete anchored at { (arrow keys, Tab/Return to insert, Esc to dismiss), real account-name aliases, and unified single-account equity templates—fixing accounts such as OKX and Gate showing — for {<alias>.equity}."
+        ],
+        "zh-Hans": [
+          "重新整理 macOS 设置页「常规」为「常规」与「外观」两个分组，菜单栏显示示例与标题同行展示，控件对齐更清晰。",
+          "升级 macOS 自定义菜单栏模板编辑器：支持实时语法着色、锚定 { 位置的浮动自动补全（支持方向键选择、Tab/回车插入与 Esc 收起）、基于真实账户名生成别名，并统一单账户模板权益口径（修复 OKX、Gate 等账户的 {<alias>.equity} 恒显示 — 的问题）。"
+        ],
+        "zh-Hant": [
+          "重新整理 macOS 設定頁「一般」為「常規」與「外觀」兩個分組，選單列顯示範例與標題同行顯示，控制項對齊更清晰。",
+          "升級 macOS 自訂選單列範本編輯器：支援即時語法著色、錨定 { 位置的浮動自動補全（支援方向鍵選取、Tab／Return 插入與 Esc 收起）、依真實帳戶名稱產生別名，並統一單一帳戶範本權益口徑（修正 OKX、Gate 等帳戶的 {<alias>.equity} 恆顯示 — 的問題）。"
+        ],
+        "ko": [
+          "macOS 설정의 일반 화면을 「기본」과 「모양」 섹션으로 재구성하고 메뉴 막대 표시 예시를 제목과 같은 줄에 배치해 컨트롤 정렬을 정돈했습니다.",
+          "macOS 사용자 지정 메뉴 막대 템플릿 편집기를 업그레이드해 실시간 구문 강조, { 위치에 고정되는 플로팅 자동 완성(방향키 이동, Tab/Return 삽입, Esc 닫기), 실제 계좌 이름 기반 별칭 생성, 그리고 단일 계좌 순자산 템플릿 기준 통일(OKX, Gate 등의 계좌에서 {<alias>.equity}가 —로 표시되던 문제 해결)을 지원합니다."
+        ],
+        "ru": [
+          "Вкладка «Основные» настроек macOS переработана в разделы «Базовые» и «Оформление» с примером строки меню в одну строку с заголовком и более аккуратным выравниванием элементов.",
+          "Обновлён редактор пользовательского шаблона строки меню в macOS: добавлены подсветка синтаксиса в реальном времени, всплывающее автодополнение у символа { (навигация стрелками, вставка по Tab/Return, закрытие по Esc), псевдонимы на основе реальных имён счетов и единый расчёт капитала отдельного счёта — исправлено отображение «—» для {<alias>.equity} на счетах вроде OKX и Gate."
+        ],
+        "pt-BR": [
+          "Reorganizamos os Ajustes Gerais do macOS nas seções «Básico» e «Aparência», com exemplo da barra de menus na mesma linha do título e alinhamento mais limpo dos controles.",
+          "Aprimoramos o editor de modelo personalizado da barra de menus no macOS com realce de sintaxe em tempo real, preenchimento automático flutuante ancorado em { (setas, Tab/Return para inserir e Esc para fechar), aliases baseados no nome real da conta e cálculo unificado de patrimônio por conta — corrigindo contas como OKX e Gate que exibiam — para {<alias>.equity}."
+        ],
+        "tr": [
+          "macOS Ayarlar Genel sekmesi «Temel» ve «Görünüş» bölümlerine ayrıldı; menü çubuğu önizleme örneği başlıkla aynı satıra taşındı ve denetim hizalaması iyileştirildi.",
+          "macOS özel menü çubuğu şablon düzenleyicisi canlı sözdizimi vurgulama, { konumuna sabitlenen kayan otomatik tamamlama (ok tuşları, eklemek için Tab/Return, kapatmak için Esc), gerçek hesap adlarına dayalı takma adlar ve birleşik tek hesap öz varlık hesaplamasıyla yükseltildi; OKX ve Gate gibi hesaplarda {<alias>.equity} değerinin — görünmesi giderildi."
+        ],
+        "ja": [
+          "macOS 設定の「一般」を「基本」と「外観」セクションへ整理し、メニューバー表示のプレビュー例をラベルと同じ行に配置してコントロールの整列を改善しました。",
+          "macOS のカスタムメニューバーテンプレートエディタを強化し、リアルタイムの構文ハイライト、{ 位置に追従するフローティング補完（矢印キー選択・Tab/Return 挿入・Esc で閉じる）、実際の口座名に基づくエイリアス生成、および単一口座純資産の統一計算に対応しました（OKX や Gate などで {<alias>.equity} が — と表示される問題を解消）。"
+        ],
+        "de": [
+          "Den Bereich „Allgemein“ in den macOS-Einstellungen in „Grundlagen“ und „Darstellung“ neu gegliedert, mit Menüleisten-Beispiel direkt in derselben Zeile und saubererer Ausrichtung der Steuerelemente.",
+          "Den Editor für benutzerdefinierte Menüleisten-Vorlagen unter macOS mit Live-Syntaxhervorhebung, direkt an { verankerter schwebender Autovervollständigung (Pfeiltasten, Tab/Return zum Einfügen, Esc zum Schließen), Aliasen aus echten Kontonamen und einheitlicher Einzelkonto-Vermögensberechnung verbessert – damit zeigen Konten wie OKX und Gate nicht mehr — für {<alias>.equity}."
+        ],
+        "fr": [
+          "Réorganisation de l’onglet Général des Réglages macOS en sections « Généralités » et « Apparence », avec aperçu de la barre des menus sur la même ligne que le libellé et alignement plus soigné des contrôles.",
+          "Amélioration de l’éditeur de modèle personnalisé de barre des menus sur macOS avec coloration syntaxique en direct, saisie semi-automatique flottante ancrée à { (flèches, Tab/Entrée pour insérer, Échap pour fermer), alias générés d’après les vrais noms de comptes et calcul unifié du capital par compte — corrigeant l’affichage « — » de {<alias>.equity} sur des comptes comme OKX et Gate."
+        ],
+        "es": [
+          "Se reorganizó la pestaña General de Ajustes en macOS en las secciones «Básicos» y «Aspecto», con el ejemplo de la barra de menús en la misma línea y una alineación más limpia de los controles.",
+          "Se mejoró el editor de plantillas personalizadas de la barra de menús en macOS con resaltado de sintaxis en vivo, autocompletado flotante anclado en { (teclas de flecha, Tab/Retorno para insertar y Esc para cerrar), alias basados en los nombres reales de las cuentas y cálculo unificado del patrimonio individual, corrigiendo que cuentas como OKX o Gate mostraran — en {<alias>.equity}."
+        ]
+      }
+    },
+    {
+      "type": "fixed",
+      "items": {
+        "en": [
+          "Fixed detail-chart fill markers detaching to the bottom of the timeline across providers, chart ranges (1D–1Y), and non-continuous trading sessions by aligning current-bucket detail history and FX sync with bar-close fill coverage.",
+          "Fixed Hyperliquid native perpetual, HyperCore spot, and HYPE staking detail price charts showing no curve or values by sourcing 1D–1Y detail charts from an isolated official candleSnapshot series while keeping valuation, daily P&L, and portfolio history strictly on mark prices, and restored native ROE display on Hyperliquid perpetuals.",
+          "Fixed Hyperliquid rate-limit (HTTP 429) errors when connecting multiple accounts by batching perp DEX metadata via allPerpMetas, sharing an IP weight budget and public market caches across accounts, adapting staggered polling cadence, and removing redundant full-snapshot fetches during account validation."
+        ],
+        "zh-Hans": [
+          "修复各平台、各时间区间（1D–1Y）及非连续交易时段下详情价格走势图中逐笔成交标记“脱线”落底的问题，对齐当前展示桶内的历史行情与汇率同步及 K 线收盘覆盖范围，使成交点准确锚定在价格曲线上。",
+          "修复 Hyperliquid 原生永续、HyperCore 现货与 HYPE 质押详情价格走势图无曲线与数值的问题：改由独立的官方 candleSnapshot 序列提供 1D–1Y 详情走势，同时保持估值、当日盈亏与组合历史严格使用标记价，并恢复 Hyperliquid 原生永续的 ROE 百分比展示。",
+          "修复同时连接多个 Hyperliquid 账户时触发交易所频率限制（HTTP 429）的问题：改用单次 allPerpMetas 批量获取全部永续 DEX 元数据，跨账户共享单 IP 权重预算与公共市场缓存，按活跃账户数自适应错峰轮询，并去除账户校验时的重复全量快照请求。"
+        ],
+        "zh-Hant": [
+          "修正各平台、各時間區間（1D–1Y）及非連續交易時段下詳情價格走勢圖中逐筆成交標記「脫線」落底的問題，對齊目前顯示桶內的歷史行情與匯率同步及 K 線收盤覆蓋範圍，使成交點準確錨定在價格曲線上。",
+          "修正 Hyperliquid 原生永續、HyperCore 現貨與 HYPE 質押詳情價格走勢圖無曲線與數值的問題：改由獨立的官方 candleSnapshot 序列提供 1D–1Y 詳情走勢，同時保持估值、當日損益與組合歷史嚴格使用標記價，並恢復 Hyperliquid 原生永續的 ROE 百分比顯示。",
+          "修正同時連接多個 Hyperliquid 帳戶時觸發交易所頻率限制（HTTP 429）的問題：改用單次 allPerpMetas 批次取得全部永續 DEX 中繼資料，跨帳戶共享單一 IP 權重預算與公共市場快取，依活躍帳戶數自適應錯峰輪詢，並移除帳戶驗證時的重複全量快照請求。"
+        ],
+        "ko": [
+          "현재 표시 구간의 상세 시세·환율 동기화와 봉 마감 기준 체결 범위를 일치시켜 모든 플랫폼, 차트 기간(1D–1Y) 및 비연속 거래 시간대에서 상세 차트의 체결 마커가 가격선에서 벗어나 하단으로 떨어지던 문제를 수정했습니다.",
+          "Hyperliquid 기본 무기한 선물, HyperCore 현물 및 HYPE 스테이킹의 상세 가격 차트에 곡선이나 수치가 표시되지 않던 문제를 수정했습니다. 1D–1Y 상세 차트는 분리된 공식 candleSnapshot 시계열에서 불러오고 평가액·일일 손익·포트폴리오 이력은 기존처럼 마크 가격만 엄격히 사용하며, Hyperliquid 무기한 선물의 네이티브 ROE 표시도 복원했습니다.",
+          "여러 Hyperliquid 계좌를 연결할 때 거래소 요청 빈도 제한(HTTP 429)이 발생하던 문제를 수정했습니다. allPerpMetas 한 번으로 모든 퍼프 DEX 메타데이터를 일괄 조회하고, 계좌 간 IP 가중치 예산과 공개 시장 캐시를 공유하며, 활성 계좌 수에 맞춰 시차 폴링 주기를 조절하고 계좌 검증 시 중복 전체 스냅샷 요청을 제거했습니다."
+        ],
+        "ru": [
+          "Исправлено смещение маркеров сделок к нижней границе графика на детальном графике цены для всех платформ, периодов (1D–1Y) и прерывистых торговых сессий за счёт согласования синхронизации истории и курсов текущего интервала с покрытием закрытых свечей.",
+          "Исправлено отсутствие кривой и значений на детальном графике цены для нативных бессрочных контрактов Hyperliquid, спота HyperCore и стейкинга HYPE: графики 1D–1Y теперь загружаются из отдельной официальной серии candleSnapshot при строгом сохранении оценки, дневного P&L и истории портфеля по цене маркировки, а для бессрочных контрактов Hyperliquid восстановлен нативный ROE.",
+          "Исправлены ошибки ограничения частоты запросов Hyperliquid (HTTP 429) при подключении нескольких счетов: метаданные всех perp DEX теперь запрашиваются пакетом через allPerpMetas, бюджет веса по IP и кеш публичных рынков разделяются между счетами, интервал опроса адаптивно распределяется со сдвигом, а лишний полный снимок при проверке счёта убран."
+        ],
+        "pt-BR": [
+          "Corrigimos o descolamento dos marcadores de execução para a base da linha do tempo nos gráficos detalhados de preço em todas as plataformas, intervalos (1D–1Y) e sessões descontínuas, alinhando a sincronização de histórico e câmbio do período atual com a cobertura de fechamento das barras.",
+          "Corrigimos gráficos detalhados sem curva ou valores em perpétuos nativos da Hyperliquid, spot HyperCore e staking de HYPE, obtendo os gráficos de 1D–1Y de uma série oficial candleSnapshot isolada enquanto avaliação, P&L diário e histórico do portfólio continuam estritamente no preço de marcação, além de restaurar o ROE nativo nos perpétuos da Hyperliquid.",
+          "Corrigimos erros de limite de requisições da Hyperliquid (HTTP 429) ao conectar várias contas, agrupando metadados de perp DEX em uma única chamada allPerpMetas, compartilhando o orçamento de peso por IP e caches públicos de mercado entre contas, adaptando a cadência escalonada de consulta e removendo snapshots completos redundantes na validação da conta."
+        ],
+        "tr": [
+          "Geçerli zaman dilimi aralık geçmişi ve kur eşzamanlamasını mum kapanışı işlem kapsamıyla hizalayarak tüm platformlarda, grafik aralıklarında (1D–1Y) ve kesintili işlem seanslarında ayrıntı fiyat grafiğindeki işlem işaretlerinin eğriden kopup tabana düşmesi düzeltildi.",
+          "Hyperliquid yerel sürekli vadeli sözleşmeleri, HyperCore spot ve HYPE stake ayrıntı fiyat grafiklerinde eğri veya değer görünmemesi düzeltildi: 1D–1Y ayrıntı grafikleri artık ayrı bir resmi candleSnapshot serisinden beslenirken değerleme, günlük kâr/zarar ve portföy geçmişi yalnızca gösterge fiyatını (mark price) kullanmaya devam eder; ayrıca Hyperliquid sürekli sözleşmelerinde yerel ROE gösterimi geri getirildi.",
+          "Birden fazla Hyperliquid hesabı bağlandığında oluşan istek hızı sınırı (HTTP 429) hataları giderildi: tüm perp DEX üst verileri tek allPerpMetas isteğinde toplandı, IP ağırlık bütçesi ve genel piyasa önbellekleri hesaplar arasında paylaşıldı, kademeli yoklama sıklığı etkin hesap sayısına göre uyarlandı ve hesap doğrulamadaki gereksiz tam anlık görüntü istekleri kaldırıldı."
+        ],
+        "ja": [
+          "現在の表示バケット内の詳細履歴・為替同期とバー終値ベースの約定カバレッジを揃えることで、全プラットフォーム・全期間（1D–1Y）・非連続取引時間帯において詳細価格チャートの約定マーカーが曲線から外れて下端へ落ちる問題を修正しました。",
+          "Hyperliquid ネイティブ無期限先物・HyperCore 現物・HYPE ステーキングの詳細価格チャートに曲線や数値が表示されない問題を修正しました。1D–1Y 詳細チャートは独立した公式 candleSnapshot 系列から取得しつつ、評価額・当日損益・ポートフォリオ推移は厳密にマーク価格のみを維持し、Hyperliquid 無期限先物のネイティブ ROE 表示も復元しました。",
+          "複数の Hyperliquid アカウントを接続した際に取引所のレート制限（HTTP 429）が発生する問題を修正しました。allPerpMetas による全 perp DEX メタデータの一括取得、アカウント間での IP ウェイト予算と公開市場キャッシュの共有、アクティブ口座数に応じた時差ポーリング周期の自動調整、および口座検証時の重複スナップショット取得の削減を行いました。"
+        ],
+        "de": [
+          "Behoben, dass sich Ausführungsmarkierungen in Detail-Preisdiagrammen über alle Plattformen, Zeiträume (1D–1Y) und nicht kontinuierliche Handelssitzungen hinweg an den unteren Rand ablösten, indem die Synchronisierung von aktuellem Zeitfenster, Wechselkursen und Bar-Close-Abdeckung angeglichen wurde.",
+          "Behoben, dass Detail-Preisdiagramme für native Hyperliquid-Perpetuals, HyperCore-Spot und HYPE-Staking keine Kurve oder Werte anzeigten: 1D–1Y-Detaildiagramme nutzen nun eine isolierte offizielle candleSnapshot-Reihe, während Bewertung, Tages-GuV und Portfolioverlauf strikt bei Mark-Preisen bleiben; zudem wurde die native ROE-Anzeige für Hyperliquid-Perpetuals wiederhergestellt.",
+          "Hyperliquid-Ratenbegrenzungsfehler (HTTP 429) beim Verbinden mehrerer Konten behoben, indem alle Perp-DEX-Metadaten gebündelt über allPerpMetas abgerufen, IP-Gewichtsbudget und öffentliche Markt-Caches zwischen Konten geteilt, gestaffelte Abfrageintervalle adaptiv angepasst und redundante Vollschnappschüsse bei der Kontoprüfung entfernt wurden."
+        ],
+        "fr": [
+          "Correction du décrochage des marqueurs d’exécution vers le bas du graphique sur les courbes de prix détaillées pour toutes les plateformes, plages (1D–1Y) et séances discontinues, en alignant la synchronisation de l’historique et des taux de change du créneau courant avec la couverture à la clôture des bougies.",
+          "Correction des graphiques détaillés sans courbe ni valeur pour les contrats perpétuels natifs Hyperliquid, le spot HyperCore et le staking HYPE : les graphiques 1D–1Y s’appuient désormais sur une série officielle candleSnapshot isolée tout en gardant strictement la valorisation, le P&L du jour et l’historique du portefeuille sur les prix repères (mark), et l’affichage du ROE natif a été rétabli pour les perpétuels Hyperliquid.",
+          "Correction des erreurs de limite de requêtes Hyperliquid (HTTP 429) lors de la connexion de plusieurs comptes grâce au chargement groupé des métadonnées perp DEX via allPerpMetas, au partage du budget de poids IP et des caches de marché publics entre comptes, à une cadence d’interrogation échelonnée adaptative et à la suppression des instantanés complets redondants lors de la validation d’un compte."
+        ],
+        "es": [
+          "Se corrigió el desacoplamiento de los marcadores de ejecución hacia la base de la línea temporal en los gráficos detallados de precio en todas las plataformas, rangos (1D–1Y) y sesiones discontinuas, alineando la sincronización del historial y los tipos de cambio del intervalo actual con la cobertura al cierre de cada vela.",
+          "Se corrigió que los gráficos detallados de precio para perpetuos nativos de Hyperliquid, spot HyperCore y staking de HYPE no mostraran curva ni valores: ahora los gráficos 1D–1Y usan una serie oficial candleSnapshot aislada mientras la valoración, el P&L diario y el historial de cartera se mantienen estrictamente en precios mark, y se restauró el ROE nativo en los perpetuos de Hyperliquid.",
+          "Se corrigieron los errores de límite de frecuencia de Hyperliquid (HTTP 429) al conectar varias cuentas mediante la carga por lotes de metadatos perp DEX con allPerpMetas, el presupuesto de peso IP y las cachés públicas de mercado compartidas entre cuentas, una cadencia escalonada adaptativa y la eliminación de instantáneas completas redundantes al validar una cuenta."
+        ]
+      }
+    }
+  ],
+  "artifact": {
+    "appName": "PositionBar.app",
+    "bundleIdentifier": "com.positionbar.app",
+    "version": "0.9.0",
+    "build": "1778",
+    "architectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "minimumSystemVersion": "26.0.0",
+    "teamID": "TX6HZR5RB7",
+    "entitlements": {
+      "com.apple.application-identifier": "TX6HZR5RB7.com.positionbar.app",
+      "com.apple.developer.team-identifier": "TX6HZR5RB7",
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.application-groups": [
+        "TX6HZR5RB7.com.positionbar.app.widgets"
+      ],
+      "com.apple.security.network.client": true,
+      "com.apple.security.network.server": true,
+      "com.apple.security.temporary-exception.mach-lookup.global-name": [
+        "com.positionbar.app-spks",
+        "com.positionbar.app-spki"
+      ],
+      "keychain-access-groups": [
+        "TX6HZR5RB7.com.positionbar.app"
+      ]
+    },
+    "developerIDVerified": true,
+    "sparkleEmbedded": true,
+    "sparkleFeedURL": "https://positionbar.com/updates/macos/appcast.xml",
+    "sparklePublicEDKey": "VoAIW8gggrVrGAWdI0Zsvln6tOD9GHXQoHubQ+oG9KM=",
+    "notarizationStatus": "Accepted",
+    "stapled": true,
+    "gatekeeperVerified": true,
+    "name": "PositionBar-0.9.0-1778.dmg",
+    "url": "https://github.com/PositionBar/releases/releases/download/positionbar-0.9.0-1778/PositionBar-0.9.0-1778.dmg",
+    "sha256": "724b6c0ff00b3c3cdbe63001ef3fc5d0e9008d1b62a1983b46c3981d38f746db",
+    "length": 32915832
+  },
+  "appcast": "https://positionbar.com/updates/macos/appcast.xml",
+  "appcastSHA256": "d0cf5db2b1ba72b5f7d5ec9a5651cdbf21d63e0c4d0326e23a957329ddc66c39",
+  "appcastLength": 4076,
+  "tapCommit": "abd95a2edd2b99ddd0fcdb08b668af642a75547f",
+  "releaseTarget": "a3d964940f29c685196c48f5a1d976b2232b8dbf"
+}
