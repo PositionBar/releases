@@ -1,0 +1,16 @@
+PositionBar 0.9.0
+
+Novo
+- Adicionamos um Assistente de Configuração em três etapas no macOS e iOS para o primeiro uso: novas instalações contam com integração somente leitura agrupada para todas as 14 plataformas compatíveis (incluindo seleção de site para Binance, OKX e Bybit), detecção e restauração automática de contas sincronizadas pelo Chaves do iCloud com alertas de duplicidade e configuração de iniciar ao fazer login, atualizações automáticas e estatísticas anônimas de uso antes de abrir o painel da barra de menus; usuários existentes pulam a etapa silenciosamente ao atualizar.
+- Adicionamos configuração global de fuso horário nos Ajustes e no MCP local: escolha «Padrão do sistema», UTC ou qualquer fuso horário IANA conhecido com ajuste automático de horário de verão para unificar tanto a virada de meia-noite do P&L diário quanto os horários exibidos no app, gráficos e widgets, com sincronização via Chaves do iCloud.
+- Expandimos as moedas de exibição para todas as 31 moedas fiduciárias compatíveis (30 moedas de referência do BCE mais RUB), com as mais usadas no topo, rótulos com nome localizado e código ISO, menu nativo no macOS e seletor pesquisável no iOS.
+- Renomeamos as cores de P&L para «Cores de alta/baixa» em todos os onze idiomas e adicionamos a paleta «Alta em vermelho, baixa em azul» ao lado das opções existentes no app, gráficos detalhados de preço, widgets, sincronização do Chaves do iCloud e MCP local.
+
+Melhorado
+- Reorganizamos os Ajustes Gerais do macOS nas seções «Básico» e «Aparência», com exemplo da barra de menus na mesma linha do título e alinhamento mais limpo dos controles.
+- Aprimoramos o editor de modelo personalizado da barra de menus no macOS com realce de sintaxe em tempo real, preenchimento automático flutuante ancorado em { (setas, Tab/Return para inserir e Esc para fechar), aliases baseados no nome real da conta e cálculo unificado de patrimônio por conta — corrigindo contas como OKX e Gate que exibiam — para {<alias>.equity}.
+
+Corrigido
+- Corrigimos o descolamento dos marcadores de execução para a base da linha do tempo nos gráficos detalhados de preço em todas as plataformas, intervalos (1D–1Y) e sessões descontínuas, alinhando a sincronização de histórico e câmbio do período atual com a cobertura de fechamento das barras.
+- Corrigimos gráficos detalhados sem curva ou valores em perpétuos nativos da Hyperliquid, spot HyperCore e staking de HYPE, obtendo os gráficos de 1D–1Y de uma série oficial candleSnapshot isolada enquanto avaliação, P&L diário e histórico do portfólio continuam estritamente no preço de marcação, além de restaurar o ROE nativo nos perpétuos da Hyperliquid.
+- Corrigimos erros de limite de requisições da Hyperliquid (HTTP 429) ao conectar várias contas, agrupando metadados de perp DEX em uma única chamada allPerpMetas, compartilhando o orçamento de peso por IP e caches públicos de mercado entre contas, adaptando a cadência escalonada de consulta e removendo snapshots completos redundantes na validação da conta.

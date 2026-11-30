@@ -1,0 +1,16 @@
+PositionBar 0.9.0
+
+New
+- Added a three-step Setup Wizard on macOS and iOS for first-time setup: welcome new installs with grouped read-only onboarding across all 14 supported platforms (including multi-site selection for Binance, OKX, and Bybit), automatically detect and restore iCloud Keychain–synced accounts with duplicate-entry reminders, configure launch at login, automatic updates, and anonymous usage statistics before opening the menu bar panel, and silently skip for existing users on upgrade.
+- Added global time zone configuration in Settings and local MCP: choose System default, UTC, or any known IANA time zone with automatic daylight saving handling to unify both the daily P&L midnight boundary and timestamps across the app, charts, and widgets, synced via iCloud Keychain.
+- Expanded display currencies to all 31 supported fiat currencies (30 ECB reference currencies plus RUB) with commonly used currencies pinned first, localized name plus ISO code labels, a native menu picker on macOS, and a searchable currency picker on iOS.
+- Renamed P&L colors to Up/down colors across all eleven languages and added a Red up, blue down palette alongside Green up, red down and Red up, green down across the app, detail price charts, widgets, iCloud Keychain sync, and local MCP.
+
+Improved
+- Reorganized macOS Settings General into Basics and Appearance sections with an inline menu bar preview example and cleaner control alignment.
+- Upgraded the custom menu bar template editor on macOS with live syntax highlighting, floating autocomplete anchored at { (arrow keys, Tab/Return to insert, Esc to dismiss), real account-name aliases, and unified single-account equity templates—fixing accounts such as OKX and Gate showing — for {<alias>.equity}.
+
+Fixed
+- Fixed detail-chart fill markers detaching to the bottom of the timeline across providers, chart ranges (1D–1Y), and non-continuous trading sessions by aligning current-bucket detail history and FX sync with bar-close fill coverage.
+- Fixed Hyperliquid native perpetual, HyperCore spot, and HYPE staking detail price charts showing no curve or values by sourcing 1D–1Y detail charts from an isolated official candleSnapshot series while keeping valuation, daily P&L, and portfolio history strictly on mark prices, and restored native ROE display on Hyperliquid perpetuals.
+- Fixed Hyperliquid rate-limit (HTTP 429) errors when connecting multiple accounts by batching perp DEX metadata via allPerpMetas, sharing an IP weight budget and public market caches across accounts, adapting staggered polling cadence, and removing redundant full-snapshot fetches during account validation.

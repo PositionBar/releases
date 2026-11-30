@@ -1,0 +1,16 @@
+PositionBar 0.9.0
+
+Novedades
+- Se añadió un asistente de configuración en tres pasos en macOS e iOS para la primera puesta en marcha: las instalaciones nuevas ofrecen incorporación agrupada de solo lectura para las 14 plataformas compatibles (con selección de sitio para Binance, OKX y Bybit), detección y restauración automáticas de cuentas sincronizadas mediante el Llavero de iCloud con avisos de duplicados y configuración de inicio al abrir sesión, actualizaciones automáticas y estadísticas anónimas de uso antes de abrir el panel de la barra de menús; en actualizaciones de usuarios existentes se omite silenciosamente.
+- Se añadió la configuración global de zona horaria en Ajustes y en el MCP local: elige «Predeterminado del sistema», UTC o cualquier zona horaria IANA conocida con ajuste automático del horario de verano para unificar tanto el corte de medianoche del P&L diario como las marcas de tiempo en la app, los gráficos y los widgets, sincronizado mediante el Llavero de iCloud.
+- Se ampliaron las divisas de visualización a las 31 divisas fiduciarias compatibles (30 divisas de referencia del BCE más RUB), con las más usadas fijadas al principio, etiquetas con nombre localizado y código ISO, selector nativo en menú para macOS y selector con búsqueda en iOS.
+- Se renombraron los colores de P&L a «Colores de subida/bajada» en los once idiomas y se añadió la paleta «Subida en rojo, bajada en azul» junto a las opciones existentes en la app, los gráficos de precio detallados, los widgets, la sincronización del Llavero de iCloud y el MCP local.
+
+Mejoras
+- Se reorganizó la pestaña General de Ajustes en macOS en las secciones «Básicos» y «Aspecto», con el ejemplo de la barra de menús en la misma línea y una alineación más limpia de los controles.
+- Se mejoró el editor de plantillas personalizadas de la barra de menús en macOS con resaltado de sintaxis en vivo, autocompletado flotante anclado en { (teclas de flecha, Tab/Retorno para insertar y Esc para cerrar), alias basados en los nombres reales de las cuentas y cálculo unificado del patrimonio individual, corrigiendo que cuentas como OKX o Gate mostraran — en {<alias>.equity}.
+
+Correcciones
+- Se corrigió el desacoplamiento de los marcadores de ejecución hacia la base de la línea temporal en los gráficos detallados de precio en todas las plataformas, rangos (1D–1Y) y sesiones discontinuas, alineando la sincronización del historial y los tipos de cambio del intervalo actual con la cobertura al cierre de cada vela.
+- Se corrigió que los gráficos detallados de precio para perpetuos nativos de Hyperliquid, spot HyperCore y staking de HYPE no mostraran curva ni valores: ahora los gráficos 1D–1Y usan una serie oficial candleSnapshot aislada mientras la valoración, el P&L diario y el historial de cartera se mantienen estrictamente en precios mark, y se restauró el ROE nativo en los perpetuos de Hyperliquid.
+- Se corrigieron los errores de límite de frecuencia de Hyperliquid (HTTP 429) al conectar varias cuentas mediante la carga por lotes de metadatos perp DEX con allPerpMetas, el presupuesto de peso IP y las cachés públicas de mercado compartidas entre cuentas, una cadencia escalonada adaptativa y la eliminación de instantáneas completas redundantes al validar una cuenta.

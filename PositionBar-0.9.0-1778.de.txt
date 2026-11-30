@@ -1,0 +1,16 @@
+PositionBar 0.9.0
+
+Neu
+- Dreistufigen Einrichtungsassistenten (Setup Wizard) unter macOS und iOS für die Ersteinrichtung hinzugefügt: Neuinstallationen erhalten eine gruppierte schreibgeschützte Anbindung aller 14 unterstützten Plattformen (inkl. Standortauswahl für Binance, OKX und Bybit), automatische Erkennung und Wiederherstellung über den iCloud-Schlüsselbund synchronisierter Konten mit Duplikathinweis sowie die Konfiguration von Anmeldeobjekt, automatischen Updates und anonymen Nutzungsstatistiken vor dem Öffnen des Menüleisten-Panels; bei Upgrades bestehender Nutzer wird der Assistent lautlos übersprungen.
+- Globale Zeitzoneneinstellung in den Einstellungen und im lokalen MCP hinzugefügt: Wählen Sie „Systemstandard“, UTC oder eine beliebige bekannte IANA-Zeitzone mit automatischer Sommerzeitumstellung, um sowohl den Mitternachts-Tageswechsel des Tages-GuV als auch alle Zeitangaben in App, Diagrammen und Widgets einheitlich zu steuern und über den iCloud-Schlüsselbund zu synchronisieren.
+- Anzeigewährungen auf alle 31 unterstützten Fiat-Währungen erweitert (30 EZB-Referenzwährungen plus RUB), mit häufig genutzten Währungen ganz oben, lokalisiertem Namen samt ISO-Code, nativem Menü-Auswahlfeld unter macOS und durchsuchbarer Währungsauswahl unter iOS.
+- GuV-Farben in allen elf Sprachen in „Farben für Anstieg/Rückgang“ umbenannt und neben den bestehenden Schemata die Palette „Anstieg rot, Rückgang blau“ für App, Detail-Preisdiagramme, Widgets, iCloud-Schlüsselbund-Sync und lokales MCP hinzugefügt.
+
+Verbessert
+- Den Bereich „Allgemein“ in den macOS-Einstellungen in „Grundlagen“ und „Darstellung“ neu gegliedert, mit Menüleisten-Beispiel direkt in derselben Zeile und saubererer Ausrichtung der Steuerelemente.
+- Den Editor für benutzerdefinierte Menüleisten-Vorlagen unter macOS mit Live-Syntaxhervorhebung, direkt an { verankerter schwebender Autovervollständigung (Pfeiltasten, Tab/Return zum Einfügen, Esc zum Schließen), Aliasen aus echten Kontonamen und einheitlicher Einzelkonto-Vermögensberechnung verbessert – damit zeigen Konten wie OKX und Gate nicht mehr — für {<alias>.equity}.
+
+Behoben
+- Behoben, dass sich Ausführungsmarkierungen in Detail-Preisdiagrammen über alle Plattformen, Zeiträume (1D–1Y) und nicht kontinuierliche Handelssitzungen hinweg an den unteren Rand ablösten, indem die Synchronisierung von aktuellem Zeitfenster, Wechselkursen und Bar-Close-Abdeckung angeglichen wurde.
+- Behoben, dass Detail-Preisdiagramme für native Hyperliquid-Perpetuals, HyperCore-Spot und HYPE-Staking keine Kurve oder Werte anzeigten: 1D–1Y-Detaildiagramme nutzen nun eine isolierte offizielle candleSnapshot-Reihe, während Bewertung, Tages-GuV und Portfolioverlauf strikt bei Mark-Preisen bleiben; zudem wurde die native ROE-Anzeige für Hyperliquid-Perpetuals wiederhergestellt.
+- Hyperliquid-Ratenbegrenzungsfehler (HTTP 429) beim Verbinden mehrerer Konten behoben, indem alle Perp-DEX-Metadaten gebündelt über allPerpMetas abgerufen, IP-Gewichtsbudget und öffentliche Markt-Caches zwischen Konten geteilt, gestaffelte Abfrageintervalle adaptiv angepasst und redundante Vollschnappschüsse bei der Kontoprüfung entfernt wurden.

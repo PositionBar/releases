@@ -1,0 +1,16 @@
+PositionBar 0.9.0
+
+Yeni
+- macOS ve iOS’ta ilk kurulum için üç adımlı Kurulum Sihirbazı eklendi: yeni kurulumlarda desteklenen 14 platformun tamamı için gruplanmış salt okunur bağlantı akışı (Binance, OKX ve Bybit için bölge/site seçimi dâhil) sunar, iCloud Anahtar Zinciri ile eşzamanlanan hesapları otomatik algılayıp yinelenen kayıt hatırlatmasıyla geri yükler ve menü çubuğu panelini açmadan önce girişte başlatma, otomatik güncelleme ve anonim kullanım istatistikleri tercihlerini yapılandırır; mevcut kullanıcılar yükseltmede sessizce atlar.
+- Ayarlar ve yerel MCP’ye genel saat dilimi yapılandırması eklendi: günlük kâr/zarar gece yarısı sınırını ve uygulama, grafikler ile araç takımlarındaki tüm zaman damgalarını tek noktadan birleştirmek için «Sistem saptanmışı», UTC veya otomatik yaz saati destekli tüm bilinen IANA saat dilimlerini seçebilir ve iCloud Anahtar Zinciri üzerinden eşzamanlayabilirsiniz.
+- Görüntüleme para birimleri desteklenen 31 itibari para biriminin tamamına (30 ECB referans para birimi ve RUB) genişletildi; sık kullanılan para birimleri en üstte sabitlenir, yerelleştirilmiş ad ve ISO koduyla gösterilir, macOS’ta yerel menü seçici ve iOS’ta aranabilir seçici sunulur.
+- On bir dilin tamamında kâr/zarar renkleri «Yükseliş/düşüş renkleri» olarak yeniden adlandırıldı ve uygulama, ayrıntı fiyat grafikleri, araç takımları, iCloud Anahtar Zinciri eşzamanlaması ve yerel MCP genelinde «Yükseliş kırmızı, düşüş mavi» renk düzeni eklendi.
+
+İyileştirildi
+- macOS Ayarlar Genel sekmesi «Temel» ve «Görünüş» bölümlerine ayrıldı; menü çubuğu önizleme örneği başlıkla aynı satıra taşındı ve denetim hizalaması iyileştirildi.
+- macOS özel menü çubuğu şablon düzenleyicisi canlı sözdizimi vurgulama, { konumuna sabitlenen kayan otomatik tamamlama (ok tuşları, eklemek için Tab/Return, kapatmak için Esc), gerçek hesap adlarına dayalı takma adlar ve birleşik tek hesap öz varlık hesaplamasıyla yükseltildi; OKX ve Gate gibi hesaplarda {<alias>.equity} değerinin — görünmesi giderildi.
+
+Düzeltildi
+- Geçerli zaman dilimi aralık geçmişi ve kur eşzamanlamasını mum kapanışı işlem kapsamıyla hizalayarak tüm platformlarda, grafik aralıklarında (1D–1Y) ve kesintili işlem seanslarında ayrıntı fiyat grafiğindeki işlem işaretlerinin eğriden kopup tabana düşmesi düzeltildi.
+- Hyperliquid yerel sürekli vadeli sözleşmeleri, HyperCore spot ve HYPE stake ayrıntı fiyat grafiklerinde eğri veya değer görünmemesi düzeltildi: 1D–1Y ayrıntı grafikleri artık ayrı bir resmi candleSnapshot serisinden beslenirken değerleme, günlük kâr/zarar ve portföy geçmişi yalnızca gösterge fiyatını (mark price) kullanmaya devam eder; ayrıca Hyperliquid sürekli sözleşmelerinde yerel ROE gösterimi geri getirildi.
+- Birden fazla Hyperliquid hesabı bağlandığında oluşan istek hızı sınırı (HTTP 429) hataları giderildi: tüm perp DEX üst verileri tek allPerpMetas isteğinde toplandı, IP ağırlık bütçesi ve genel piyasa önbellekleri hesaplar arasında paylaşıldı, kademeli yoklama sıklığı etkin hesap sayısına göre uyarlandı ve hesap doğrulamadaki gereksiz tam anlık görüntü istekleri kaldırıldı.

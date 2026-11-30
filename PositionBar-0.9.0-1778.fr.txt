@@ -1,0 +1,16 @@
+PositionBar 0.9.0
+
+Nouveautés
+- Ajout d’un assistant de configuration en trois étapes sur macOS et iOS pour la première utilisation : les nouvelles installations bénéficient d’une connexion groupée en lecture seule pour les 14 plateformes prises en charge (avec sélection du site pour Binance, OKX et Bybit), de la détection et restauration automatiques des comptes synchronisés via le trousseau iCloud avec rappel en cas de doublon, ainsi que du réglage de l’ouverture à la session, des mises à jour automatiques et des statistiques d’utilisation anonymes avant l’ouverture du panneau ; l’assistant est silencieusement ignoré lors d’une mise à niveau.
+- Ajout du réglage global de fuseau horaire dans les Réglages et le MCP local : choisissez « Par défaut du système », UTC ou tout fuseau horaire IANA reconnu avec gestion automatique de l’heure d’été pour unifier la bascule de minuit du P&L du jour et l’ensemble des horodatages dans l’app, les graphiques et les widgets, avec synchronisation via le trousseau iCloud.
+- Extension des devises d’affichage aux 31 devises fiduciaires prises en charge (30 devises de référence de la BCE plus RUB), avec les devises courantes en tête, un libellé combinant nom localisé et code ISO, un menu natif sur macOS et un sélecteur avec recherche sur iOS.
+- Renommage des couleurs de P&L en « Couleurs hausse/baisse » dans les onze langues et ajout de la palette « Hausse en rouge, baisse en bleu » aux côtés des options existantes dans l’app, les graphiques de prix détaillés, les widgets, la synchronisation trousseau iCloud et le MCP local.
+
+Améliorations
+- Réorganisation de l’onglet Général des Réglages macOS en sections « Généralités » et « Apparence », avec aperçu de la barre des menus sur la même ligne que le libellé et alignement plus soigné des contrôles.
+- Amélioration de l’éditeur de modèle personnalisé de barre des menus sur macOS avec coloration syntaxique en direct, saisie semi-automatique flottante ancrée à { (flèches, Tab/Entrée pour insérer, Échap pour fermer), alias générés d’après les vrais noms de comptes et calcul unifié du capital par compte — corrigeant l’affichage « — » de {<alias>.equity} sur des comptes comme OKX et Gate.
+
+Corrections
+- Correction du décrochage des marqueurs d’exécution vers le bas du graphique sur les courbes de prix détaillées pour toutes les plateformes, plages (1D–1Y) et séances discontinues, en alignant la synchronisation de l’historique et des taux de change du créneau courant avec la couverture à la clôture des bougies.
+- Correction des graphiques détaillés sans courbe ni valeur pour les contrats perpétuels natifs Hyperliquid, le spot HyperCore et le staking HYPE : les graphiques 1D–1Y s’appuient désormais sur une série officielle candleSnapshot isolée tout en gardant strictement la valorisation, le P&L du jour et l’historique du portefeuille sur les prix repères (mark), et l’affichage du ROE natif a été rétabli pour les perpétuels Hyperliquid.
+- Correction des erreurs de limite de requêtes Hyperliquid (HTTP 429) lors de la connexion de plusieurs comptes grâce au chargement groupé des métadonnées perp DEX via allPerpMetas, au partage du budget de poids IP et des caches de marché publics entre comptes, à une cadence d’interrogation échelonnée adaptative et à la suppression des instantanés complets redondants lors de la validation d’un compte.
