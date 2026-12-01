@@ -1,0 +1,131 @@
+{
+  "status": "published",
+  "version": "0.10.0",
+  "build": 1802,
+  "source_sha": "c79f4deed3927b327cc0a4579b65ade5b17169fa",
+  "metadataSHA256": "6dd59db006129952c579c041f98de21e62d8bedb0558ec43b1247c9296fddf12",
+  "publishedOn": "2026-12-01",
+  "changes": [
+    {
+      "type": "new",
+      "items": {
+        "en": [
+          "Track Web3 wallets in read-only mode across 15 EVM networks, Solana, Sui, TRON, and TON. Connect a browser wallet or paste public addresses to view supported token balances and price history."
+        ],
+        "zh-Hans": [
+          "新增只读 Web3 钱包，覆盖 15 条 EVM 网络及 Solana、Sui、TRON 和 TON。连接浏览器钱包或粘贴公开地址，即可查看受支持代币的余额和价格走势。"
+        ],
+        "zh-Hant": [
+          "新增唯讀 Web3 錢包，涵蓋 15 條 EVM 網路及 Solana、Sui、TRON 和 TON。連接瀏覽器錢包或貼上公開地址，即可查看支援代幣的餘額與價格走勢。"
+        ],
+        "ko": [
+          "15개 EVM 네트워크와 Solana, Sui, TRON, TON에서 Web3 지갑을 읽기 전용으로 추적할 수 있습니다. 브라우저 지갑을 연결하거나 공개 주소를 붙여넣어 지원 토큰의 잔액과 가격 추이를 확인하세요."
+        ],
+        "ru": [
+          "Добавлено отслеживание Web3-кошельков в режиме только чтения в 15 сетях EVM, а также в Solana, Sui, TRON и TON. Подключите кошелёк в браузере или вставьте публичные адреса, чтобы увидеть балансы поддерживаемых токенов и историю цен."
+        ],
+        "pt-BR": [
+          "Acompanhe carteiras Web3 em modo somente leitura em 15 redes EVM, além de Solana, Sui, TRON e TON. Conecte uma carteira do navegador ou cole endereços públicos para ver os saldos dos tokens compatíveis e o histórico de preços."
+        ],
+        "tr": [
+          "Web3 cüzdanlarını 15 EVM ağında ve Solana, Sui, TRON ve TON’da salt okunur olarak takip edin. Desteklenen token’ların bakiyelerini ve fiyat geçmişini görmek için bir tarayıcı cüzdanı bağlayın veya herkese açık adresleri yapıştırın."
+        ],
+        "ja": [
+          "15 の EVM ネットワークおよび Solana、Sui、TRON、TON の Web3 ウォレットを読み取り専用で追跡できるようになりました。ブラウザウォレットを接続するか公開アドレスを貼り付けると、対応トークンの残高と価格推移を確認できます。"
+        ],
+        "de": [
+          "Verfolge Web3-Wallets im Lesemodus in 15 EVM-Netzwerken sowie auf Solana, Sui, TRON und TON. Verbinde eine Browser-Wallet oder füge öffentliche Adressen ein, um Bestände und Kursverläufe unterstützter Token zu sehen."
+        ],
+        "fr": [
+          "Suivez vos portefeuilles Web3 en lecture seule sur 15 réseaux EVM ainsi que sur Solana, Sui, TRON et TON. Connectez un portefeuille de navigateur ou collez des adresses publiques pour consulter les soldes des jetons pris en charge et leur historique de prix."
+        ],
+        "es": [
+          "Sigue carteras Web3 en modo de solo lectura en 15 redes EVM, además de Solana, Sui, TRON y TON. Conecta una cartera del navegador o pega direcciones públicas para ver los saldos de los tokens compatibles y su historial de precios."
+        ]
+      }
+    },
+    {
+      "type": "improved",
+      "items": {
+        "en": [
+          "Groups with many positions now expand and collapse more smoothly, and switching back to Positions is more responsive."
+        ],
+        "zh-Hans": [
+          "展开或折叠仓位较多的账户组更流畅，从统计页切回仓位页也更快。"
+        ],
+        "zh-Hant": [
+          "展開或收合持倉較多的帳戶群組更流暢，從統計頁切回持倉頁也更快。"
+        ],
+        "ko": [
+          "포지션이 많은 계좌 그룹을 더 부드럽게 펼치고 접을 수 있으며, 포지션 화면으로 더 빠르게 돌아갈 수 있습니다."
+        ],
+        "ru": [
+          "Группы с большим числом позиций теперь разворачиваются и сворачиваются плавнее, а переключение обратно на экран позиций происходит быстрее."
+        ],
+        "pt-BR": [
+          "Expandir ou recolher grupos com muitas posições ficou mais fluido, e voltar à tela de posições ficou mais rápido."
+        ],
+        "tr": [
+          "Çok sayıda pozisyon içeren grupları açıp kapatmak daha akıcı, Pozisyonlar ekranına geri dönmek ise daha hızlı."
+        ],
+        "ja": [
+          "ポジションの多いアカウントグループの展開と折りたたみが滑らかになり、ポジション画面に戻る際の応答性も向上しました。"
+        ],
+        "de": [
+          "Gruppen mit vielen Positionen lassen sich flüssiger ein- und ausklappen. Auch der Wechsel zurück zur Positionsansicht reagiert schneller."
+        ],
+        "fr": [
+          "Le dépliage et le repli des groupes comportant de nombreuses positions sont plus fluides, et le retour à l’écran des positions est plus rapide."
+        ],
+        "es": [
+          "Ahora es más fluido desplegar y contraer grupos con muchas posiciones, y volver a la vista de posiciones es más rápido."
+        ]
+      }
+    }
+  ],
+  "artifact": {
+    "appName": "PositionBar.app",
+    "bundleIdentifier": "com.positionbar.app",
+    "version": "0.10.0",
+    "build": "1802",
+    "architectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "minimumSystemVersion": "26.0.0",
+    "teamID": "TX6HZR5RB7",
+    "entitlements": {
+      "com.apple.application-identifier": "TX6HZR5RB7.com.positionbar.app",
+      "com.apple.developer.team-identifier": "TX6HZR5RB7",
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.application-groups": [
+        "TX6HZR5RB7.com.positionbar.app.widgets"
+      ],
+      "com.apple.security.network.client": true,
+      "com.apple.security.network.server": true,
+      "com.apple.security.temporary-exception.mach-lookup.global-name": [
+        "com.positionbar.app-spks",
+        "com.positionbar.app-spki"
+      ],
+      "keychain-access-groups": [
+        "TX6HZR5RB7.com.positionbar.app"
+      ]
+    },
+    "developerIDVerified": true,
+    "sparkleEmbedded": true,
+    "sparkleFeedURL": "https://positionbar.com/updates/macos/appcast.xml",
+    "sparklePublicEDKey": "VoAIW8gggrVrGAWdI0Zsvln6tOD9GHXQoHubQ+oG9KM=",
+    "notarizationStatus": "Accepted",
+    "stapled": true,
+    "gatekeeperVerified": true,
+    "name": "PositionBar-0.10.0-1802.dmg",
+    "url": "https://github.com/PositionBar/releases/releases/download/positionbar-0.10.0-1802/PositionBar-0.10.0-1802.dmg",
+    "sha256": "87ab26ed06b54c51eb79333b85fa31a08e4ddc9f298b10447ac2dad2a0a097ab",
+    "length": 33401208
+  },
+  "appcast": "https://positionbar.com/updates/macos/appcast.xml",
+  "appcastSHA256": "ba6bb6e657d8c8444ba838f5ef9d1a79345aa1497cabd066f917ad1add762568",
+  "appcastLength": 4080,
+  "tapCommit": "b516c4c435cf7fbff95b7606dd5b9142e7fbc79c",
+  "releaseTarget": "a3d964940f29c685196c48f5a1d976b2232b8dbf"
+}
