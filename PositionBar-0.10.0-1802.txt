@@ -1,0 +1,7 @@
+PositionBar 0.10.0
+
+New
+- Track Web3 wallets in read-only mode across 15 EVM networks, Solana, Sui, TRON, and TON. Connect a browser wallet or paste public addresses to view supported token balances and price history.
+
+Improved
+- Groups with many positions now expand and collapse more smoothly, and switching back to Positions is more responsive.

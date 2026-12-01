@@ -1,0 +1,7 @@
+PositionBar 0.10.0
+
+Yeni
+- Web3 cüzdanlarını 15 EVM ağında ve Solana, Sui, TRON ve TON’da salt okunur olarak takip edin. Desteklenen token’ların bakiyelerini ve fiyat geçmişini görmek için bir tarayıcı cüzdanı bağlayın veya herkese açık adresleri yapıştırın.
+
+İyileştirildi
+- Çok sayıda pozisyon içeren grupları açıp kapatmak daha akıcı, Pozisyonlar ekranına geri dönmek ise daha hızlı.

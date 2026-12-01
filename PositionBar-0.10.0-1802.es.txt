@@ -1,0 +1,7 @@
+PositionBar 0.10.0
+
+Novedades
+- Sigue carteras Web3 en modo de solo lectura en 15 redes EVM, además de Solana, Sui, TRON y TON. Conecta una cartera del navegador o pega direcciones públicas para ver los saldos de los tokens compatibles y su historial de precios.
+
+Mejoras
+- Ahora es más fluido desplegar y contraer grupos con muchas posiciones, y volver a la vista de posiciones es más rápido.

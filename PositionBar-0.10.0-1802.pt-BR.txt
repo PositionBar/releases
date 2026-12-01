@@ -1,0 +1,7 @@
+PositionBar 0.10.0
+
+Novo
+- Acompanhe carteiras Web3 em modo somente leitura em 15 redes EVM, além de Solana, Sui, TRON e TON. Conecte uma carteira do navegador ou cole endereços públicos para ver os saldos dos tokens compatíveis e o histórico de preços.
+
+Melhorado
+- Expandir ou recolher grupos com muitas posições ficou mais fluido, e voltar à tela de posições ficou mais rápido.

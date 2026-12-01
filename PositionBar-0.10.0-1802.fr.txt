@@ -1,0 +1,7 @@
+PositionBar 0.10.0
+
+Nouveautés
+- Suivez vos portefeuilles Web3 en lecture seule sur 15 réseaux EVM ainsi que sur Solana, Sui, TRON et TON. Connectez un portefeuille de navigateur ou collez des adresses publiques pour consulter les soldes des jetons pris en charge et leur historique de prix.
+
+Améliorations
+- Le dépliage et le repli des groupes comportant de nombreuses positions sont plus fluides, et le retour à l’écran des positions est plus rapide.

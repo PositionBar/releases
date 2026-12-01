@@ -1,0 +1,7 @@
+PositionBar 0.10.0
+
+Neu
+- Verfolge Web3-Wallets im Lesemodus in 15 EVM-Netzwerken sowie auf Solana, Sui, TRON und TON. Verbinde eine Browser-Wallet oder füge öffentliche Adressen ein, um Bestände und Kursverläufe unterstützter Token zu sehen.
+
+Verbessert
+- Gruppen mit vielen Positionen lassen sich flüssiger ein- und ausklappen. Auch der Wechsel zurück zur Positionsansicht reagiert schneller.
