@@ -1,0 +1,153 @@
+{
+  "status": "published",
+  "version": "0.11.0",
+  "build": 1817,
+  "source_sha": "332e1321df65257cbd61b59ba74c66669dd9d613",
+  "metadataSHA256": "fe1c3e73c5846459b889e060ed45dd82db533e80ea8948b7ff97bd1422d5b90f",
+  "publishedOn": "2026-12-03",
+  "changes": [
+    {
+      "type": "new",
+      "items": {
+        "en": [
+          "Track Predict.fun prediction markets on BNB Chain in read-only mode. Paste your Predict Account address directly with no API key or wallet signing to view prediction positions, probability history, execution fill markers, and your BNB Chain USDT collateral with live index pricing and price history."
+        ],
+        "zh-Hans": [
+          "新增只读 Predict.fun 预测市场（BNB Chain）。直接粘贴 Predict Account 地址即可一步接入，无需 API Key 或钱包签名，查看预测持仓、概率走势、成交点位标注，以及附带实时指数价格与价格走势的 BNB Chain USDT 保证金余额。"
+        ],
+        "zh-Hant": [
+          "新增唯讀 Predict.fun 預測市場（BNB Chain）。直接貼上 Predict Account 地址即可一步接入，無需 API Key 或錢包簽名，查看預測持倉、機率走勢、成交點位標註，以及附帶即時指數價格與價格走勢的 BNB Chain USDT 保證金餘額。"
+        ],
+        "ko": [
+          "BNB Chain의 Predict.fun 예측 시장을 읽기 전용으로 추적할 수 있습니다. API 키나 지갑 서명 없이 Predict Account 주소를 바로 붙여넣어 예측 포지션, 확률 추이, 체결 마커, 그리고 실시간 지수 가격과 가격 추이가 포함된 BNB Chain USDT 담보 잔고를 확인하세요."
+        ],
+        "ru": [
+          "Добавлено отслеживание рынков прогнозов Predict.fun в сети BNB Chain в режиме только чтения. Вставьте адрес Predict Account напрямую без API-ключа и подписи кошелька, чтобы просматривать позиции прогнозов, историю вероятностей, маркеры сделок и залог USDT в BNB Chain с актуальной индексной ценой и историей цен."
+        ],
+        "pt-BR": [
+          "Acompanhe os mercados de previsão da Predict.fun na BNB Chain em modo somente leitura. Cole seu endereço Predict Account diretamente, sem chave de API nem assinatura de carteira, para ver posições de previsão, histórico de probabilidade, marcadores de execução e seu colateral USDT na BNB Chain com cotação de índice em tempo real e histórico de preços."
+        ],
+        "tr": [
+          "BNB Chain üzerindeki Predict.fun tahmin piyasalarını salt okunur olarak takip edin. API anahtarı veya cüzdan imzası gerekmeden Predict Account adresinizi doğrudan yapıştırarak tahmin pozisyonlarını, olasılık geçmişini, işlem işaretlerini ve canlı endeks fiyatı ile fiyat geçmişini içeren BNB Chain USDT teminatınızı görüntüleyin."
+        ],
+        "ja": [
+          "BNB Chain 上の Predict.fun 予測市場を読み取り専用で追跡できるようになりました。API キーやウォレット署名なしで Predict Account アドレスを直接貼り付けるだけで、予測ポジション、確率の推移、約定マーカー、およびリアルタイム指数価格と価格推移を備えた BNB Chain USDT 担保残高を確認できます。"
+        ],
+        "de": [
+          "Verfolge Predict.fun-Prognosemärkte auf BNB Chain im Lesemodus. Füge deine Predict-Account-Adresse direkt ohne API-Schlüssel oder Wallet-Signatur ein, um Prognosepositionen, Wahrscheinlichkeitsverläufe, Ausführungsmarkierungen sowie deine BNB-Chain-USDT-Sicherheiten mit aktuellem Indexkurs und Kursverlauf zu sehen."
+        ],
+        "fr": [
+          "Suivez les marchés de prédiction Predict.fun sur BNB Chain en lecture seule. Collez directement votre adresse Predict Account, sans clé API ni signature de portefeuille, pour consulter vos positions de prédiction, l’historique des probabilités, les marqueurs d’exécution ainsi que votre collatéral USDT sur BNB Chain avec son cours d’indice en direct et son historique de prix."
+        ],
+        "es": [
+          "Sigue los mercados de predicción de Predict.fun en BNB Chain en modo de solo lectura. Pega directamente tu dirección de Predict Account, sin clave API ni firma de cartera, para consultar tus posiciones de predicción, el historial de probabilidades, los marcadores de ejecución y tu colateral USDT en BNB Chain con precio índice en tiempo real e historial de precios."
+        ]
+      }
+    },
+    {
+      "type": "improved",
+      "items": {
+        "en": [
+          "Redesigned the empty-account panel with a cleaner native layout and a direct “Connect account” menu to pick a platform right away, while consistently handling all-disabled and unavailable account states.",
+          "Truncated asset titles in the position list and holding details now smoothly scroll back and forth on hover so you can read the full title in place.",
+          "Standard prediction market holdings now prefix the outcome onto the title (such as “Yes · …”) across the position list, holding details, and widgets, removing the duplicate outcome row in details."
+        ],
+        "zh-Hans": [
+          "重新设计空账户面板，采用更简洁的原生布局并新增直达各平台的「连接账户」菜单，同时统一全部账户已停用与账户不可用状态的展示。",
+          "仓位列表与持仓详情中被截断的长资产标题现可在鼠标悬停时平滑来回滚动，原地即可查看完整名称。",
+          "普通预测持仓现统一在主标题前标注结果选项（如「Yes · …」），覆盖仓位列表、持仓详情与桌面小组件，并移除详情页中重复的结果行。"
+        ],
+        "zh-Hant": [
+          "重新設計空帳戶面板，採用更簡潔的原生版面並新增直達各平台的「連接帳戶」選單，同時統一全部帳戶已停用與帳戶不可用狀態的顯示。",
+          "持倉清單與持倉詳情中被截斷的長資產標題，現可在游標停留時平滑來回捲動，無需切換畫面即可原地查看完整名稱。",
+          "一般預測持倉現統一於主標題前標註結果選項（如「Yes · …」），涵蓋持倉清單、持倉詳情與桌面小工具，並移除詳情頁中重複的結果列。"
+        ],
+        "ko": [
+          "연결된 계정이 없을 때의 패널을 더 간결한 네이티브 레이아웃과 플랫폼을 바로 선택할 수 있는 「계정 연결」 메뉴로 새롭게 구성했으며, 모든 계정이 비활성화되었거나 연결할 수 없는 상태도 일관되게 처리합니다.",
+          "포지션 목록과 보유 자산 상세 화면에서 잘린 긴 자산 제목에 마우스를 올리면 좌우로 부드럽게 스크롤되어 전체 이름을 그 자리에서 확인할 수 있습니다.",
+          "일반 예측 시장 포지션의 제목 앞에 결과(예: 「Yes · …」)를 바로 표시하도록 변경해 포지션 목록, 상세 화면 및 위젯 전반에 적용했으며, 상세 화면의 중복된 결과 행을 제거했습니다."
+        ],
+        "ru": [
+          "Переработан экран панели без подключённых аккаунтов: добавлен более чистый нативный макет и меню «Подключить аккаунт» с прямым выбором платформы, а состояния при отключении всех аккаунтов или недоступности подключения оформлены единообразно.",
+          "Обрезанные длинные названия активов в списке позиций и деталях теперь плавно прокручиваются туда и обратно при наведении курсора, позволяя прочитать полное название на месте.",
+          "Для обычных позиций рынков прогнозов исход теперь указывается в начале заголовка (например, «Yes · …») в списке позиций, деталях и виджетах, а дублирующая строка исхода в деталях убрана."
+        ],
+        "pt-BR": [
+          "Redesenhamos o painel sem contas conectadas com um layout nativo mais limpo e o menu direto «Conectar conta» para escolher a plataforma na hora, tratando de forma consistente quando todas as contas estão desativadas ou indisponíveis.",
+          "Títulos longos de ativos truncados na lista de posições e nos detalhes agora deslizam suavemente para frente e para trás ao passar o cursor, permitindo ler o nome completo no próprio lugar.",
+          "Posições padrão de mercados de previsão agora exibem o resultado no início do título (como «Yes · …») na lista de posições, nos detalhes e nos widgets, removendo a linha duplicada de resultado nos detalhes."
+        ],
+        "tr": [
+          "Bağlı hesap yokken görünen panel, daha sade bir yerel düzen ve platformu doğrudan seçebileceğiniz «Hesap bağla» menüsüyle yenilendi; tüm hesapların devre dışı veya kullanılamaz olduğu durumlar da tutarlı biçimde ele alınıyor.",
+          "Pozisyon listesinde ve varlık ayrıntılarında sığmayıp kesilen uzun varlık adları, imleçle üzerine gelindiğinde iki yöne akıcı biçimde kayarak tam adını yerinde okumanızı sağlar.",
+          "Standart tahmin piyasası pozisyonları artık pozisyon listesi, varlık ayrıntıları ve araç takımlarında sonucu doğrudan başlığın başına («Yes · …» gibi) ekler; ayrıntılardaki yinelenen sonuç satırı kaldırıldı."
+        ],
+        "ja": [
+          "アカウント未接続時のパネルをよりすっきりとしたネイティブレイアウトに刷新し、プラットフォームを直接選べる「アカウントを接続」メニューを追加しました。すべてのアカウントが無効または利用できない状態も一貫して表示されます。",
+          "ポジション一覧や詳細画面で省略された長い資産名にポインタを合わせると、左右に滑らかにスクロールしてその場で全文を確認できるようになりました。",
+          "通常の予測市場ポジションでは、ポジション一覧・詳細画面・ウィジェットのタイトル先頭に結果（「Yes · …」など）を直接表示するようにし、詳細画面の重複する結果行を省きました。"
+        ],
+        "de": [
+          "Das Panel ohne verbundene Konten wurde mit einem klareren nativen Layout und einem direkten Menü „Konto verbinden“ zur sofortigen Plattformauswahl neu gestaltet und behandelt vollständig deaktivierte sowie nicht verfügbare Kontozustände einheitlich.",
+          "Abgeschnittene lange Titel von Vermögenswerten in der Positionsliste und in den Details scrollen beim Darüberfahren nun sanft hin und her, damit der vollständige Name direkt an Ort und Stelle lesbar ist.",
+          "Standard-Prognosemarktpositionen stellen das Ergebnis nun direkt vor den Titel (z. B. „Yes · …“) – einheitlich in Positionsliste, Details und Widgets – und entfernen die doppelte Ergebniszeile in den Details."
+        ],
+        "fr": [
+          "Refonte du panneau sans compte connecté avec une présentation native plus épurée et un menu direct « Connecter un compte » pour choisir immédiatement une plateforme, tout en harmonisant l’affichage lorsque tous les comptes sont désactivés ou indisponibles.",
+          "Les titres d’actifs tronqués dans la liste des positions et les détails défilent désormais en douceur d’avant en arrière au survol afin de lire le nom complet sur place.",
+          "Les positions standards sur les marchés de prédiction préfixent désormais directement le résultat dans le titre (comme « Yes · … ») dans la liste des positions, les détails et les widgets, supprimant ainsi la ligne de résultat redondante dans les détails."
+        ],
+        "es": [
+          "Se rediseñó el panel sin cuentas conectadas con un diseño nativo más limpio y un menú directo «Conectar cuenta» para elegir una plataforma al instante, gestionando de forma coherente los estados con todas las cuentas desactivadas o no disponibles.",
+          "Los títulos largos de activos truncados en la lista de posiciones y en los detalles ahora se desplazan suavemente de un lado a otro al pasar el cursor para leer el nombre completo en el mismo sitio.",
+          "Las posiciones estándar de mercados de predicción ahora anteponen el resultado directamente en el título (como «Yes · …») en la lista de posiciones, los detalles y los widgets, eliminando la fila duplicada de resultado en los detalles."
+        ]
+      }
+    }
+  ],
+  "artifact": {
+    "appName": "PositionBar.app",
+    "bundleIdentifier": "com.positionbar.app",
+    "version": "0.11.0",
+    "build": "1817",
+    "architectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "minimumSystemVersion": "26.0.0",
+    "teamID": "TX6HZR5RB7",
+    "entitlements": {
+      "com.apple.application-identifier": "TX6HZR5RB7.com.positionbar.app",
+      "com.apple.developer.team-identifier": "TX6HZR5RB7",
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.application-groups": [
+        "TX6HZR5RB7.com.positionbar.app.widgets"
+      ],
+      "com.apple.security.network.client": true,
+      "com.apple.security.network.server": true,
+      "com.apple.security.temporary-exception.mach-lookup.global-name": [
+        "com.positionbar.app-spks",
+        "com.positionbar.app-spki"
+      ],
+      "keychain-access-groups": [
+        "TX6HZR5RB7.com.positionbar.app"
+      ]
+    },
+    "developerIDVerified": true,
+    "sparkleEmbedded": true,
+    "sparkleFeedURL": "https://positionbar.com/updates/macos/appcast.xml",
+    "sparklePublicEDKey": "VoAIW8gggrVrGAWdI0Zsvln6tOD9GHXQoHubQ+oG9KM=",
+    "notarizationStatus": "Accepted",
+    "stapled": true,
+    "gatekeeperVerified": true,
+    "name": "PositionBar-0.11.0-1817.dmg",
+    "url": "https://github.com/PositionBar/releases/releases/download/positionbar-0.11.0-1817/PositionBar-0.11.0-1817.dmg",
+    "sha256": "5db47ad33f29e9054c61bed2935733e8f76e009a7b763a629ff2cac62200b927",
+    "length": 33518968
+  },
+  "appcast": "https://positionbar.com/updates/macos/appcast.xml",
+  "appcastSHA256": "64cff834808501c2d8fd39b2b3c672af6304a300d81a517dc4dab1ac7e65616a",
+  "appcastLength": 4088,
+  "tapCommit": "d8c9ea755e4fcee1ac38e99ee382f0e3ac9914ec",
+  "releaseTarget": "a3d964940f29c685196c48f5a1d976b2232b8dbf"
+}
