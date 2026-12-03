@@ -1,0 +1,9 @@
+PositionBar 0.11.0
+
+Novedades
+- Sigue los mercados de predicción de Predict.fun en BNB Chain en modo de solo lectura. Pega directamente tu dirección de Predict Account, sin clave API ni firma de cartera, para consultar tus posiciones de predicción, el historial de probabilidades, los marcadores de ejecución y tu colateral USDT en BNB Chain con precio índice en tiempo real e historial de precios.
+
+Mejoras
+- Se rediseñó el panel sin cuentas conectadas con un diseño nativo más limpio y un menú directo «Conectar cuenta» para elegir una plataforma al instante, gestionando de forma coherente los estados con todas las cuentas desactivadas o no disponibles.
+- Los títulos largos de activos truncados en la lista de posiciones y en los detalles ahora se desplazan suavemente de un lado a otro al pasar el cursor para leer el nombre completo en el mismo sitio.
+- Las posiciones estándar de mercados de predicción ahora anteponen el resultado directamente en el título (como «Yes · …») en la lista de posiciones, los detalles y los widgets, eliminando la fila duplicada de resultado en los detalles.

@@ -1,0 +1,9 @@
+PositionBar 0.11.0
+
+Yeni
+- BNB Chain üzerindeki Predict.fun tahmin piyasalarını salt okunur olarak takip edin. API anahtarı veya cüzdan imzası gerekmeden Predict Account adresinizi doğrudan yapıştırarak tahmin pozisyonlarını, olasılık geçmişini, işlem işaretlerini ve canlı endeks fiyatı ile fiyat geçmişini içeren BNB Chain USDT teminatınızı görüntüleyin.
+
+İyileştirildi
+- Bağlı hesap yokken görünen panel, daha sade bir yerel düzen ve platformu doğrudan seçebileceğiniz «Hesap bağla» menüsüyle yenilendi; tüm hesapların devre dışı veya kullanılamaz olduğu durumlar da tutarlı biçimde ele alınıyor.
+- Pozisyon listesinde ve varlık ayrıntılarında sığmayıp kesilen uzun varlık adları, imleçle üzerine gelindiğinde iki yöne akıcı biçimde kayarak tam adını yerinde okumanızı sağlar.
+- Standart tahmin piyasası pozisyonları artık pozisyon listesi, varlık ayrıntıları ve araç takımlarında sonucu doğrudan başlığın başına («Yes · …» gibi) ekler; ayrıntılardaki yinelenen sonuç satırı kaldırıldı.

@@ -1,0 +1,9 @@
+PositionBar 0.11.0
+
+Neu
+- Verfolge Predict.fun-Prognosemärkte auf BNB Chain im Lesemodus. Füge deine Predict-Account-Adresse direkt ohne API-Schlüssel oder Wallet-Signatur ein, um Prognosepositionen, Wahrscheinlichkeitsverläufe, Ausführungsmarkierungen sowie deine BNB-Chain-USDT-Sicherheiten mit aktuellem Indexkurs und Kursverlauf zu sehen.
+
+Verbessert
+- Das Panel ohne verbundene Konten wurde mit einem klareren nativen Layout und einem direkten Menü „Konto verbinden“ zur sofortigen Plattformauswahl neu gestaltet und behandelt vollständig deaktivierte sowie nicht verfügbare Kontozustände einheitlich.
+- Abgeschnittene lange Titel von Vermögenswerten in der Positionsliste und in den Details scrollen beim Darüberfahren nun sanft hin und her, damit der vollständige Name direkt an Ort und Stelle lesbar ist.
+- Standard-Prognosemarktpositionen stellen das Ergebnis nun direkt vor den Titel (z. B. „Yes · …“) – einheitlich in Positionsliste, Details und Widgets – und entfernen die doppelte Ergebniszeile in den Details.

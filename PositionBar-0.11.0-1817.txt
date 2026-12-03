@@ -1,0 +1,9 @@
+PositionBar 0.11.0
+
+New
+- Track Predict.fun prediction markets on BNB Chain in read-only mode. Paste your Predict Account address directly with no API key or wallet signing to view prediction positions, probability history, execution fill markers, and your BNB Chain USDT collateral with live index pricing and price history.
+
+Improved
+- Redesigned the empty-account panel with a cleaner native layout and a direct “Connect account” menu to pick a platform right away, while consistently handling all-disabled and unavailable account states.
+- Truncated asset titles in the position list and holding details now smoothly scroll back and forth on hover so you can read the full title in place.
+- Standard prediction market holdings now prefix the outcome onto the title (such as “Yes · …”) across the position list, holding details, and widgets, removing the duplicate outcome row in details.
