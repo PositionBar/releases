@@ -1,0 +1,11 @@
+PositionBar 0.11.1
+
+Neu
+- Polymarket-Konten zeigen jetzt über eine einzelne öffentliche RPC-Abfrage schreibgeschützt Polygon-On-Chain-Stablecoin-Sicherheiten (pUSD, USDC und USDT) mit aktueller USD-Indexbewertung und Kursverlauf an – ganz ohne API-Schlüssel oder Wallet-Signatur.
+
+Verbessert
+- Vault-Bestände (wie Hyperliquid Vaults) zeigen im Untertitel der Positionsliste nun nur noch ihren Wert statt einer Platzhaltermenge an – einheitlich mit Strategie- und Copy-Trading-Beständen unter macOS und iOS.
+- Detail-Popover für Bestände unter macOS passen die Höhe des Kennzahlenbereichs auf niedrigeren Bildschirmen nun dynamisch an und blenden überflüssige Bildlaufleisten passend zum Hauptpanel aus.
+
+Behoben
+- Behoben, dass Polymarket-v2-Snapshots bei Positionen mit Bruchteilsanteilen, Combo-Beständen (64-stellige Condition-IDs und RESOLVED_PARTIAL-Legs) sowie directional-Marktmodulen mit einem Fehler für ungültige Daten fehlschlugen.

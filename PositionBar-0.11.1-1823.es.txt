@@ -1,0 +1,11 @@
+PositionBar 0.11.1
+
+Novedades
+- Las cuentas de Polymarket ahora muestran en modo de solo lectura los saldos on-chain de colateral en stablecoins en Polygon (pUSD, USDC y USDT) mediante una única consulta RPC pública, con valoración por índice USD en tiempo real e historial de precios, sin requerir clave API ni firma de cartera.
+
+Mejoras
+- Las posiciones de bóveda (como Hyperliquid Vaults) ahora muestran únicamente su valor en el subtítulo de la lista de posiciones en lugar de una cantidad de relleno, igualando el formato de las posiciones de estrategia y copy trading en macOS e iOS.
+- Los popovers de detalle de posiciones en macOS ahora adaptan dinámicamente la altura de las métricas en pantallas más bajas y ocultan los indicadores redundantes de la barra de desplazamiento para igualar al panel principal.
+
+Correcciones
+- Se corrigió el error de datos no válidos en las instantáneas de Polymarket v2 con posiciones de participaciones fraccionarias, posiciones Combo (condition ID de 64 caracteres y tramos RESOLVED_PARTIAL) y módulos de mercado directional.

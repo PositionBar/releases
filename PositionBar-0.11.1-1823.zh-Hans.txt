@@ -1,0 +1,11 @@
+PositionBar 0.11.1
+
+新增
+- Polymarket 账户现支持通过单次公共只读 RPC 查询展示 Polygon 链上稳定币抵押品余额（pUSD、USDC 与 USDT），并附带实时美元指数估值与价格走势，无需 API Key 或钱包签名。
+
+改进
+- 金库类持仓（如 Hyperliquid Vaults）在仓位列表副标题中现仅展示持仓价值而不再显示占位数量，在 macOS 与 iOS 上与策略和跟单持仓保持一致。
+- macOS 持仓详情弹出窗口现可在较矮屏幕上动态自适应指标区高度，并隐藏多余的滚动条指示器，与主面板保持一致。
+
+修复
+- 修复 Polymarket v2 快照在包含小数份额持仓、Combo 组合持仓（64 字符 condition ID 与 RESOLVED_PARTIAL 腿状态）及 directional 市场模块时报数据无效错误的问题。

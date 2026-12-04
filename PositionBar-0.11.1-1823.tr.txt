@@ -1,0 +1,11 @@
+PositionBar 0.11.1
+
+Yeni
+- Polymarket hesapları artık tek bir herkese açık RPC sorgusuyla Polygon zincir üstü sabit coin teminat bakiyelerini (pUSD, USDC ve USDT) canlı USD endeks değerlemesi ve fiyat geçmişiyle salt okunur olarak gösterir; API anahtarı veya cüzdan imzası gerekmez.
+
+İyileştirildi
+- Kasa varlıkları (Hyperliquid Vaults gibi), macOS ve iOS’ta strateji ve kopya işlem varlıklarıyla tutarlı biçimde pozisyon listesi alt başlığında yer tutucu miktar yerine artık yalnızca değerini gösterir.
+- macOS’taki varlık ayrıntı açılır pencereleri artık daha alçak ekranlarda ölçüm alanının yüksekliğini dinamik olarak uyarlar ve ana panelle uyumlu biçimde gereksiz kaydırma çubuğu göstergelerini gizler.
+
+Düzeltildi
+- Kesirli pay pozisyonları, Combo varlıkları (64 karakterlik condition ID’ler ve RESOLVED_PARTIAL bacakları) ve directional piyasa modüllerinde Polymarket v2 anlık görüntülerinin geçersiz veri hatasıyla başarısız olması düzeltildi.

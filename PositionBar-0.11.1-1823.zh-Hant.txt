@@ -1,0 +1,11 @@
+PositionBar 0.11.1
+
+新增
+- Polymarket 帳戶現支援透過單次公開唯讀 RPC 查詢顯示 Polygon 鏈上穩定幣抵押品餘額（pUSD、USDC 與 USDT），並附帶即時美元指數估值與價格走勢，無需 API Key 或錢包簽名。
+
+改進
+- 金庫類持倉（如 Hyperliquid Vaults）在持倉清單副標題中現僅顯示持倉價值而不再顯示佔位數量，在 macOS 與 iOS 上與策略和跟單持倉保持一致。
+- macOS 持倉詳情彈出視窗現可在較矮螢幕上動態自適應指標區高度，並隱藏多餘的捲動軸指示器，與主面板保持一致。
+
+修正
+- 修正 Polymarket v2 快照在包含小數份額持倉、Combo 組合持倉（64 字元 condition ID 與 RESOLVED_PARTIAL 腿狀態）及 directional 市場模組時回報資料無效錯誤的問題。

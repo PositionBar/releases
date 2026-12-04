@@ -1,0 +1,11 @@
+PositionBar 0.11.1
+
+새로운 기능
+- Polymarket 계좌에서 API 키나 지갑 서명 없이 단일 공개 RPC 조회만으로 Polygon 온체인 스테이블코인 담보 잔고(pUSD, USDC, USDT)를 읽기 전용으로 표시하며, 실시간 USD 지수 평가액과 가격 추이도 함께 제공합니다.
+
+개선
+- 볼트 보유 자산(예: Hyperliquid Vaults)의 포지션 목록 부제목에 임시 수량 대신 평가액만 표시되도록 개선해 macOS와 iOS에서 전략 및 카피 트레이딩 보유 자산과 통일했습니다.
+- macOS 보유 자산 상세 팝오버가 세로 공간이 좁은 화면에서도 지표 영역 높이를 동적으로 조절하고, 메인 패널과 동일하게 불필요한 스크롤바 표시기를 숨깁니다.
+
+수정
+- 소수점 지분 포지션, Combo 보유 자산(64자 condition ID 및 RESOLVED_PARTIAL 레그), directional 마켓 모듈이 포함된 경우 Polymarket v2 스냅샷이 잘못된 데이터 오류로 실패하던 문제를 수정했습니다.

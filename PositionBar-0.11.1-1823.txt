@@ -1,0 +1,11 @@
+PositionBar 0.11.1
+
+New
+- Polymarket accounts now display read-only Polygon on-chain stablecoin collateral balances (pUSD, USDC, and USDT) via a single public RPC query with live USD index valuation and price history, requiring no API key or wallet signing.
+
+Improved
+- Vault holdings (such as Hyperliquid Vaults) now display only their value in the position list subtitle instead of a placeholder quantity, matching strategy and copy-trading holdings on macOS and iOS.
+- Holding detail popovers on macOS now dynamically adapt metrics height on shorter displays and hide redundant scrollbar indicators to match the main panel.
+
+Fixed
+- Fixed Polymarket v2 snapshots failing with an invalid-data error on fractional-share positions, Combo holdings (64-character condition IDs and RESOLVED_PARTIAL legs), and directional market modules.
