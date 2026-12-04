@@ -1,0 +1,180 @@
+{
+  "status": "published",
+  "version": "0.11.1",
+  "build": 1823,
+  "source_sha": "ee86fd630df8dcb06c2951a56ac04eba38b6783a",
+  "metadataSHA256": "a04988f4f1513a41d63d913476a0be75d6eff537f9866ca85d9fa6ba4a99382d",
+  "publishedOn": "2026-12-04",
+  "changes": [
+    {
+      "type": "new",
+      "items": {
+        "en": [
+          "Polymarket accounts now display read-only Polygon on-chain stablecoin collateral balances (pUSD, USDC, and USDT) via a single public RPC query with live USD index valuation and price history, requiring no API key or wallet signing."
+        ],
+        "zh-Hans": [
+          "Polymarket 账户现支持通过单次公共只读 RPC 查询展示 Polygon 链上稳定币抵押品余额（pUSD、USDC 与 USDT），并附带实时美元指数估值与价格走势，无需 API Key 或钱包签名。"
+        ],
+        "zh-Hant": [
+          "Polymarket 帳戶現支援透過單次公開唯讀 RPC 查詢顯示 Polygon 鏈上穩定幣抵押品餘額（pUSD、USDC 與 USDT），並附帶即時美元指數估值與價格走勢，無需 API Key 或錢包簽名。"
+        ],
+        "ko": [
+          "Polymarket 계좌에서 API 키나 지갑 서명 없이 단일 공개 RPC 조회만으로 Polygon 온체인 스테이블코인 담보 잔고(pUSD, USDC, USDT)를 읽기 전용으로 표시하며, 실시간 USD 지수 평가액과 가격 추이도 함께 제공합니다."
+        ],
+        "ru": [
+          "Для аккаунтов Polymarket теперь в режиме только чтения отображаются ончейн-балансы стейблкоин-обеспечения в сети Polygon (pUSD, USDC и USDT) через один публичный RPC-запрос с актуальной индексной оценкой в USD и историей цен — без API-ключа и подписи кошелька."
+        ],
+        "pt-BR": [
+          "Contas Polymarket agora exibem em modo somente leitura os saldos on-chain de colateral em stablecoins na rede Polygon (pUSD, USDC e USDT) por meio de uma única consulta RPC pública, com avaliação por índice USD em tempo real e histórico de preços, sem exigir chave de API nem assinatura de carteira."
+        ],
+        "tr": [
+          "Polymarket hesapları artık tek bir herkese açık RPC sorgusuyla Polygon zincir üstü sabit coin teminat bakiyelerini (pUSD, USDC ve USDT) canlı USD endeks değerlemesi ve fiyat geçmişiyle salt okunur olarak gösterir; API anahtarı veya cüzdan imzası gerekmez."
+        ],
+        "ja": [
+          "Polymarket アカウントで、API キーやウォレット署名なしに単一の公開 RPC クエリを通じて Polygon オンチェーンのステーブルコイン担保残高（pUSD、USDC、USDT）を読み取り専用で表示できるようになり、リアルタイム USD 指数評価額と価格推移にも対応しました。"
+        ],
+        "de": [
+          "Polymarket-Konten zeigen jetzt über eine einzelne öffentliche RPC-Abfrage schreibgeschützt Polygon-On-Chain-Stablecoin-Sicherheiten (pUSD, USDC und USDT) mit aktueller USD-Indexbewertung und Kursverlauf an – ganz ohne API-Schlüssel oder Wallet-Signatur."
+        ],
+        "fr": [
+          "Les comptes Polymarket affichent désormais en lecture seule les soldes de collatéral en stablecoins on-chain sur Polygon (pUSD, USDC et USDT) via une seule requête RPC publique, avec valorisation par indice USD en direct et historique de prix, sans clé API ni signature de portefeuille."
+        ],
+        "es": [
+          "Las cuentas de Polymarket ahora muestran en modo de solo lectura los saldos on-chain de colateral en stablecoins en Polygon (pUSD, USDC y USDT) mediante una única consulta RPC pública, con valoración por índice USD en tiempo real e historial de precios, sin requerir clave API ni firma de cartera."
+        ]
+      }
+    },
+    {
+      "type": "improved",
+      "items": {
+        "en": [
+          "Vault holdings (such as Hyperliquid Vaults) now display only their value in the position list subtitle instead of a placeholder quantity, matching strategy and copy-trading holdings on macOS and iOS.",
+          "Holding detail popovers on macOS now dynamically adapt metrics height on shorter displays and hide redundant scrollbar indicators to match the main panel."
+        ],
+        "zh-Hans": [
+          "金库类持仓（如 Hyperliquid Vaults）在仓位列表副标题中现仅展示持仓价值而不再显示占位数量，在 macOS 与 iOS 上与策略和跟单持仓保持一致。",
+          "macOS 持仓详情弹出窗口现可在较矮屏幕上动态自适应指标区高度，并隐藏多余的滚动条指示器，与主面板保持一致。"
+        ],
+        "zh-Hant": [
+          "金庫類持倉（如 Hyperliquid Vaults）在持倉清單副標題中現僅顯示持倉價值而不再顯示佔位數量，在 macOS 與 iOS 上與策略和跟單持倉保持一致。",
+          "macOS 持倉詳情彈出視窗現可在較矮螢幕上動態自適應指標區高度，並隱藏多餘的捲動軸指示器，與主面板保持一致。"
+        ],
+        "ko": [
+          "볼트 보유 자산(예: Hyperliquid Vaults)의 포지션 목록 부제목에 임시 수량 대신 평가액만 표시되도록 개선해 macOS와 iOS에서 전략 및 카피 트레이딩 보유 자산과 통일했습니다.",
+          "macOS 보유 자산 상세 팝오버가 세로 공간이 좁은 화면에서도 지표 영역 높이를 동적으로 조절하고, 메인 패널과 동일하게 불필요한 스크롤바 표시기를 숨깁니다."
+        ],
+        "ru": [
+          "Для позиций в хранилищах (например, Hyperliquid Vaults) в подзаголовке списка позиций теперь отображается только их стоимость вместо количества-заглушки — единообразно с позициями стратегий и копитрейдинга на macOS и iOS.",
+          "Всплывающие окна деталей позиций в macOS теперь динамически подстраивают высоту блока показателей на экранах с небольшой высотой и скрывают лишние полосы прокрутки, соответствуя основной панели."
+        ],
+        "pt-BR": [
+          "Posições de cofre (como Hyperliquid Vaults) agora exibem apenas o valor no subtítulo da lista de posições em vez de uma quantidade genérica, alinhando-se às posições de estratégia e copy trading no macOS e iOS.",
+          "Os popovers de detalhes de ativos no macOS agora ajustam dinamicamente a altura das métricas em telas mais baixas e ocultam barras de rolagem redundantes para acompanhar o painel principal."
+        ],
+        "tr": [
+          "Kasa varlıkları (Hyperliquid Vaults gibi), macOS ve iOS’ta strateji ve kopya işlem varlıklarıyla tutarlı biçimde pozisyon listesi alt başlığında yer tutucu miktar yerine artık yalnızca değerini gösterir.",
+          "macOS’taki varlık ayrıntı açılır pencereleri artık daha alçak ekranlarda ölçüm alanının yüksekliğini dinamik olarak uyarlar ve ana panelle uyumlu biçimde gereksiz kaydırma çubuğu göstergelerini gizler."
+        ],
+        "ja": [
+          "Vault 持分（Hyperliquid Vaults など）のポジション一覧サブタイトルにダミーの数量ではなく評価額のみを表示するようにし、macOS および iOS で戦略・コピートレード持分と統一しました。",
+          "macOS の保有資産詳細ポップオーバーが縦幅の狭い画面でも指標領域の高さを動的に調整するようになり、メインパネルに合わせて不要なスクロールバー表示も非表示にしました。"
+        ],
+        "de": [
+          "Vault-Bestände (wie Hyperliquid Vaults) zeigen im Untertitel der Positionsliste nun nur noch ihren Wert statt einer Platzhaltermenge an – einheitlich mit Strategie- und Copy-Trading-Beständen unter macOS und iOS.",
+          "Detail-Popover für Bestände unter macOS passen die Höhe des Kennzahlenbereichs auf niedrigeren Bildschirmen nun dynamisch an und blenden überflüssige Bildlaufleisten passend zum Hauptpanel aus."
+        ],
+        "fr": [
+          "Les positions de coffre (comme Hyperliquid Vaults) n’affichent désormais que leur valeur en sous-titre de la liste des positions au lieu d’une quantité fictive, à l’instar des positions de stratégie et de copy trading sur macOS et iOS.",
+          "Les fenêtres contextuelles de détail des positions sur macOS adaptent désormais dynamiquement la hauteur des indicateurs sur les écrans moins hauts et masquent les barres de défilement superflues pour rester cohérentes avec le panneau principal."
+        ],
+        "es": [
+          "Las posiciones de bóveda (como Hyperliquid Vaults) ahora muestran únicamente su valor en el subtítulo de la lista de posiciones en lugar de una cantidad de relleno, igualando el formato de las posiciones de estrategia y copy trading en macOS e iOS.",
+          "Los popovers de detalle de posiciones en macOS ahora adaptan dinámicamente la altura de las métricas en pantallas más bajas y ocultan los indicadores redundantes de la barra de desplazamiento para igualar al panel principal."
+        ]
+      }
+    },
+    {
+      "type": "fixed",
+      "items": {
+        "en": [
+          "Fixed Polymarket v2 snapshots failing with an invalid-data error on fractional-share positions, Combo holdings (64-character condition IDs and RESOLVED_PARTIAL legs), and directional market modules."
+        ],
+        "zh-Hans": [
+          "修复 Polymarket v2 快照在包含小数份额持仓、Combo 组合持仓（64 字符 condition ID 与 RESOLVED_PARTIAL 腿状态）及 directional 市场模块时报数据无效错误的问题。"
+        ],
+        "zh-Hant": [
+          "修正 Polymarket v2 快照在包含小數份額持倉、Combo 組合持倉（64 字元 condition ID 與 RESOLVED_PARTIAL 腿狀態）及 directional 市場模組時回報資料無效錯誤的問題。"
+        ],
+        "ko": [
+          "소수점 지분 포지션, Combo 보유 자산(64자 condition ID 및 RESOLVED_PARTIAL 레그), directional 마켓 모듈이 포함된 경우 Polymarket v2 스냅샷이 잘못된 데이터 오류로 실패하던 문제를 수정했습니다."
+        ],
+        "ru": [
+          "Исправлена ошибка некорректных данных при загрузке снимков Polymarket v2 для позиций с дробным количеством долей, позиций Combo (64-символьные condition ID и ноги со статусом RESOLVED_PARTIAL) и рыночных модулей directional."
+        ],
+        "pt-BR": [
+          "Corrigimos a falha de dados inválidos nos snapshots do Polymarket v2 em posições com frações de cotas, posições Combo (condition IDs de 64 caracteres e pernas RESOLVED_PARTIAL) e módulos de mercado directional."
+        ],
+        "tr": [
+          "Kesirli pay pozisyonları, Combo varlıkları (64 karakterlik condition ID’ler ve RESOLVED_PARTIAL bacakları) ve directional piyasa modüllerinde Polymarket v2 anlık görüntülerinin geçersiz veri hatasıyla başarısız olması düzeltildi."
+        ],
+        "ja": [
+          "端数シェアを含むポジション、Combo 持分（64 文字の condition ID および RESOLVED_PARTIAL レッグ）、および directional マーケットモジュールを含む場合に Polymarket v2 スナップショットが無効データエラーで失敗する問題を修正しました。"
+        ],
+        "de": [
+          "Behoben, dass Polymarket-v2-Snapshots bei Positionen mit Bruchteilsanteilen, Combo-Beständen (64-stellige Condition-IDs und RESOLVED_PARTIAL-Legs) sowie directional-Marktmodulen mit einem Fehler für ungültige Daten fehlschlugen."
+        ],
+        "fr": [
+          "Correction des échecs de chargement d’instantanés Polymarket v2 avec erreur de données invalides sur les positions à parts fractionnaires, les positions Combo (condition ID de 64 caractères et jambes RESOLVED_PARTIAL) ainsi que les modules de marché directional."
+        ],
+        "es": [
+          "Se corrigió el error de datos no válidos en las instantáneas de Polymarket v2 con posiciones de participaciones fraccionarias, posiciones Combo (condition ID de 64 caracteres y tramos RESOLVED_PARTIAL) y módulos de mercado directional."
+        ]
+      }
+    }
+  ],
+  "artifact": {
+    "appName": "PositionBar.app",
+    "bundleIdentifier": "com.positionbar.app",
+    "version": "0.11.1",
+    "build": "1823",
+    "architectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "minimumSystemVersion": "26.0.0",
+    "teamID": "TX6HZR5RB7",
+    "entitlements": {
+      "com.apple.application-identifier": "TX6HZR5RB7.com.positionbar.app",
+      "com.apple.developer.team-identifier": "TX6HZR5RB7",
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.application-groups": [
+        "TX6HZR5RB7.com.positionbar.app.widgets"
+      ],
+      "com.apple.security.network.client": true,
+      "com.apple.security.network.server": true,
+      "com.apple.security.temporary-exception.mach-lookup.global-name": [
+        "com.positionbar.app-spks",
+        "com.positionbar.app-spki"
+      ],
+      "keychain-access-groups": [
+        "TX6HZR5RB7.com.positionbar.app"
+      ]
+    },
+    "developerIDVerified": true,
+    "sparkleEmbedded": true,
+    "sparkleFeedURL": "https://positionbar.com/updates/macos/appcast.xml",
+    "sparklePublicEDKey": "VoAIW8gggrVrGAWdI0Zsvln6tOD9GHXQoHubQ+oG9KM=",
+    "notarizationStatus": "Accepted",
+    "stapled": true,
+    "gatekeeperVerified": true,
+    "name": "PositionBar-0.11.1-1823.dmg",
+    "url": "https://github.com/PositionBar/releases/releases/download/positionbar-0.11.1-1823/PositionBar-0.11.1-1823.dmg",
+    "sha256": "7c5070ceb5a3425db3ad03a253fa62738a1ae109f24900ec3d67bc66512ce256",
+    "length": 33542520
+  },
+  "appcast": "https://positionbar.com/updates/macos/appcast.xml",
+  "appcastSHA256": "25d3b2e3fb3811763937fc58f6361153a573f13238702231c04c4887af358746",
+  "appcastLength": 4086,
+  "tapCommit": "524ef6d4fe5309a08d83c9f09e17025d2916f4f8",
+  "releaseTarget": "a3d964940f29c685196c48f5a1d976b2232b8dbf"
+}
