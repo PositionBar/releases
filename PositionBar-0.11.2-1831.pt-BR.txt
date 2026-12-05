@@ -1,0 +1,12 @@
+PositionBar 0.11.2
+
+Novo
+- Adicionamos um botão de privacidade «Ocultar valores» (ícone de olho) ao lado de Patrimônio total no macOS e iOS, ocultando localmente em cada dispositivo saldos, valores de P&L, valores de posições, dicas dos gráficos, leituras da barra de menus e widgets, mantendo os percentuais visíveis.
+
+Melhorado
+- Os lembretes de atualização no macOS (ponto no ícone de engrenagem e item de menu «Atualização Disponível…») agora permanecem visíveis ao focar janelas, clicar em «Lembrar Mais Tarde» e reiniciar o app, até que você atualize, ignore essa versão ou uma verificação posterior confirme que o app está atualizado.
+- Reduzimos varreduras redundantes do histórico local ao alternar para Estatísticas, acelerando o carregamento dos gráficos.
+
+Corrigido
+- Corrigimos o problema no macOS em que «Buscar Atualizações…» ficava desativado enquanto uma janela de atualização já estava aberta; agora, clicar novamente traz janelas de atualização encobertas, minimizadas ou em outro Space de volta ao Space ativo e ao primeiro plano.
+- Corrigimos o fechamento inesperado do painel não fixado da barra de menus no macOS ao dispensar um popover de detalhes de ativo.

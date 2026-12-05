@@ -1,0 +1,12 @@
+PositionBar 0.11.2
+
+Yeni
+- macOS ve iOS’ta Toplam özkaynak yanında bir gizlilik «Tutarları gizle» göz düğmesi eklendi; her cihazda yerel olarak bakiyeleri, kâr/zarar tutarlarını, varlık değerlerini, grafik ipuçlarını, menü çubuğu değerlerini ve araç takımlarını gizlerken yüzdeleri görünür tutar.
+
+İyileştirildi
+- macOS’taki güncelleme hatırlatmaları (dişli simgesindeki nokta ve «Güncelleme Mevcut…» menü öğesi) artık pencere odak değişikliklerinde, «Daha Sonra Hatırlat» seçildiğinde ve uygulama yeniden başlatıldığında da siz güncelleyene, o sürümü atlayana veya sonraki bir denetim güncel olduğunuzu doğrulayana kadar görünür kalır.
+- İstatistik ekranına geçerken yapılan gereksiz yerel geçmiş taramaları azaltılarak grafiklerin daha hızlı yüklenmesi sağlandı.
+
+Düzeltildi
+- macOS’ta bir güncelleme penceresi zaten açıkken «Güncellemeleri Denetle…» seçeneğinin devre dışı kalması düzeltildi; tekrar tıklandığında diğer pencerelerin altında kalan, simge durumuna küçültülen veya başka bir Space’te bulunan güncelleme penceresi artık etkin Space’e ve öne getirilir.
+- Sabitlenmemiş macOS menü çubuğu panelinin, bir varlık ayrıntı açılır penceresi kapatıldığında beklenmedik şekilde kapanması düzeltildi.

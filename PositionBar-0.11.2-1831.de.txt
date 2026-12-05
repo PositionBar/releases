@@ -1,0 +1,12 @@
+PositionBar 0.11.2
+
+Neu
+- Neben „Gesamtes Eigenkapital“ unter macOS und iOS wurde ein Augen-Schalter zum Datenschutz („Beträge ausblenden“) hinzugefügt, der Guthaben, GuV-Beträge, Bestandswerte, Diagramm-Tooltips, Menüleistenwerte und Widgets lokal auf dem jeweiligen Gerät verbirgt, während Prozentangaben sichtbar bleiben.
+
+Verbessert
+- Update-Hinweise unter macOS (Badge-Punkt am Zahnrad-Symbol und Menüeintrag „Update verfügbar…“) bleiben nun über Fensterfokus, „Später erinnern“ und App-Neustarts hinweg sichtbar, bis du aktualisierst, die Version überspringst oder eine spätere Prüfung bestätigt, dass du auf dem neuesten Stand bist.
+- Redundante lokale Verlaufsscans beim Wechsel zu „Statistik“ wurden reduziert, damit Diagramme schneller laden.
+
+Behoben
+- Behoben, dass „Nach Updates suchen…“ unter macOS deaktiviert wurde, solange bereits ein Update-Fenster geöffnet war; ein erneuter Klick holt verdeckte, minimierte oder auf einem anderen Space liegende Update-Fenster nun in den aktiven Space und in den Vordergrund.
+- Behoben, dass sich das nicht angepinnte macOS-Menüleisten-Panel beim Schließen eines Detail-Popovers für einen Bestand unerwartet ebenfalls schloss.

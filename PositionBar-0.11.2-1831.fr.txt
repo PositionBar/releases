@@ -1,0 +1,12 @@
+PositionBar 0.11.2
+
+Nouveautés
+- Ajout d’un bouton œil de confidentialité « Masquer les montants » à côté de Valeur nette totale sur macOS et iOS, masquant localement sur chaque appareil les soldes, montants de P&L, valeurs des positions, infobulles des graphiques, valeurs de la barre des menus et widgets tout en gardant les pourcentages visibles.
+
+Améliorations
+- Les rappels de mise à jour sur macOS (point sur le bouton d’engrenage et élément de menu « Mise à jour disponible… ») restent désormais visibles après le focus de la fenêtre, un clic sur « Me le rappeler plus tard » et le redémarrage de l’app, jusqu’à ce que vous mettiez à jour, ignoriez cette version ou qu’une vérification ultérieure confirme que vous êtes à jour.
+- Réduction des analyses redondantes de l’historique local lors du passage à Statistiques afin d’accélérer le chargement des graphiques.
+
+Corrections
+- Correction d’un problème sur macOS qui désactivait « Rechercher des mises à jour… » lorsqu’une fenêtre de mise à jour était déjà ouverte ; un nouveau clic ramène désormais au premier plan, dans le Space actif, toute fenêtre de mise à jour masquée, réduite ou située dans un autre Space.
+- Correction de la fermeture inattendue du panneau non épinglé de la barre des menus macOS lors de la fermeture d’une fenêtre contextuelle de détail de position.

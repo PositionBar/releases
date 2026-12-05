@@ -1,0 +1,12 @@
+PositionBar 0.11.2
+
+New
+- Added a privacy "Hide amounts" eye toggle next to Total equity on macOS and iOS, masking balances, P&L amounts, holding values, chart tooltips, menu bar readouts, and widgets locally on each device while keeping percentages visible.
+
+Improved
+- Update reminders on macOS (gear badge dot and "Update Available…" menu item) now stay visible across window focus, "Remind Me Later", and app relaunches until you upgrade, skip that version, or a later check confirms you are up to date.
+- Reduced redundant local history scans when switching to Statistics for faster chart loading.
+
+Fixed
+- Fixed macOS "Check for Updates…" becoming disabled while an update window is already open, and ensured clicking it brings buried, minimized, or off-Space update windows back to the active Space and foreground.
+- Fixed the unpinned macOS menu-bar panel unexpectedly closing when dismissing a holding detail popover.
