@@ -1,0 +1,191 @@
+{
+  "status": "published",
+  "version": "0.11.2",
+  "build": 1831,
+  "source_sha": "dfafd7b47c3ebe83651680c57875a854a8da78aa",
+  "metadataSHA256": "6480f8f931de089bcd432f13c6364aaf282d8e1137944722b7f6f7e77e3f09ed",
+  "publishedOn": "2026-12-05",
+  "changes": [
+    {
+      "type": "new",
+      "items": {
+        "en": [
+          "Added a privacy \"Hide amounts\" eye toggle next to Total equity on macOS and iOS, masking balances, P&L amounts, holding values, chart tooltips, menu bar readouts, and widgets locally on each device while keeping percentages visible."
+        ],
+        "zh-Hans": [
+          "在 macOS 与 iOS 的总资产旁新增隐私「隐藏金额」眼睛开关，可在当前设备本地隐藏余额、盈亏金额、持仓价值、图表悬停提示、菜单栏数值与小组件金额，同时保留百分比显示。"
+        ],
+        "zh-Hant": [
+          "在 macOS 與 iOS 的總資產旁新增隱私「隱藏金額」眼睛開關，可在目前裝置本機隱藏餘額、損益金額、持倉價值、圖表懸停提示、選單列數值與小工具金額，同時保留百分比顯示。"
+        ],
+        "ko": [
+          "macOS와 iOS의 총자산 옆에 개인정보 보호용 「금액 가리기」 눈 모양 토글을 추가해 각 기기에서 로컬로 잔고, 손익 금액, 보유 자산 가치, 차트 툴팁, 메뉴 막대 수치 및 위젯 금액을 가리고 백분율은 계속 표시할 수 있습니다."
+        ],
+        "ru": [
+          "Рядом с показателем «Капитал» на macOS и iOS добавлен переключатель конфиденциальности «Скрыть суммы» в виде глаза: он локально на каждом устройстве скрывает балансы, суммы P&L, стоимость позиций, подсказки графиков, значения в строке меню и виджетах, оставляя проценты видимыми."
+        ],
+        "pt-BR": [
+          "Adicionamos um botão de privacidade «Ocultar valores» (ícone de olho) ao lado de Patrimônio total no macOS e iOS, ocultando localmente em cada dispositivo saldos, valores de P&L, valores de posições, dicas dos gráficos, leituras da barra de menus e widgets, mantendo os percentuais visíveis."
+        ],
+        "tr": [
+          "macOS ve iOS’ta Toplam özkaynak yanında bir gizlilik «Tutarları gizle» göz düğmesi eklendi; her cihazda yerel olarak bakiyeleri, kâr/zarar tutarlarını, varlık değerlerini, grafik ipuçlarını, menü çubuğu değerlerini ve araç takımlarını gizlerken yüzdeleri görünür tutar."
+        ],
+        "ja": [
+          "macOS および iOS の純資産総額の横にプライバシー用の「金額を非表示」目アイコン切替を追加し、パーセンテージを表示したまま各デバイス上でローカルに残高・損益額・保有資産の評価額・チャートのツールチップ・メニューバー数値・ウィジェットの金額を隠せるようになりました。"
+        ],
+        "de": [
+          "Neben „Gesamtes Eigenkapital“ unter macOS und iOS wurde ein Augen-Schalter zum Datenschutz („Beträge ausblenden“) hinzugefügt, der Guthaben, GuV-Beträge, Bestandswerte, Diagramm-Tooltips, Menüleistenwerte und Widgets lokal auf dem jeweiligen Gerät verbirgt, während Prozentangaben sichtbar bleiben."
+        ],
+        "fr": [
+          "Ajout d’un bouton œil de confidentialité « Masquer les montants » à côté de Valeur nette totale sur macOS et iOS, masquant localement sur chaque appareil les soldes, montants de P&L, valeurs des positions, infobulles des graphiques, valeurs de la barre des menus et widgets tout en gardant les pourcentages visibles."
+        ],
+        "es": [
+          "Se añadió un botón de privacidad «Ocultar importes» con icono de ojo junto a Patrimonio total en macOS e iOS, que oculta localmente en cada dispositivo los saldos, importes de P&L, valores de posiciones, descripciones emergentes de gráficos, lecturas de la barra de menús y widgets mientras mantiene visibles los porcentajes."
+        ]
+      }
+    },
+    {
+      "type": "improved",
+      "items": {
+        "en": [
+          "Update reminders on macOS (gear badge dot and \"Update Available…\" menu item) now stay visible across window focus, \"Remind Me Later\", and app relaunches until you upgrade, skip that version, or a later check confirms you are up to date.",
+          "Reduced redundant local history scans when switching to Statistics for faster chart loading."
+        ],
+        "zh-Hans": [
+          "macOS 更新提示（齿轮角标蓝点与「有可用更新…」菜单项）现在在查看更新窗口、点击「稍后提醒」以及重启应用后都会持续保留，直至完成升级、选择跳过该版本或后续检查确认已是最新版本。",
+          "减少切换至「统计」页面时的重复本地历史扫描，加快图表加载速度。"
+        ],
+        "zh-Hant": [
+          "macOS 更新提示（齒輪角標藍點與「有可用的更新…」選單項目）現在在檢視更新視窗、點擊「稍後提醒」以及重新啟動應用程式後都會持續保留，直到完成升級、選擇略過該版本或後續檢查確認已是最新版本。",
+          "減少切換至「統計」頁面時的重複本機歷史掃描，加快圖表載入速度。"
+        ],
+        "ko": [
+          "macOS의 업데이트 알림(톱니바퀴 배지 점과 「사용 가능한 업데이트…」 메뉴 항목)이 이제 업데이트 창을 열거나 「나중에 다시 알림」을 선택하거나 앱을 다시 실행한 뒤에도 업그레이드하거나 해당 버전을 건너뛰거나 이후 확인에서 최신 버전임이 확인될 때까지 계속 유지됩니다.",
+          "「통계」 화면으로 전환할 때 중복되는 로컬 이력 스캔을 줄여 차트 로딩 속도를 높였습니다."
+        ],
+        "ru": [
+          "Напоминания об обновлениях на macOS (индикаторная точка на кнопке шестерёнки и пункт меню «Доступно обновление…») теперь сохраняются при переключении фокуса окна, нажатии «Напомнить позже» и перезапуске приложения — до установки обновления, пропуска этой версии или подтверждения актуальности при следующей проверке.",
+          "Сокращено количество повторных сканирований локальной истории при переходе на вкладку «Статистика» для более быстрой загрузки графиков."
+        ],
+        "pt-BR": [
+          "Os lembretes de atualização no macOS (ponto no ícone de engrenagem e item de menu «Atualização Disponível…») agora permanecem visíveis ao focar janelas, clicar em «Lembrar Mais Tarde» e reiniciar o app, até que você atualize, ignore essa versão ou uma verificação posterior confirme que o app está atualizado.",
+          "Reduzimos varreduras redundantes do histórico local ao alternar para Estatísticas, acelerando o carregamento dos gráficos."
+        ],
+        "tr": [
+          "macOS’taki güncelleme hatırlatmaları (dişli simgesindeki nokta ve «Güncelleme Mevcut…» menü öğesi) artık pencere odak değişikliklerinde, «Daha Sonra Hatırlat» seçildiğinde ve uygulama yeniden başlatıldığında da siz güncelleyene, o sürümü atlayana veya sonraki bir denetim güncel olduğunuzu doğrulayana kadar görünür kalır.",
+          "İstatistik ekranına geçerken yapılan gereksiz yerel geçmiş taramaları azaltılarak grafiklerin daha hızlı yüklenmesi sağlandı."
+        ],
+        "ja": [
+          "macOS のアップデート通知（歯車ボタンのバッジ点と「アップデートが利用可能…」メニュー項目）は、アップデートウィンドウの表示や「後で通知」の選択、アプリの再起動後も維持され、アップグレードするかそのバージョンをスキップする、または次回の確認で最新と判定されるまで表示され続けるようになりました。",
+          "「統計」画面へ切り替える際の重複したローカル履歴スキャンを減らし、チャートの読み込みを高速化しました。"
+        ],
+        "de": [
+          "Update-Hinweise unter macOS (Badge-Punkt am Zahnrad-Symbol und Menüeintrag „Update verfügbar…“) bleiben nun über Fensterfokus, „Später erinnern“ und App-Neustarts hinweg sichtbar, bis du aktualisierst, die Version überspringst oder eine spätere Prüfung bestätigt, dass du auf dem neuesten Stand bist.",
+          "Redundante lokale Verlaufsscans beim Wechsel zu „Statistik“ wurden reduziert, damit Diagramme schneller laden."
+        ],
+        "fr": [
+          "Les rappels de mise à jour sur macOS (point sur le bouton d’engrenage et élément de menu « Mise à jour disponible… ») restent désormais visibles après le focus de la fenêtre, un clic sur « Me le rappeler plus tard » et le redémarrage de l’app, jusqu’à ce que vous mettiez à jour, ignoriez cette version ou qu’une vérification ultérieure confirme que vous êtes à jour.",
+          "Réduction des analyses redondantes de l’historique local lors du passage à Statistiques afin d’accélérer le chargement des graphiques."
+        ],
+        "es": [
+          "Los recordatorios de actualización en macOS (punto en el icono de engranaje y elemento de menú «Actualización disponible…») ahora permanecen visibles tras enfocar la ventana, pulsar «Recordármelo más tarde» y reiniciar la app, hasta que actualices, omitas esa versión o una comprobación posterior confirme que ya estás al día.",
+          "Se redujeron los escaneos redundantes del historial local al cambiar a Estadísticas para acelerar la carga de los gráficos."
+        ]
+      }
+    },
+    {
+      "type": "fixed",
+      "items": {
+        "en": [
+          "Fixed macOS \"Check for Updates…\" becoming disabled while an update window is already open, and ensured clicking it brings buried, minimized, or off-Space update windows back to the active Space and foreground.",
+          "Fixed the unpinned macOS menu-bar panel unexpectedly closing when dismissing a holding detail popover."
+        ],
+        "zh-Hans": [
+          "修复 macOS 更新窗口已打开时「检查更新…」变灰不可用的问题，再次点击现可将遮挡、最小化或位于其他桌面的更新窗口拉回当前桌面并置顶。",
+          "修复未固定的 macOS 菜单栏主面板在关闭持仓详情弹出窗口时意外一同收起的问题。"
+        ],
+        "zh-Hant": [
+          "修正 macOS 更新視窗已開啟時「檢查更新…」變灰停用的問題，再次點擊現可將被遮擋、最小化或位於其他桌面的更新視窗帶回目前桌面並置頂。",
+          "修正未釘選的 macOS 選單列主面板在關閉持倉詳情彈出視窗時意外一同收合的問題。"
+        ],
+        "ko": [
+          "macOS에서 업데이트 창이 이미 열려 있을 때 「업데이트 확인…」 항목이 비활성화되던 문제를 수정하고, 다시 클릭하면 다른 창 뒤에 가려졌거나 최소화되었거나 다른 Space에 있는 업데이트 창을 현재 Space의 전면에 표시하도록 개선했습니다.",
+          "고정되지 않은 macOS 메뉴 막대 패널에서 보유 자산 상세 팝오버를 닫을 때 패널까지 예기치 않게 함께 닫히던 문제를 수정했습니다."
+        ],
+        "ru": [
+          "Исправлена проблема в macOS, из-за которой пункт «Проверить обновления…» становился неактивным при уже открытом окне обновления; повторное нажатие теперь возвращает скрытое за другими окнами, свёрнутое или находящееся в другом Space окно обновления в активный Space на передний план.",
+          "Исправлено неожиданное закрытие незакреплённой панели строки меню macOS при закрытии всплывающего окна деталей позиции."
+        ],
+        "pt-BR": [
+          "Corrigimos o problema no macOS em que «Buscar Atualizações…» ficava desativado enquanto uma janela de atualização já estava aberta; agora, clicar novamente traz janelas de atualização encobertas, minimizadas ou em outro Space de volta ao Space ativo e ao primeiro plano.",
+          "Corrigimos o fechamento inesperado do painel não fixado da barra de menus no macOS ao dispensar um popover de detalhes de ativo."
+        ],
+        "tr": [
+          "macOS’ta bir güncelleme penceresi zaten açıkken «Güncellemeleri Denetle…» seçeneğinin devre dışı kalması düzeltildi; tekrar tıklandığında diğer pencerelerin altında kalan, simge durumuna küçültülen veya başka bir Space’te bulunan güncelleme penceresi artık etkin Space’e ve öne getirilir.",
+          "Sabitlenmemiş macOS menü çubuğu panelinin, bir varlık ayrıntı açılır penceresi kapatıldığında beklenmedik şekilde kapanması düzeltildi."
+        ],
+        "ja": [
+          "macOS でアップデートウィンドウが開いている間に「アップデートを確認…」が無効になる問題を修正し、再度クリックすると他ウィンドウの背後に隠れた、最小化された、または別の Space にあるアップデートウィンドウを現在の Space の前面へ呼び戻すようにしました。",
+          "固定していない macOS のメニューバーパネルで保有資産詳細ポップオーバーを閉じた際、パネル本体まで意図せず閉じてしまう問題を修正しました。"
+        ],
+        "de": [
+          "Behoben, dass „Nach Updates suchen…“ unter macOS deaktiviert wurde, solange bereits ein Update-Fenster geöffnet war; ein erneuter Klick holt verdeckte, minimierte oder auf einem anderen Space liegende Update-Fenster nun in den aktiven Space und in den Vordergrund.",
+          "Behoben, dass sich das nicht angepinnte macOS-Menüleisten-Panel beim Schließen eines Detail-Popovers für einen Bestand unerwartet ebenfalls schloss."
+        ],
+        "fr": [
+          "Correction d’un problème sur macOS qui désactivait « Rechercher des mises à jour… » lorsqu’une fenêtre de mise à jour était déjà ouverte ; un nouveau clic ramène désormais au premier plan, dans le Space actif, toute fenêtre de mise à jour masquée, réduite ou située dans un autre Space.",
+          "Correction de la fermeture inattendue du panneau non épinglé de la barre des menus macOS lors de la fermeture d’une fenêtre contextuelle de détail de position."
+        ],
+        "es": [
+          "Se corrigió que «Buscar actualizaciones…» en macOS quedara deshabilitado cuando ya había una ventana de actualización abierta, asegurando que al pulsarlo de nuevo traiga al Space activo y al primer plano las ventanas de actualización ocultas detrás de otras, minimizadas o en otro Space.",
+          "Se corrigió el cierre inesperado del panel no fijado de la barra de menús en macOS al cerrar un popover de detalle de posición."
+        ]
+      }
+    }
+  ],
+  "artifact": {
+    "appName": "PositionBar.app",
+    "bundleIdentifier": "com.positionbar.app",
+    "version": "0.11.2",
+    "build": "1831",
+    "architectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "minimumSystemVersion": "26.0.0",
+    "teamID": "TX6HZR5RB7",
+    "entitlements": {
+      "com.apple.application-identifier": "TX6HZR5RB7.com.positionbar.app",
+      "com.apple.developer.team-identifier": "TX6HZR5RB7",
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.application-groups": [
+        "TX6HZR5RB7.com.positionbar.app.widgets"
+      ],
+      "com.apple.security.network.client": true,
+      "com.apple.security.network.server": true,
+      "com.apple.security.temporary-exception.mach-lookup.global-name": [
+        "com.positionbar.app-spks",
+        "com.positionbar.app-spki"
+      ],
+      "keychain-access-groups": [
+        "TX6HZR5RB7.com.positionbar.app"
+      ]
+    },
+    "developerIDVerified": true,
+    "sparkleEmbedded": true,
+    "sparkleFeedURL": "https://positionbar.com/updates/macos/appcast.xml",
+    "sparklePublicEDKey": "VoAIW8gggrVrGAWdI0Zsvln6tOD9GHXQoHubQ+oG9KM=",
+    "notarizationStatus": "Accepted",
+    "stapled": true,
+    "gatekeeperVerified": true,
+    "name": "PositionBar-0.11.2-1831.dmg",
+    "url": "https://github.com/PositionBar/releases/releases/download/positionbar-0.11.2-1831/PositionBar-0.11.2-1831.dmg",
+    "sha256": "3f88de58eaeec2256d18eab08fdb55a1351b4e6d2d31b579cb2edd0d336a5801",
+    "length": 33630584
+  },
+  "appcast": "https://positionbar.com/updates/macos/appcast.xml",
+  "appcastSHA256": "7b5166306c86fb262185ab438992ef4889cc5f07254dcfc126e05c84dec6f791",
+  "appcastLength": 4088,
+  "tapCommit": "3bbe3fb3c1c75cc1a15e7e4c95bde120c0327ec2",
+  "releaseTarget": "a3d964940f29c685196c48f5a1d976b2232b8dbf"
+}
