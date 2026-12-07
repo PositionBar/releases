@@ -1,0 +1,5 @@
+PositionBar 0.11.3
+
+İyileştirildi
+- macOS ve iOS’taki portföy varlık listesi satırları; görüntüleme para birimindeki varlık değerini ve işaretli para birimi kâr/zarar tutarlarını öne çıkaracak (getiri yüzdeleri varlık ayrıntılarında kalacak), alt başlıklarda birimleri açıkça belirtilmiş miktarları gösterecek, liste aralıklarını sıkılaştıracak ve sistem metin boyutuyla ölçeklenen yerel anlamsal metin stillerini kullanacak şekilde yeniden tasarlandı.
+- Seçili aralıkta tek bir gözlemin bulunduğu ayrıntı fiyat, döviz kuru ve tahmin grafikleri (örneğin hafta sonları veya 1D görünümündeki günlük referans kurları) artık grafik boyunca düz bir yatay referans çizgisi çizer; üzerine gelindiğinde gerçek gözlem tarihini korur ve tek bir tire (—) yerine nötr sıfır dönem değişimi gösterir.

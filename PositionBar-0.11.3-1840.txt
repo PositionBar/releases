@@ -1,0 +1,5 @@
+PositionBar 0.11.3
+
+Improved
+- Redesigned portfolio holding list rows on macOS and iOS to highlight display-currency holding value alongside signed currency P&L amounts (keeping return percentages in asset details), show unit-qualified quantities in subtitles, tighten list spacing, and adopt native semantic text styles that scale with system text size.
+- Detail price, FX, and prediction charts with a single observation in the selected range (such as weekend or daily reference FX rates in 1D) now draw a flat horizontal reference line across the chart while preserving true observation dates on hover and showing a neutral zero range change instead of a lone dash (—).

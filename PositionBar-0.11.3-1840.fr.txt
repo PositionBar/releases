@@ -1,0 +1,5 @@
+PositionBar 0.11.3
+
+Améliorations
+- Refonte des lignes de la liste des positions sur macOS et iOS afin de mettre en valeur la valeur de la position dans la devise d’affichage aux côtés du montant de P&L signé dans cette devise (les pourcentages de rendement restant dans les détails de l’actif), d’afficher des quantités accompagnées de leur unité en sous-titre, de resserrer l’espacement de la liste et d’adopter des styles de texte sémantiques natifs qui s’adaptent à la taille de police du système.
+- Les graphiques détaillés de prix, de change et de prédiction ne comportant qu’une seule observation sur la période sélectionnée (comme les week-ends ou les taux de change de référence quotidiens en 1D) tracent désormais une ligne de référence horizontale sur toute la largeur du graphique, tout en conservant la date réelle d’observation au survol et en affichant une variation nulle neutre au lieu d’un simple tiret (—).

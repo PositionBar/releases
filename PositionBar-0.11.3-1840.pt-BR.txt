@@ -1,0 +1,5 @@
+PositionBar 0.11.3
+
+Melhorado
+- Redesenhamos as linhas da lista de posições no macOS e iOS para destacar o valor da posição na moeda de exibição junto com o valor de P&L com sinal na moeda (mantendo os percentuais de retorno nos detalhes do ativo), exibir quantidades com unidades claras nos subtítulos, ajustar o espaçamento da lista e adotar estilos nativos de texto semântico que acompanham o tamanho de texto do sistema.
+- Gráficos detalhados de preço, câmbio e mercados de previsão com uma única observação no período selecionado (como fins de semana ou taxas de câmbio de referência diárias em 1D) agora traçam uma linha de referência horizontal contínua no gráfico, preservando a data real da observação ao passar o cursor e exibindo uma variação neutra igual a zero em vez de um traço isolado (—).

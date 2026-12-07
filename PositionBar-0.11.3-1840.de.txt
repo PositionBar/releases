@@ -1,0 +1,5 @@
+PositionBar 0.11.3
+
+Verbessert
+- Die Zeilen der Bestandsliste unter macOS und iOS wurden neu gestaltet, um den Bestandswert in der Anzeigewährung zusammen mit vorzeichenbehafteten GuV-Beträgen in Währung hervorzuheben (Renditeprozente bleiben in den Vermögenswertdetails), Mengen im Untertitel klar mit Einheit anzuzeigen, die Listenabstände zu straffen und native semantische Textstile zu nutzen, die mit der Systemschriftgröße skalieren.
+- Detaildiagramme für Kurse, Wechselkurse und Prognosen mit nur einem einzelnen Messpunkt im gewählten Zeitraum (etwa am Wochenende oder bei täglichen Referenzwechselkursen in 1D) zeichnen nun eine durchgehende waagerechte Referenzlinie über das Diagramm, behalten beim Darüberfahren das tatsächliche Beobachtungsdatum bei und zeigen eine neutrale Null-Veränderung im Zeitraum statt eines einzelnen Gedankenstrichs (—).
