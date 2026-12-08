@@ -1,0 +1,6 @@
+PositionBar 0.11.4
+
+Melhorado
+- Aceleramos a inicialização, o carregamento de dados e as atualizações ao vivo com exibição instantânea do portfólio em cache na abertura a frio e P&L diário não bloqueante, sincronização paralelizada nas 16 plataformas com pooling de sessões HTTP/2 e HTTP/3 e corrida de Web3 RPC com hedge, pré-aquecimento em segundo plano durante ociosidade para Estatísticas e histórico de câmbio, além de streams WebSocket públicos somente leitura para ativos em carteira na OKX, Binance, Bybit, Gate, Bitget e Coinbase.
+- Aprimoramos a fluidez da interface no macOS e iOS/iPadOS para telas de 120Hz, com reabertura quase instantânea da barra de menus, rolagem virtualizada em nível único achatado na lista de posições, alternância contínua entre Posições e Estatísticas sem reconstruir visualizações, transições e inspeção ao passar o cursor em gráficos Canvas com alta taxa de atualização e menor uso de CPU e memória em repouso.
+- Unificamos a formatação do valor de P&L e do percentual de retorno como «valor (percentual)», aplicamos numerais tabulares de forma consistente nos subtítulos das posições, linhas de métricas e eixos de gráficos, e adicionamos uma transição numérica sutil quando o Patrimônio total é atualizado.

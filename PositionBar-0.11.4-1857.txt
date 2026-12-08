@@ -1,0 +1,6 @@
+PositionBar 0.11.4
+
+Improved
+- Accelerated startup, data loading, and live updates with instant cached portfolio display on cold launch and non-blocking daily P&L, parallelized syncing across all 16 platforms using HTTP/2 & HTTP/3 session pooling and hedged Web3 RPC racing, background idle pre-warming for Statistics and FX history, and read-only public market WebSocket streams for held assets on OKX, Binance, Bybit, Gate, Bitget, and Coinbase.
+- Upgraded UI fluidity across macOS and iOS/iPadOS for 120Hz displays, featuring near-instant menu-bar reopen, flattened single-level virtualized position list scrolling, seamless switching between Positions and Statistics without rebuilding views, high-refresh Canvas chart transitions and hover inspection, and lower idle CPU and memory usage.
+- Unified P&L amount and return percentage formatting as "amount (ratio)", applied tabular numerals consistently across holding subtitles, metric rows, and chart axes, and added a subtle numeric transition when Total Equity updates.

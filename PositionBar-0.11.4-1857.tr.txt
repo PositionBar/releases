@@ -1,0 +1,6 @@
+PositionBar 0.11.4
+
+İyileştirildi
+- Soğuk açılışta önbellekteki portföyün anında görüntülenmesi ve engellemesiz günlük kâr/zarar yüklemesi, HTTP/2 ve HTTP/3 oturum havuzlama ile yedekli Web3 RPC yarışıyla 16 platformun tamamında paralel eşitleme, boşta arka planda İstatistik ve döviz kuru geçmişi ön ısıtması ve OKX, Binance, Bybit, Gate, Bitget ve Coinbase’deki mevcut varlıklar için salt okunur herkese açık piyasa WebSocket akışlarıyla başlatma, veri yükleme ve canlı güncellemeler hızlandırıldı.
+- macOS ve iOS/iPadOS genelinde 120Hz ekranlar için arayüz akıcılığı yükseltildi: menü çubuğunun neredeyse anında yeniden açılması, tek düzeyli düzleştirilmiş sanallaştırılmış pozisyon listesi kaydırması, görünümleri yeniden oluşturmadan Pozisyonlar ve İstatistik arasında kesintisiz geçiş, yüksek yenileme hızlı Canvas grafik geçişleri ve üzerine gelerek inceleme ile boşta daha düşük CPU ve bellek kullanımı sağlandı.
+- Kâr/zarar tutarı ile getiri yüzdesi biçimlendirmesi «tutar (oran)» düzeninde birleştirildi; varlık alt başlıkları, ölçüm satırları ve grafik eksenlerinde tutarlı biçimde sabit genişlikli rakamlar uygulandı ve Toplam özkaynak güncellendiğinde ince bir sayısal geçiş efekti eklendi.

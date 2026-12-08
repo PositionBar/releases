@@ -1,0 +1,6 @@
+PositionBar 0.11.4
+
+Verbessert
+- Schnellerer Start, rascheres Laden von Daten und flüssigere Live-Updates durch sofortige Anzeige des zwischengespeicherten Portfolios beim Kaltstart mit nicht blockierender Tages-GuV, parallelisierte Synchronisierung über alle 16 Plattformen mit HTTP/2- und HTTP/3-Sitzungspooling sowie abgesichertem Web3-RPC-Racing, Hintergrund-Vorwärmung für „Statistik“ und Wechselkurshistorie im Leerlauf sowie schreibgeschützte öffentliche Markt-WebSocket-Streams für gehaltene Vermögenswerte auf OKX, Binance, Bybit, Gate, Bitget und Coinbase.
+- Verbesserte UI-Flüssigkeit auf macOS und iOS/iPadOS für 120-Hz-Displays mit nahezu sofortigem Wiederöffnen der Menüleiste, abgeflachtem, einstufig virtualisiertem Scrollen in der Positionsliste, nahtlosem Wechsel zwischen „Positionen“ und „Statistik“ ohne Neuaufbau der Ansichten, Canvas-Diagrammübergängen und Hover-Inspektion bei hoher Bildwiederholrate sowie geringerem CPU- und Speicherverbrauch im Leerlauf.
+- Die Formatierung von GuV-Betrag und Renditeprozentsatz wurde einheitlich auf „Betrag (Prozent)“ umgestellt, Tabellenziffern wurden durchgängig in Bestandsuntertiteln, Kennzahlenzeilen und Diagrammachsen angewendet und beim Aktualisieren von „Gesamtes Eigenkapital“ wurde ein dezenter Zahlenübergang hinzugefügt.
