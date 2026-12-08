@@ -1,0 +1,93 @@
+{
+  "status": "published",
+  "version": "0.11.5",
+  "build": 1860,
+  "source_sha": "2a652ebc7c702e79c89ffa17e4965d91a4a30d8e",
+  "metadataSHA256": "823ec60d091f242ebe0cc0178785c2e0781d269ee173b8b8ff2700210d114194",
+  "publishedOn": "2026-12-08",
+  "changes": [
+    {
+      "type": "fixed",
+      "items": {
+        "en": [
+          "Fixed an issue on macOS where clicking \"Update Available…\" or \"Check for Updates…\" could dismiss the menu-bar panel without immediately bringing the update window into focus on the active display or Space; update windows now activate immediately, automatically recenter onto the active screen when previously saved on another display or off-screen, maintain focus across checking, prompt, and download transitions, and cleanly restore menu-bar accessory mode once dismissed."
+        ],
+        "zh-Hans": [
+          "修复 macOS 点击「有可用更新…」或「检查更新…」时可能只收起菜单栏面板、却未立即在当前显示器或桌面上聚焦更新窗口的问题；更新窗口现会立即激活，若此前保存的位置位于其他显示器或屏幕外则自动重新居中至当前屏幕，在检查、更新提示与下载阶段切换时持续保持焦点，并在关闭后干净恢复菜单栏附属模式。"
+        ],
+        "zh-Hant": [
+          "修正 macOS 點擊「有可用的更新…」或「檢查更新…」時可能只收合選單列面板、卻未立即於目前顯示器或桌面聚焦更新視窗的問題；更新視窗現會立即啟用，若先前儲存的位置位於其他顯示器或螢幕外則自動重新置中至目前螢幕，在檢查、更新提示與下載階段切換時持續維持焦點，並在關閉後完整恢復選單列附屬模式。"
+        ],
+        "ko": [
+          "macOS에서 「사용 가능한 업데이트…」 또는 「업데이트 확인…」을 클릭할 때 메뉴 막대 패널만 닫히고 현재 디스플레이나 Space에서 업데이트 창에 즉시 포커스가 맞춰지지 않던 문제를 수정했습니다. 이제 업데이트 창이 즉시 활성화되며, 이전에 다른 디스플레이나 화면 밖에 저장되어 있던 경우 현재 화면 중앙으로 자동 재배치되고, 확인·안내·다운로드 단계 전환 중에도 포커스를 유지하며, 창을 닫으면 메뉴 막대 액세서리 모드로 깔끔하게 복원됩니다."
+        ],
+        "ru": [
+          "Исправлена проблема в macOS, из-за которой нажатие «Доступно обновление…» или «Проверить обновления…» могло закрывать панель строки меню без немедленного перевода фокуса на окно обновления на активном дисплее или в активном Space; теперь окна обновления активируются сразу, автоматически центрируются на активном экране, если ранее были сохранены на другом дисплее или за пределами экрана, сохраняют фокус при переходах между проверкой, предложением обновления и загрузкой и корректно возвращают приложение во вспомогательный режим строки меню после закрытия."
+        ],
+        "pt-BR": [
+          "Corrigimos um problema no macOS em que clicar em «Atualização Disponível…» ou «Buscar Atualizações…» podia fechar o painel da barra de menus sem trazer imediatamente a janela de atualização para o foco na tela ou no Space ativo; agora as janelas de atualização são ativadas de imediato, centralizam-se automaticamente na tela ativa quando salvas anteriormente em outro monitor ou fora da tela, mantêm o foco durante as transições entre verificação, aviso e download e restauram de forma limpa o modo acessório da barra de menus ao serem fechadas."
+        ],
+        "tr": [
+          "macOS’ta «Güncelleme Mevcut…» veya «Güncellemeleri Denetle…» öğesine tıklandığında menü çubuğu panelinin kapanıp güncelleme penceresinin etkin ekranda veya Space’te hemen odağa gelmemesi sorunu düzeltildi; güncelleme pencereleri artık anında etkinleşir, daha önce başka bir ekranda veya ekran dışında kaydedilmişse etkin ekranda otomatik olarak yeniden ortalanır, denetleme, güncelleme istemi ve indirme aşamaları arasındaki geçişlerde odağı korur ve kapatıldığında menü çubuğu yardımcı moduna temiz biçimde geri döner."
+        ],
+        "ja": [
+          "macOS で「アップデートが利用可能…」または「アップデートを確認…」をクリックした際に、メニューバーパネルが閉じる一方で現在のディスプレイまたは Space 上のアップデートウィンドウに即座にフォーカスが移らないことがある問題を修正しました。アップデートウィンドウは即座にアクティブになり、前回の位置が別のディスプレイや画面外に保存されていた場合は現在の画面中央へ自動的に再配置され、確認・案内・ダウンロードの各画面遷移でもフォーカスを維持し、閉じるとメニューバーアクセサリモードへきれいに復帰します。"
+        ],
+        "de": [
+          "Behoben, dass ein Klick auf „Update verfügbar…“ oder „Nach Updates suchen…“ unter macOS das Menüleisten-Panel schließen konnte, ohne das Update-Fenster sofort auf dem aktiven Display oder Space in den Fokus zu bringen. Update-Fenster werden nun sofort aktiviert und automatisch auf dem aktiven Bildschirm neu zentriert, wenn sie zuvor auf einem anderen Display oder außerhalb des Bildschirms gespeichert wurden; zudem behalten sie den Fokus bei Übergängen zwischen Prüfung, Update-Hinweis und Download bei und stellen nach dem Schließen sauber den Menüleisten-Zubehörmodus wieder her."
+        ],
+        "fr": [
+          "Correction d’un problème sur macOS où un clic sur « Mise à jour disponible… » ou « Rechercher des mises à jour… » pouvait fermer le panneau de la barre des menus sans donner immédiatement le focus à la fenêtre de mise à jour sur l’écran ou le Space actif ; les fenêtres de mise à jour s’activent désormais immédiatement, se recentrent automatiquement sur l’écran actif si leur position avait été enregistrée sur un autre écran ou hors écran, conservent le focus lors des transitions entre vérification, invite et téléchargement, et restaurent proprement le mode accessoire de la barre des menus une fois fermées."
+        ],
+        "es": [
+          "Se corrigió un problema en macOS por el cual hacer clic en «Actualización disponible…» o «Buscar actualizaciones…» podía cerrar el panel de la barra de menús sin enfocar de inmediato la ventana de actualización en la pantalla o el Space activo; ahora las ventanas de actualización se activan al instante, se vuelven a centrar automáticamente en la pantalla activa si se habían guardado en otra pantalla o fuera de ella, mantienen el foco durante las transiciones entre comprobación, aviso y descarga, y restauran limpiamente el modo accesorio de la barra de menús al cerrarse."
+        ]
+      }
+    }
+  ],
+  "artifact": {
+    "appName": "PositionBar.app",
+    "bundleIdentifier": "com.positionbar.app",
+    "version": "0.11.5",
+    "build": "1860",
+    "architectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "minimumSystemVersion": "26.0.0",
+    "teamID": "TX6HZR5RB7",
+    "entitlements": {
+      "com.apple.application-identifier": "TX6HZR5RB7.com.positionbar.app",
+      "com.apple.developer.team-identifier": "TX6HZR5RB7",
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.application-groups": [
+        "TX6HZR5RB7.com.positionbar.app.widgets"
+      ],
+      "com.apple.security.network.client": true,
+      "com.apple.security.network.server": true,
+      "com.apple.security.temporary-exception.mach-lookup.global-name": [
+        "com.positionbar.app-spks",
+        "com.positionbar.app-spki"
+      ],
+      "keychain-access-groups": [
+        "TX6HZR5RB7.com.positionbar.app"
+      ]
+    },
+    "developerIDVerified": true,
+    "sparkleEmbedded": true,
+    "sparkleFeedURL": "https://positionbar.com/updates/macos/appcast.xml",
+    "sparklePublicEDKey": "VoAIW8gggrVrGAWdI0Zsvln6tOD9GHXQoHubQ+oG9KM=",
+    "notarizationStatus": "Accepted",
+    "stapled": true,
+    "gatekeeperVerified": true,
+    "name": "PositionBar-0.11.5-1860.dmg",
+    "url": "https://github.com/PositionBar/releases/releases/download/positionbar-0.11.5-1860/PositionBar-0.11.5-1860.dmg",
+    "sha256": "5528c6252c3dd0070189fc1c4a3cd467d4975e584ab760431f392839af8efe43",
+    "length": 35173240
+  },
+  "appcast": "https://positionbar.com/updates/macos/appcast.xml",
+  "appcastSHA256": "3924543835a97d4bdd98ed39db63835c4e50e626cb7d3158ca5cfa76aadfb2ed",
+  "appcastLength": 4081,
+  "tapCommit": "f00db019fc83bcabc87ea252384aa157118ad415",
+  "releaseTarget": "a3d964940f29c685196c48f5a1d976b2232b8dbf"
+}
