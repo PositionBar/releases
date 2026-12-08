@@ -1,0 +1,115 @@
+{
+  "status": "published",
+  "version": "0.11.4",
+  "build": 1857,
+  "source_sha": "f9a4917622fcde208b9fc57c9fc0fa54a03b488e",
+  "metadataSHA256": "bf0208329b1119bb894ca20d9c7ecb861257932b0cdfa00ca50d8ee28954f6c8",
+  "publishedOn": "2026-12-08",
+  "changes": [
+    {
+      "type": "improved",
+      "items": {
+        "en": [
+          "Accelerated startup, data loading, and live updates with instant cached portfolio display on cold launch and non-blocking daily P&L, parallelized syncing across all 16 platforms using HTTP/2 & HTTP/3 session pooling and hedged Web3 RPC racing, background idle pre-warming for Statistics and FX history, and read-only public market WebSocket streams for held assets on OKX, Binance, Bybit, Gate, Bitget, and Coinbase.",
+          "Upgraded UI fluidity across macOS and iOS/iPadOS for 120Hz displays, featuring near-instant menu-bar reopen, flattened single-level virtualized position list scrolling, seamless switching between Positions and Statistics without rebuilding views, high-refresh Canvas chart transitions and hover inspection, and lower idle CPU and memory usage.",
+          "Unified P&L amount and return percentage formatting as \"amount (ratio)\", applied tabular numerals consistently across holding subtitles, metric rows, and chart axes, and added a subtle numeric transition when Total Equity updates."
+        ],
+        "zh-Hans": [
+          "大幅提升冷启动、数据加载与实时行情速度：冷启动即刻展示缓存组合并异步加载今日盈亏，面向全部 16 个平台采用并发同步、HTTP/2 与 HTTP/3 会话池化及对冲式 Web3 RPC 竞速，在空闲时于后台预热「统计」与汇率历史数据，并为 OKX、Binance、Bybit、Gate、Bitget 与 Coinbase 的当前持仓资产接入只读公开行情 WebSocket 推送。",
+          "全面优化 macOS 与 iOS/iPadOS 面向 120Hz 高刷新率屏幕的界面流畅度：菜单栏面板再次打开近乎零延迟，扁平化单层虚拟化仓位列表滑动更顺滑，「仓位」与「统计」标签切换无需重建视图，Canvas 图表过渡与悬停查看更跟手，同时降低空闲时的 CPU 与内存占用。",
+          "将盈亏金额与收益率百分比统一规范为「金额（比例）」格式，在持仓副标题、指标行与图表坐标轴上统一应用等宽数字，并在「总权益」数值更新时加入克制的数字过渡动效。"
+        ],
+        "zh-Hant": [
+          "大幅提升冷啟動、資料載入與即時行情速度：冷啟動即刻顯示快取投資組合並以非阻塞方式載入今日損益，針對全部 16 個平台採用並行同步、HTTP/2 與 HTTP/3 工作階段池化及對沖式 Web3 RPC 競速，於背景閒置時預先載入「統計」與匯率歷史資料，並為 OKX、Binance、Bybit、Gate、Bitget 與 Coinbase 的目前持倉資產接入唯讀公開行情 WebSocket 串流。",
+          "全面升級 macOS 與 iOS/iPadOS 面向 120Hz 高更新率螢幕的介面流暢度：選單列面板再次開啟近乎零延遲，扁平化單層虛擬化倉位清單捲動更順滑，「倉位」與「統計」分頁切換無須重建檢視，Canvas 圖表過渡與游標停留檢視更流暢，同時降低閒置時的 CPU 與記憶體佔用。",
+          "將損益金額與報酬率百分比統一為「金額（比例）」格式，在持倉副標題、指標列與圖表座標軸全面套用等寬數字，並在「總權益」數值更新時加入細膩的數字過渡動效。"
+        ],
+        "ko": [
+          "앱 시작, 데이터 로딩 및 실시간 업데이트 속도를 크게 높였습니다. 콜드 런치 시 캐시된 포트폴리오를 즉시 표시하고 당일 손익은 비차단으로 불러오며, HTTP/2 및 HTTP/3 세션 풀링과 헤지형 Web3 RPC 경합을 통해 16개 전체 플랫폼을 병렬 동기화하고, 유휴 시간에 백그라운드에서 「통계」 및 환율 이력을 미리 준비하며, OKX, Binance, Bybit, Gate, Bitget 및 Coinbase 보유 자산에 읽기 전용 공개 시세 WebSocket 스트림을 지원합니다.",
+          "macOS 및 iOS/iPadOS에서 120Hz 디스플레이에 맞춰 UI 부드러움을 한층 끌어올렸습니다. 메뉴 막대 패널을 거의 즉시 다시 열 수 있고, 평탄화된 단일 계층 가상화 포지션 목록 스크롤과 뷰를 다시 그리지 않는 매끄러운 「포지션」·「통계」 전환, 고주사율 Canvas 차트 전환 및 호버 확인을 제공하며 유휴 CPU 및 메모리 사용량을 줄였습니다.",
+          "손익 금액과 수익률 백분율 형식을 「금액 (비율)」으로 통일하고, 보유 자산 부제목, 지표 행 및 차트 축 전반에 고정폭 숫자를 일관되게 적용했으며, 총자산이 업데이트될 때 은은한 숫자 전환 효과를 추가했습니다."
+        ],
+        "ru": [
+          "Ускорены запуск, загрузка данных и живые обновления: при холодном запуске кэшированный портфель отображается мгновенно с неблокирующей загрузкой дневного P&L, синхронизация по всем 16 платформам распараллелена с пулом сессий HTTP/2 и HTTP/3 и хеджированной гонкой Web3 RPC, в фоновом режиме простоя заранее прогреваются «Статистика» и история курсов валют, а для удерживаемых активов на OKX, Binance, Bybit, Gate, Bitget и Coinbase подключены публичные потоки WebSocket рыночных котировок в режиме только чтения.",
+          "Повышена плавность интерфейса на macOS и iOS/iPadOS для экранов 120 Гц: повторное открытие панели в строке меню стало практически мгновенным, список позиций переведён на плоскую одноуровневую виртуализацию для плавной прокрутки, переключение между вкладками «Позиции» и «Статистика» выполняется без пересоздания представлений, переходы и инспекция при наведении на графиках Canvas стали отзывчивее на высокой частоте обновления, а нагрузка на CPU и потребление памяти в простое снизились.",
+          "Форматирование суммы P&L и процента доходности унифицировано в виде «сумма (процент)», табличные цифры единообразно применены в подзаголовках позиций, строках показателей и осях графиков, а при обновлении показателя «Капитал» добавлен деликатный числовой переход."
+        ],
+        "pt-BR": [
+          "Aceleramos a inicialização, o carregamento de dados e as atualizações ao vivo com exibição instantânea do portfólio em cache na abertura a frio e P&L diário não bloqueante, sincronização paralelizada nas 16 plataformas com pooling de sessões HTTP/2 e HTTP/3 e corrida de Web3 RPC com hedge, pré-aquecimento em segundo plano durante ociosidade para Estatísticas e histórico de câmbio, além de streams WebSocket públicos somente leitura para ativos em carteira na OKX, Binance, Bybit, Gate, Bitget e Coinbase.",
+          "Aprimoramos a fluidez da interface no macOS e iOS/iPadOS para telas de 120Hz, com reabertura quase instantânea da barra de menus, rolagem virtualizada em nível único achatado na lista de posições, alternância contínua entre Posições e Estatísticas sem reconstruir visualizações, transições e inspeção ao passar o cursor em gráficos Canvas com alta taxa de atualização e menor uso de CPU e memória em repouso.",
+          "Unificamos a formatação do valor de P&L e do percentual de retorno como «valor (percentual)», aplicamos numerais tabulares de forma consistente nos subtítulos das posições, linhas de métricas e eixos de gráficos, e adicionamos uma transição numérica sutil quando o Patrimônio total é atualizado."
+        ],
+        "tr": [
+          "Soğuk açılışta önbellekteki portföyün anında görüntülenmesi ve engellemesiz günlük kâr/zarar yüklemesi, HTTP/2 ve HTTP/3 oturum havuzlama ile yedekli Web3 RPC yarışıyla 16 platformun tamamında paralel eşitleme, boşta arka planda İstatistik ve döviz kuru geçmişi ön ısıtması ve OKX, Binance, Bybit, Gate, Bitget ve Coinbase’deki mevcut varlıklar için salt okunur herkese açık piyasa WebSocket akışlarıyla başlatma, veri yükleme ve canlı güncellemeler hızlandırıldı.",
+          "macOS ve iOS/iPadOS genelinde 120Hz ekranlar için arayüz akıcılığı yükseltildi: menü çubuğunun neredeyse anında yeniden açılması, tek düzeyli düzleştirilmiş sanallaştırılmış pozisyon listesi kaydırması, görünümleri yeniden oluşturmadan Pozisyonlar ve İstatistik arasında kesintisiz geçiş, yüksek yenileme hızlı Canvas grafik geçişleri ve üzerine gelerek inceleme ile boşta daha düşük CPU ve bellek kullanımı sağlandı.",
+          "Kâr/zarar tutarı ile getiri yüzdesi biçimlendirmesi «tutar (oran)» düzeninde birleştirildi; varlık alt başlıkları, ölçüm satırları ve grafik eksenlerinde tutarlı biçimde sabit genişlikli rakamlar uygulandı ve Toplam özkaynak güncellendiğinde ince bir sayısal geçiş efekti eklendi."
+        ],
+        "ja": [
+          "コールドスタート時のキャッシュ済みポートフォリオの即時表示とノンブロッキングな当日損益の読み込み、HTTP/2・HTTP/3 セッションプーリングとヘッジ型 Web3 RPC レーシングを用いた全 16 プラットフォームの並列同期、アイドル時のバックグラウンドによる「統計」および為替履歴のプリウォーム、さらに OKX・Binance・Bybit・Gate・Bitget・Coinbase の保有資産向け読み取り専用パブリックマーケット WebSocket ストリームにより、起動・データ読み込み・リアルタイム更新を高速化しました。",
+          "macOS および iOS/iPadOS 全体で 120Hz ディスプレイ向けの UI の滑らかさを強化し、メニューバーのほぼ瞬時の再表示、フラットな単一階層仮想化によるポジション一覧のスクロール、ビューを再構築しない「ポジション」と「統計」のシームレスな切り替え、高リフレッシュレートの Canvas チャート遷移とホバー詳細表示、およびアイドル時の CPU・メモリ使用量の削減を実現しました。",
+          "損益額とリターン率の表示形式を「金額（比率）」に統一し、保有資産のサブタイトル・指標行・チャート軸全体で等幅数字を一貫して適用するとともに、純資産総額の更新時に控えめな数値トランジションを追加しました。"
+        ],
+        "de": [
+          "Schnellerer Start, rascheres Laden von Daten und flüssigere Live-Updates durch sofortige Anzeige des zwischengespeicherten Portfolios beim Kaltstart mit nicht blockierender Tages-GuV, parallelisierte Synchronisierung über alle 16 Plattformen mit HTTP/2- und HTTP/3-Sitzungspooling sowie abgesichertem Web3-RPC-Racing, Hintergrund-Vorwärmung für „Statistik“ und Wechselkurshistorie im Leerlauf sowie schreibgeschützte öffentliche Markt-WebSocket-Streams für gehaltene Vermögenswerte auf OKX, Binance, Bybit, Gate, Bitget und Coinbase.",
+          "Verbesserte UI-Flüssigkeit auf macOS und iOS/iPadOS für 120-Hz-Displays mit nahezu sofortigem Wiederöffnen der Menüleiste, abgeflachtem, einstufig virtualisiertem Scrollen in der Positionsliste, nahtlosem Wechsel zwischen „Positionen“ und „Statistik“ ohne Neuaufbau der Ansichten, Canvas-Diagrammübergängen und Hover-Inspektion bei hoher Bildwiederholrate sowie geringerem CPU- und Speicherverbrauch im Leerlauf.",
+          "Die Formatierung von GuV-Betrag und Renditeprozentsatz wurde einheitlich auf „Betrag (Prozent)“ umgestellt, Tabellenziffern wurden durchgängig in Bestandsuntertiteln, Kennzahlenzeilen und Diagrammachsen angewendet und beim Aktualisieren von „Gesamtes Eigenkapital“ wurde ein dezenter Zahlenübergang hinzugefügt."
+        ],
+        "fr": [
+          "Accélération du démarrage, du chargement des données et des mises à jour en direct grâce à l’affichage instantané du portefeuille en cache au démarrage à froid avec calcul non bloquant du P&L journalier, à la synchronisation parallélisée sur les 16 plateformes avec mise en commun de sessions HTTP/2 et HTTP/3 et course Web3 RPC avec requêtes redondantes, au préchauffage en arrière-plan lors des périodes d’inactivité pour Statistiques et l’historique de change, ainsi qu’aux flux WebSocket de marché publics en lecture seule pour les actifs détenus sur OKX, Binance, Bybit, Gate, Bitget et Coinbase.",
+          "Amélioration de la fluidité de l’interface sur macOS et iOS/iPadOS pour les écrans 120 Hz, avec une réouverture quasi instantanée de la barre des menus, un défilement virtualisé sur un seul niveau aplati pour la liste des positions, un basculement fluide entre Positions et Statistiques sans reconstruction des vues, des transitions et une inspection au survol fluides sur les graphiques Canvas à haute fréquence de rafraîchissement, ainsi qu’une consommation réduite du processeur et de la mémoire en veille.",
+          "Uniformisation du formatage du montant de P&L et du pourcentage de rendement sous la forme « montant (pourcentage) », application cohérente des chiffres tabulaires dans les sous-titres des positions, les lignes d’indicateurs et les axes des graphiques, et ajout d’une transition numérique subtile lors de la mise à jour de Valeur nette totale."
+        ],
+        "es": [
+          "Se aceleraron el inicio, la carga de datos y las actualizaciones en tiempo real mediante la visualización instantánea de la cartera en caché en el arranque en frío con P&L diario no bloqueante, sincronización en paralelo en las 16 plataformas con agrupación de sesiones HTTP/2 y HTTP/3 y consultas Web3 RPC en paralelo con respaldo, precarga en segundo plano durante la inactividad para Estadísticas e historial de divisas, y flujos WebSocket públicos de mercado de solo lectura para los activos en cartera en OKX, Binance, Bybit, Gate, Bitget y Coinbase.",
+          "Se mejoró la fluidez de la interfaz en macOS e iOS/iPadOS para pantallas de 120 Hz, con reapertura casi instantánea de la barra de menús, desplazamiento virtualizado en un solo nivel plano para la lista de posiciones, cambio fluido entre Posiciones y Estadísticas sin reconstruir vistas, transiciones e inspección al pasar el cursor en gráficos Canvas con alta frecuencia de actualización y menor consumo de CPU y memoria en reposo.",
+          "Se unificó el formato del importe de P&L y el porcentaje de rendimiento como «importe (porcentaje)», se aplicaron cifras tabulares de manera uniforme en los subtítulos de las posiciones, las filas de métricas y los ejes de gráficos, y se añadió una sutil transición numérica cuando se actualiza Patrimonio total."
+        ]
+      }
+    }
+  ],
+  "artifact": {
+    "appName": "PositionBar.app",
+    "bundleIdentifier": "com.positionbar.app",
+    "version": "0.11.4",
+    "build": "1857",
+    "architectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "minimumSystemVersion": "26.0.0",
+    "teamID": "TX6HZR5RB7",
+    "entitlements": {
+      "com.apple.application-identifier": "TX6HZR5RB7.com.positionbar.app",
+      "com.apple.developer.team-identifier": "TX6HZR5RB7",
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.application-groups": [
+        "TX6HZR5RB7.com.positionbar.app.widgets"
+      ],
+      "com.apple.security.network.client": true,
+      "com.apple.security.network.server": true,
+      "com.apple.security.temporary-exception.mach-lookup.global-name": [
+        "com.positionbar.app-spks",
+        "com.positionbar.app-spki"
+      ],
+      "keychain-access-groups": [
+        "TX6HZR5RB7.com.positionbar.app"
+      ]
+    },
+    "developerIDVerified": true,
+    "sparkleEmbedded": true,
+    "sparkleFeedURL": "https://positionbar.com/updates/macos/appcast.xml",
+    "sparklePublicEDKey": "VoAIW8gggrVrGAWdI0Zsvln6tOD9GHXQoHubQ+oG9KM=",
+    "notarizationStatus": "Accepted",
+    "stapled": true,
+    "gatekeeperVerified": true,
+    "name": "PositionBar-0.11.4-1857.dmg",
+    "url": "https://github.com/PositionBar/releases/releases/download/positionbar-0.11.4-1857/PositionBar-0.11.4-1857.dmg",
+    "sha256": "21314f15f36ab9d3a98e7237e6b493cebc3579284473743d1c3e381c0aa1b82b",
+    "length": 35153785
+  },
+  "appcast": "https://positionbar.com/updates/macos/appcast.xml",
+  "appcastSHA256": "c710f1b4e71bdd8b9def6a849aa0d8ee34a44d86f3397ddce1d555f9bad1da5e",
+  "appcastLength": 4091,
+  "tapCommit": "d8b9eeef22884b0d0204bedfbe8c15df05c6882c",
+  "releaseTarget": "a3d964940f29c685196c48f5a1d976b2232b8dbf"
+}
