@@ -1,0 +1,4 @@
+PositionBar 0.11.5
+
+Düzeltildi
+- macOS’ta «Güncelleme Mevcut…» veya «Güncellemeleri Denetle…» öğesine tıklandığında menü çubuğu panelinin kapanıp güncelleme penceresinin etkin ekranda veya Space’te hemen odağa gelmemesi sorunu düzeltildi; güncelleme pencereleri artık anında etkinleşir, daha önce başka bir ekranda veya ekran dışında kaydedilmişse etkin ekranda otomatik olarak yeniden ortalanır, denetleme, güncelleme istemi ve indirme aşamaları arasındaki geçişlerde odağı korur ve kapatıldığında menü çubuğu yardımcı moduna temiz biçimde geri döner.

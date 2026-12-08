@@ -1,0 +1,4 @@
+PositionBar 0.11.5
+
+Corrections
+- Correction d’un problème sur macOS où un clic sur « Mise à jour disponible… » ou « Rechercher des mises à jour… » pouvait fermer le panneau de la barre des menus sans donner immédiatement le focus à la fenêtre de mise à jour sur l’écran ou le Space actif ; les fenêtres de mise à jour s’activent désormais immédiatement, se recentrent automatiquement sur l’écran actif si leur position avait été enregistrée sur un autre écran ou hors écran, conservent le focus lors des transitions entre vérification, invite et téléchargement, et restaurent proprement le mode accessoire de la barre des menus une fois fermées.

@@ -1,0 +1,4 @@
+PositionBar 0.11.5
+
+Corrigido
+- Corrigimos um problema no macOS em que clicar em «Atualização Disponível…» ou «Buscar Atualizações…» podia fechar o painel da barra de menus sem trazer imediatamente a janela de atualização para o foco na tela ou no Space ativo; agora as janelas de atualização são ativadas de imediato, centralizam-se automaticamente na tela ativa quando salvas anteriormente em outro monitor ou fora da tela, mantêm o foco durante as transições entre verificação, aviso e download e restauram de forma limpa o modo acessório da barra de menus ao serem fechadas.

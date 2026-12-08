@@ -1,0 +1,4 @@
+PositionBar 0.11.5
+
+Correcciones
+- Se corrigió un problema en macOS por el cual hacer clic en «Actualización disponible…» o «Buscar actualizaciones…» podía cerrar el panel de la barra de menús sin enfocar de inmediato la ventana de actualización en la pantalla o el Space activo; ahora las ventanas de actualización se activan al instante, se vuelven a centrar automáticamente en la pantalla activa si se habían guardado en otra pantalla o fuera de ella, mantienen el foco durante las transiciones entre comprobación, aviso y descarga, y restauran limpiamente el modo accesorio de la barra de menús al cerrarse.

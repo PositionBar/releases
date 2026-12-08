@@ -1,0 +1,4 @@
+PositionBar 0.11.5
+
+Behoben
+- Behoben, dass ein Klick auf „Update verfügbar…“ oder „Nach Updates suchen…“ unter macOS das Menüleisten-Panel schließen konnte, ohne das Update-Fenster sofort auf dem aktiven Display oder Space in den Fokus zu bringen. Update-Fenster werden nun sofort aktiviert und automatisch auf dem aktiven Bildschirm neu zentriert, wenn sie zuvor auf einem anderen Display oder außerhalb des Bildschirms gespeichert wurden; zudem behalten sie den Fokus bei Übergängen zwischen Prüfung, Update-Hinweis und Download bei und stellen nach dem Schließen sauber den Menüleisten-Zubehörmodus wieder her.
