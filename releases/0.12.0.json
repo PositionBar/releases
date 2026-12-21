@@ -1,0 +1,180 @@
+{
+  "status": "published",
+  "version": "0.12.0",
+  "build": 1871,
+  "source_sha": "d3510ba811da9ad6b21c4f1bd66ff0392d6b141e",
+  "metadataSHA256": "d6ccd19315b638ac7d0aab898ecde951873b4291fa99a3a7eac051ecb2945a71",
+  "publishedOn": "2026-12-21",
+  "changes": [
+    {
+      "type": "new",
+      "items": {
+        "en": [
+          "Added a macOS 26 Storage-style multi-source breakdown bar with interactive Liquid Glass hover and tap callouts in asset details for merged holdings, covering Web3 Wallet and GMGN multi-chain assets, Binance merged USDT, OKX smart portfolio, and Polymarket merged USDC.",
+          "Web3 Wallet now merges verified cross-chain holdings sharing the same symbol and price feed (such as native ETH with BNB Chain BEP-20 ETH, and multi-chain USDC or USDT) into a single position row with full per-chain breakdown in detail view, while keeping single-chain and distinct tokens separate."
+        ],
+        "zh-Hans": [
+          "在合并持仓的资产详情中新增 macOS 26「储存空间」风格的多来源分布条，支持可交互的 Liquid Glass 悬停与点按气泡提示，涵盖 Web3 钱包与 GMGN 多链资产、Binance 合并 USDT、OKX 智能组合以及 Polymarket 合并 USDC。",
+          "Web3 钱包现可将经核验且共享同一符号与行情源的跨链持仓（如原生 ETH 与 BNB Chain BEP-20 ETH，以及多链 USDC 或 USDT）合并为单条仓位行，并在详情页中完整展示分链分布，同时保持单链资产与不同代币各自独立展示。"
+        ],
+        "zh-Hant": [
+          "於合併持倉的資產詳情中新增 macOS 26「儲存空間」風格的多來源分佈條，支援可互動的 Liquid Glass 游標停留與點按氣泡提示，涵蓋 Web3 錢包與 GMGN 多鏈資產、Binance 合併 USDT、OKX 智慧組合以及 Polymarket 合併 USDC。",
+          "Web3 錢包現可將經驗證且共用相同符號與報價來源的跨鏈持倉（如原生 ETH 與 BNB Chain BEP-20 ETH，以及多鏈 USDC 或 USDT）合併為單一持倉列，並於詳情檢視中完整呈現各鏈分佈，同時維持單鏈資產與不同代幣各自獨立顯示。"
+        ],
+        "ko": [
+          "통합 보유 자산의 상세 화면에 인터랙티브 Liquid Glass 호버 및 탭 콜아웃을 지원하는 macOS 26 저장 공간 스타일의 다중 출처 분포 막대를 추가했습니다. Web3 지갑 및 GMGN 멀티체인 자산, Binance 통합 USDT, OKX 스마트 포트폴리오, Polymarket 통합 USDC를 지원합니다.",
+          "Web3 지갑이 동일한 심볼과 시세 피드를 공유하는 검증된 크로스체인 보유 자산(네이티브 ETH와 BNB Chain BEP-20 ETH, 멀티체인 USDC 또는 USDT 등)을 단일 포지션 행으로 통합하고 상세 화면에서 체인별 전체 분포를 표시합니다. 단일 체인 토큰과 서로 다른 토큰은 기존처럼 분리해 유지합니다."
+        ],
+        "ru": [
+          "В карточках деталей объединённых позиций добавлена полоса распределения по источникам в стиле раздела «Хранилище» в macOS 26 с интерактивными выносками Liquid Glass при наведении и нажатии; поддерживаются мультичейн-активы Web3-кошелька и GMGN, объединённый USDT на Binance, смарт-портфель OKX и объединённый USDC на Polymarket.",
+          "Web3-кошелёк теперь объединяет проверенные кроссчейн-позиции с общим тикером и источником котировок (например, нативный ETH с BNB Chain BEP-20 ETH, а также мультичейн USDC или USDT) в одну строку позиции с полным распределением по сетям в деталях, оставляя токены одной сети и разные активы раздельными."
+        ],
+        "pt-BR": [
+          "Adicionamos nos detalhes de ativos consolidados uma barra de distribuição multi-origem no estilo Armazenamento do macOS 26, com balões interativos em Liquid Glass ao passar o cursor ou tocar, cobrindo ativos multichain da Carteira Web3 e GMGN, USDT consolidado na Binance, Portfólio inteligente da OKX e USDC consolidado na Polymarket.",
+          "A Carteira Web3 agora consolida posições cross-chain verificadas que compartilham o mesmo símbolo e fonte de preços (como ETH nativo com BEP-20 ETH na BNB Chain, além de USDC ou USDT multichain) em uma única linha de posição com distribuição completa por rede nos detalhes, mantendo separados os tokens de rede única e ativos distintos."
+        ],
+        "tr": [
+          "Birleştirilmiş varlıkların ayrıntı ekranına, üzerine gelme ve dokunmayla açılan etkileşimli Liquid Glass açıklamalarına sahip macOS 26 Saklama Alanı tarzı çok kaynaklı dağılım çubuğu eklendi; Web3 Cüzdanı ve GMGN çok zincirli varlıklarını, Binance birleştirilmiş USDT’yi, OKX Akıllı portföyü ve Polymarket birleştirilmiş USDC’yi kapsar.",
+          "Web3 Cüzdanı artık aynı sembolü ve fiyat akışını paylaşan doğrulanmış zincirler arası varlıkları (örneğin yerel ETH ile BNB Chain BEP-20 ETH ve çok zincirli USDC veya USDT) ayrıntı görünümünde tam zincir bazlı dağılımla tek bir pozisyon satırında birleştirirken, tek zincirli ve farklı token’ları ayrı tutar."
+        ],
+        "ja": [
+          "統合された保有資産の詳細画面に、インタラクティブな Liquid Glass のホバーおよびタップ吹き出しを備えた macOS 26「ストレージ」スタイルのマルチソース内訳バーを追加しました。Web3 ウォレットおよび GMGN のマルチチェーン資産、Binance の統合 USDT、OKX スマートポートフォリオ、Polymarket の統合 USDC に対応します。",
+          "Web3 ウォレットで、同じシンボルと価格フィードを共有する検証済みのクロスチェーン資産（ネイティブ ETH と BNB Chain BEP-20 ETH、マルチチェーンの USDC や USDT など）を 1 行のポジションに統合し、詳細画面でチェーンごとの内訳をすべて表示できるようになりました。単一チェーンのトークンや異なるトークンは引き続き個別に表示されます。"
+        ],
+        "de": [
+          "In den Vermögenswertdetails für zusammengeführte Bestände wurde eine mehrteilige Verteilungsleiste im Stil von macOS 26 „Speicher“ mit interaktiven Liquid-Glass-Callouts beim Darüberfahren und Antippen hinzugefügt – für Multi-Chain-Bestände in Web3-Wallet und GMGN, zusammengeführtes USDT auf Binance, das OKX Smart-Portfolio und zusammengeführtes USDC auf Polymarket.",
+          "Die Web3-Wallet führt verifizierte Cross-Chain-Bestände mit demselben Symbol und Kursfeed (wie natives ETH mit BNB-Chain-BEP-20-ETH sowie Multi-Chain-USDC oder -USDT) nun in einer einzigen Positionszeile mit vollständiger Verteilung nach Blockchain in der Detailansicht zusammen, während Single-Chain- und unterschiedliche Token getrennt bleiben."
+        ],
+        "fr": [
+          "Ajout dans les détails des actifs regroupés d’une barre de répartition multi-sources façon Stockage de macOS 26 avec infobulles interactives Liquid Glass au survol et au clic, couvrant les actifs multichaînes du Portefeuille Web3 et de GMGN, l’USDT regroupé de Binance, le Portefeuille intelligent d’OKX et l’USDC regroupé de Polymarket.",
+          "Le Portefeuille Web3 regroupe désormais les avoirs interchaînes vérifiés partageant le même symbole et le même flux de cours (comme l’ETH natif avec l’ETH BEP-20 sur BNB Chain, ainsi que l’USDC ou l’USDT multichaîne) sur une seule ligne de position avec une répartition complète par chaîne dans la vue détaillée, tout en conservant les jetons monochaines et distincts séparés."
+        ],
+        "es": [
+          "Se añadió en los detalles de activos agrupados una barra de distribución multiorigen al estilo Almacenamiento de macOS 26 con globos interactivos en Liquid Glass al pasar el cursor o tocar, compatible con activos multicadena de Billetera Web3 y GMGN, USDT agrupado en Binance, Cartera inteligente de OKX y USDC agrupado en Polymarket.",
+          "Billetera Web3 ahora agrupa las posiciones entre cadenas verificadas que comparten el mismo símbolo y fuente de precios (como ETH nativo con ETH BEP-20 en BNB Chain, y USDC o USDT multicadena) en una sola fila de posición con distribución completa por red en la vista de detalles, manteniendo separados los tokens de una sola cadena y los activos distintos."
+        ]
+      }
+    },
+    {
+      "type": "improved",
+      "items": {
+        "en": [
+          "Redesigned macOS asset detail scrolling so the title row and price hero stay pinned in a frosted top bar while the price chart, breakdown card, and all detail metrics scroll smoothly underneath, automatically dismissing open breakdown callouts when scrolling begins."
+        ],
+        "zh-Hans": [
+          "重新设计 macOS 资产详情页的滚动体验：标题栏与核心价格固定于顶部磨砂栏中，价格走势图、分布卡片及全部详情指标在其下方顺滑滚动，并在开始滚动时自动收起已打开的分布气泡。"
+        ],
+        "zh-Hant": [
+          "重新設計 macOS 資產詳情頁的捲動體驗：標題列與主價格固定於頂部霧面列中，價格走勢圖、分佈卡片與所有詳情指標於其下方流暢捲動，並在開始捲動時自動收合已開啟的分佈氣泡。"
+        ],
+        "ko": [
+          "macOS 자산 상세 화면의 스크롤 구조를 새롭게 설계해 제목 행과 주요 가격 영역을 반투명 상단 막대에 고정하고, 가격 차트와 분포 카드 및 모든 상세 지표가 그 아래로 부드럽게 스크롤되도록 개선했습니다. 스크롤을 시작하면 열려 있던 분포 콜아웃이 자동으로 닫힙니다."
+        ],
+        "ru": [
+          "Переработана прокрутка экрана деталей актива в macOS: строка заголовка и блок цены остаются закреплёнными в матовой верхней панели, а график цены, карточка распределения и все показатели плавно прокручиваются под ней с автоматическим скрытием открытых выносок распределения при начале прокрутки."
+        ],
+        "pt-BR": [
+          "Redesenhamos a rolagem dos detalhes de ativos no macOS para que a linha de título e o preço principal permaneçam fixos em uma barra superior translúcida enquanto o gráfico de preços, o cartão de distribuição e todas as métricas deslizam suavemente por baixo, fechando automaticamente os balões de distribuição abertos ao iniciar a rolagem."
+        ],
+        "tr": [
+          "macOS varlık ayrıntısı kaydırma deneyimi yenilendi: başlık satırı ve ana fiyat bölümü buzlu üst çubukta sabit kalırken fiyat grafiği, dağılım kartı ve tüm ayrıntı ölçümleri altında akıcı biçimde kayar; kaydırma başladığında açık dağılım açıklamaları otomatik olarak kapanır."
+        ],
+        "ja": [
+          "macOS の資産詳細画面のスクロールを再設計し、タイトル行とメイン価格をすりガラス調の上部バーに固定したまま、価格チャート・内訳カード・各種詳細指標がその下で滑らかにスクロールするようにしました。スクロールを始めると開いていた内訳の吹き出しも自動で閉じます。"
+        ],
+        "de": [
+          "Das Scrollen in der macOS-Detailansicht für Vermögenswerte wurde neu gestaltet: Titelzeile und Preisbereich bleiben in einer mattierten oberen Leiste fixiert, während Kursdiagramm, Verteilungskarte und alle Detailkennzahlen sanft darunter durchlaufen und geöffnete Verteilungs-Callouts beim Scrollbeginn automatisch geschlossen werden."
+        ],
+        "fr": [
+          "Refonte du défilement des détails d’actifs sur macOS afin que la ligne de titre et le prix principal restent épinglés dans une barre supérieure givrée tandis que le graphique de cours, la carte de répartition et tous les indicateurs défilent fluidement en dessous, en fermant automatiquement les infobulles de répartition ouvertes dès le début du défilement."
+        ],
+        "es": [
+          "Se rediseñó el desplazamiento en los detalles de activos en macOS para que la fila del título y el precio principal permanezcan fijos en una barra superior esmerilada mientras el gráfico de precios, la tarjeta de distribución y todas las métricas se desplazan suavemente por debajo, cerrando automáticamente los globos de distribución abiertos al comenzar a desplazarse."
+        ]
+      }
+    },
+    {
+      "type": "fixed",
+      "items": {
+        "en": [
+          "Fixed an issue on macOS where rapidly expanding or collapsing an account near the bottom edge of the menu-bar panel could briefly flash a dark bar; expanding a bottom-aligned account now also scrolls newly revealed rows cleanly into view without pushing the account header off-screen."
+        ],
+        "zh-Hans": [
+          "修复 macOS 菜单栏面板中快速展开或折叠靠近底部的账户时可能短暂闪现深色条带的问题；展开靠底部的账户时，现还会将新展开的持仓行平滑滚动至可视区域内，同时避免将账户标题推出屏幕外。"
+        ],
+        "zh-Hant": [
+          "修正 macOS 選單列面板中快速展開或收合靠近底部的帳戶時可能短暫閃現深色條帶的問題；展開靠底部的帳戶時，現亦會將新展開的持倉列順暢捲動至可視範圍內，同時避免將帳戶標題推出畫面外。"
+        ],
+        "ko": [
+          "macOS 메뉴 막대 패널 하단 가장자리 근처의 계정을 빠르게 펼치거나 접을 때 어두운 막대가 잠시 깜박이던 문제를 수정했습니다. 이제 하단에 위치한 계정을 펼칠 때 계정 헤더가 화면 밖으로 밀려나지 않도록 유지하면서 새로 나타난 행을 시야 안으로 깔끔하게 스크롤합니다."
+        ],
+        "ru": [
+          "Исправлена проблема в macOS, из-за которой быстрое разворачивание или сворачивание аккаунта у нижнего края панели строки меню могло на мгновение показывать тёмную полосу; при разворачивании аккаунта внизу списка вновь раскрытые строки теперь также аккуратно прокручиваются в область видимости без выталкивания заголовка аккаунта за пределы экрана."
+        ],
+        "pt-BR": [
+          "Corrigimos um problema no macOS em que expandir ou recolher rapidamente uma conta próxima à borda inferior do painel da barra de menus podia exibir brevemente uma barra escura; expandir uma conta posicionada na parte inferior agora também rola suavemente as linhas recém-exibidas para a área visível sem empurrar o cabeçalho da conta para fora da tela."
+        ],
+        "tr": [
+          "macOS’ta menü çubuğu panelinin alt kenarına yakın bir hesabı hızla genişletip daraltırken kısa süreli koyu bir çubuk yanıp sönmesine yol açan sorun düzeltildi; alta hizalı bir hesap genişletildiğinde yeni açılan satırlar artık hesap başlığını ekran dışına itmeden görünür alana düzgünce kaydırılır."
+        ],
+        "ja": [
+          "macOS のメニューバーパネル下端付近でアカウントを素早く開閉した際に暗いバーが一瞬ちらつくことがある問題を修正しました。下端付近のアカウントを展開した際も、アカウント見出しを画面外へ押し出さずに新しく表示された行がきれいに視界へスクロールされます。"
+        ],
+        "de": [
+          "Ein Problem unter macOS wurde behoben, bei dem beim schnellen Auf- oder Zuklappen eines Kontos nahe dem unteren Rand des Menüleisten-Panels kurz ein dunkler Balken aufblitzen konnte; beim Aufklappen eines unten ausgerichteten Kontos werden neu eingeblendete Zeilen nun zudem sauber in den sichtbaren Bereich gescrollt, ohne die Kontoüberschrift aus dem Bild zu schieben."
+        ],
+        "fr": [
+          "Correction d’un problème sur macOS où l’ouverture ou la fermeture rapide d’un compte près du bord inférieur du panneau de la barre des menus pouvait faire apparaître brièvement une bande sombre ; l’ouverture d’un compte aligné en bas fait désormais aussi défiler proprement les lignes nouvellement affichées dans la zone visible sans pousser l’en-tête du compte hors de l’écran."
+        ],
+        "es": [
+          "Se corrigió un problema en macOS por el cual expandir o contraer rápidamente una cuenta cerca del borde inferior del panel de la barra de menús podía mostrar brevemente una barra oscura; al expandir una cuenta situada en la parte inferior, ahora también se desplazan limpiamente a la vista las filas recién reveladas sin sacar el encabezado de la cuenta fuera de la pantalla."
+        ]
+      }
+    }
+  ],
+  "artifact": {
+    "appName": "PositionBar.app",
+    "bundleIdentifier": "com.positionbar.app",
+    "version": "0.12.0",
+    "build": "1871",
+    "architectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "minimumSystemVersion": "26.0.0",
+    "teamID": "TX6HZR5RB7",
+    "entitlements": {
+      "com.apple.application-identifier": "TX6HZR5RB7.com.positionbar.app",
+      "com.apple.developer.team-identifier": "TX6HZR5RB7",
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.application-groups": [
+        "TX6HZR5RB7.com.positionbar.app.widgets"
+      ],
+      "com.apple.security.network.client": true,
+      "com.apple.security.network.server": true,
+      "com.apple.security.temporary-exception.mach-lookup.global-name": [
+        "com.positionbar.app-spks",
+        "com.positionbar.app-spki"
+      ],
+      "keychain-access-groups": [
+        "TX6HZR5RB7.com.positionbar.app"
+      ]
+    },
+    "developerIDVerified": true,
+    "sparkleEmbedded": true,
+    "sparkleFeedURL": "https://positionbar.com/updates/macos/appcast.xml",
+    "sparklePublicEDKey": "VoAIW8gggrVrGAWdI0Zsvln6tOD9GHXQoHubQ+oG9KM=",
+    "notarizationStatus": "Accepted",
+    "stapled": true,
+    "gatekeeperVerified": true,
+    "name": "PositionBar-0.12.0-1871.dmg",
+    "url": "https://github.com/PositionBar/releases/releases/download/positionbar-0.12.0-1871/PositionBar-0.12.0-1871.dmg",
+    "sha256": "f546e073d6a1efdc4a72d7c74c4ecaba686f2f75230a128565de1a1e39f06f42",
+    "length": 35366777
+  },
+  "appcast": "https://positionbar.com/updates/macos/appcast.xml",
+  "appcastSHA256": "997d209cce17a4ff99796f4112d7b4de5ca61d401f228a1b31dff6074785e2d2",
+  "appcastLength": 4091,
+  "tapCommit": "f2ddb2af98b1f9a233874097723d66ad5e5db95e",
+  "releaseTarget": "a3d964940f29c685196c48f5a1d976b2232b8dbf"
+}
