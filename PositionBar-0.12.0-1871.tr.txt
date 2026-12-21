@@ -1,0 +1,11 @@
+PositionBar 0.12.0
+
+Yeni
+- Birleştirilmiş varlıkların ayrıntı ekranına, üzerine gelme ve dokunmayla açılan etkileşimli Liquid Glass açıklamalarına sahip macOS 26 Saklama Alanı tarzı çok kaynaklı dağılım çubuğu eklendi; Web3 Cüzdanı ve GMGN çok zincirli varlıklarını, Binance birleştirilmiş USDT’yi, OKX Akıllı portföyü ve Polymarket birleştirilmiş USDC’yi kapsar.
+- Web3 Cüzdanı artık aynı sembolü ve fiyat akışını paylaşan doğrulanmış zincirler arası varlıkları (örneğin yerel ETH ile BNB Chain BEP-20 ETH ve çok zincirli USDC veya USDT) ayrıntı görünümünde tam zincir bazlı dağılımla tek bir pozisyon satırında birleştirirken, tek zincirli ve farklı token’ları ayrı tutar.
+
+İyileştirildi
+- macOS varlık ayrıntısı kaydırma deneyimi yenilendi: başlık satırı ve ana fiyat bölümü buzlu üst çubukta sabit kalırken fiyat grafiği, dağılım kartı ve tüm ayrıntı ölçümleri altında akıcı biçimde kayar; kaydırma başladığında açık dağılım açıklamaları otomatik olarak kapanır.
+
+Düzeltildi
+- macOS’ta menü çubuğu panelinin alt kenarına yakın bir hesabı hızla genişletip daraltırken kısa süreli koyu bir çubuk yanıp sönmesine yol açan sorun düzeltildi; alta hizalı bir hesap genişletildiğinde yeni açılan satırlar artık hesap başlığını ekran dışına itmeden görünür alana düzgünce kaydırılır.

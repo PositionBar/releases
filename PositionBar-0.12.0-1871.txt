@@ -1,0 +1,11 @@
+PositionBar 0.12.0
+
+New
+- Added a macOS 26 Storage-style multi-source breakdown bar with interactive Liquid Glass hover and tap callouts in asset details for merged holdings, covering Web3 Wallet and GMGN multi-chain assets, Binance merged USDT, OKX smart portfolio, and Polymarket merged USDC.
+- Web3 Wallet now merges verified cross-chain holdings sharing the same symbol and price feed (such as native ETH with BNB Chain BEP-20 ETH, and multi-chain USDC or USDT) into a single position row with full per-chain breakdown in detail view, while keeping single-chain and distinct tokens separate.
+
+Improved
+- Redesigned macOS asset detail scrolling so the title row and price hero stay pinned in a frosted top bar while the price chart, breakdown card, and all detail metrics scroll smoothly underneath, automatically dismissing open breakdown callouts when scrolling begins.
+
+Fixed
+- Fixed an issue on macOS where rapidly expanding or collapsing an account near the bottom edge of the menu-bar panel could briefly flash a dark bar; expanding a bottom-aligned account now also scrolls newly revealed rows cleanly into view without pushing the account header off-screen.

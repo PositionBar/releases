@@ -1,0 +1,11 @@
+PositionBar 0.12.0
+
+Novo
+- Adicionamos nos detalhes de ativos consolidados uma barra de distribuição multi-origem no estilo Armazenamento do macOS 26, com balões interativos em Liquid Glass ao passar o cursor ou tocar, cobrindo ativos multichain da Carteira Web3 e GMGN, USDT consolidado na Binance, Portfólio inteligente da OKX e USDC consolidado na Polymarket.
+- A Carteira Web3 agora consolida posições cross-chain verificadas que compartilham o mesmo símbolo e fonte de preços (como ETH nativo com BEP-20 ETH na BNB Chain, além de USDC ou USDT multichain) em uma única linha de posição com distribuição completa por rede nos detalhes, mantendo separados os tokens de rede única e ativos distintos.
+
+Melhorado
+- Redesenhamos a rolagem dos detalhes de ativos no macOS para que a linha de título e o preço principal permaneçam fixos em uma barra superior translúcida enquanto o gráfico de preços, o cartão de distribuição e todas as métricas deslizam suavemente por baixo, fechando automaticamente os balões de distribuição abertos ao iniciar a rolagem.
+
+Corrigido
+- Corrigimos um problema no macOS em que expandir ou recolher rapidamente uma conta próxima à borda inferior do painel da barra de menus podia exibir brevemente uma barra escura; expandir uma conta posicionada na parte inferior agora também rola suavemente as linhas recém-exibidas para a área visível sem empurrar o cabeçalho da conta para fora da tela.

@@ -1,0 +1,11 @@
+PositionBar 0.12.0
+
+Nouveautés
+- Ajout dans les détails des actifs regroupés d’une barre de répartition multi-sources façon Stockage de macOS 26 avec infobulles interactives Liquid Glass au survol et au clic, couvrant les actifs multichaînes du Portefeuille Web3 et de GMGN, l’USDT regroupé de Binance, le Portefeuille intelligent d’OKX et l’USDC regroupé de Polymarket.
+- Le Portefeuille Web3 regroupe désormais les avoirs interchaînes vérifiés partageant le même symbole et le même flux de cours (comme l’ETH natif avec l’ETH BEP-20 sur BNB Chain, ainsi que l’USDC ou l’USDT multichaîne) sur une seule ligne de position avec une répartition complète par chaîne dans la vue détaillée, tout en conservant les jetons monochaines et distincts séparés.
+
+Améliorations
+- Refonte du défilement des détails d’actifs sur macOS afin que la ligne de titre et le prix principal restent épinglés dans une barre supérieure givrée tandis que le graphique de cours, la carte de répartition et tous les indicateurs défilent fluidement en dessous, en fermant automatiquement les infobulles de répartition ouvertes dès le début du défilement.
+
+Corrections
+- Correction d’un problème sur macOS où l’ouverture ou la fermeture rapide d’un compte près du bord inférieur du panneau de la barre des menus pouvait faire apparaître brièvement une bande sombre ; l’ouverture d’un compte aligné en bas fait désormais aussi défiler proprement les lignes nouvellement affichées dans la zone visible sans pousser l’en-tête du compte hors de l’écran.

@@ -1,0 +1,11 @@
+PositionBar 0.12.0
+
+Novedades
+- Se añadió en los detalles de activos agrupados una barra de distribución multiorigen al estilo Almacenamiento de macOS 26 con globos interactivos en Liquid Glass al pasar el cursor o tocar, compatible con activos multicadena de Billetera Web3 y GMGN, USDT agrupado en Binance, Cartera inteligente de OKX y USDC agrupado en Polymarket.
+- Billetera Web3 ahora agrupa las posiciones entre cadenas verificadas que comparten el mismo símbolo y fuente de precios (como ETH nativo con ETH BEP-20 en BNB Chain, y USDC o USDT multicadena) en una sola fila de posición con distribución completa por red en la vista de detalles, manteniendo separados los tokens de una sola cadena y los activos distintos.
+
+Mejoras
+- Se rediseñó el desplazamiento en los detalles de activos en macOS para que la fila del título y el precio principal permanezcan fijos en una barra superior esmerilada mientras el gráfico de precios, la tarjeta de distribución y todas las métricas se desplazan suavemente por debajo, cerrando automáticamente los globos de distribución abiertos al comenzar a desplazarse.
+
+Correcciones
+- Se corrigió un problema en macOS por el cual expandir o contraer rápidamente una cuenta cerca del borde inferior del panel de la barra de menús podía mostrar brevemente una barra oscura; al expandir una cuenta situada en la parte inferior, ahora también se desplazan limpiamente a la vista las filas recién reveladas sin sacar el encabezado de la cuenta fuera de la pantalla.

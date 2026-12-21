@@ -1,0 +1,11 @@
+PositionBar 0.12.0
+
+Neu
+- In den Vermögenswertdetails für zusammengeführte Bestände wurde eine mehrteilige Verteilungsleiste im Stil von macOS 26 „Speicher“ mit interaktiven Liquid-Glass-Callouts beim Darüberfahren und Antippen hinzugefügt – für Multi-Chain-Bestände in Web3-Wallet und GMGN, zusammengeführtes USDT auf Binance, das OKX Smart-Portfolio und zusammengeführtes USDC auf Polymarket.
+- Die Web3-Wallet führt verifizierte Cross-Chain-Bestände mit demselben Symbol und Kursfeed (wie natives ETH mit BNB-Chain-BEP-20-ETH sowie Multi-Chain-USDC oder -USDT) nun in einer einzigen Positionszeile mit vollständiger Verteilung nach Blockchain in der Detailansicht zusammen, während Single-Chain- und unterschiedliche Token getrennt bleiben.
+
+Verbessert
+- Das Scrollen in der macOS-Detailansicht für Vermögenswerte wurde neu gestaltet: Titelzeile und Preisbereich bleiben in einer mattierten oberen Leiste fixiert, während Kursdiagramm, Verteilungskarte und alle Detailkennzahlen sanft darunter durchlaufen und geöffnete Verteilungs-Callouts beim Scrollbeginn automatisch geschlossen werden.
+
+Behoben
+- Ein Problem unter macOS wurde behoben, bei dem beim schnellen Auf- oder Zuklappen eines Kontos nahe dem unteren Rand des Menüleisten-Panels kurz ein dunkler Balken aufblitzen konnte; beim Aufklappen eines unten ausgerichteten Kontos werden neu eingeblendete Zeilen nun zudem sauber in den sichtbaren Bereich gescrollt, ohne die Kontoüberschrift aus dem Bild zu schieben.
