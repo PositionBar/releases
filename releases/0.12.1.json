@@ -1,0 +1,131 @@
+{
+  "status": "published",
+  "version": "0.12.1",
+  "build": 1876,
+  "source_sha": "838a835a9babb552368b42dcde28f56979a221f9",
+  "metadataSHA256": "227db718500bec5d56ec580bfe4a740048847b8a4388061bc6fcf7471ee2d7fc",
+  "publishedOn": "2026-12-22",
+  "changes": [
+    {
+      "type": "new",
+      "items": {
+        "en": [
+          "Added read-only ether.fi Cash support on macOS via browser OAuth 2.1 with PKCE and passkey sign-in (requesting only balances:read, with no API key required), displaying Cash and Trading vault holdings, USD borrowed balance deducted from net equity, anonymous DefiLlama quotes and five-range price charts, and explicit partial-coverage reporting."
+        ],
+        "zh-Hans": [
+          "在 macOS 端新增只读 ether.fi Cash 支持，通过浏览器 OAuth 2.1 + PKCE 与通行密钥登录接入（仅申请 balances:read 权限，无需 API Key），展示 Cash 与 Trading 金库持仓、从净权益中扣减的 USD 借款负债、匿名 DefiLlama 报价与 5 周期价格走势图，以及明确的部分覆盖提示。"
+        ],
+        "zh-Hant": [
+          "於 macOS 端新增唯讀 ether.fi Cash 支援，透過瀏覽器 OAuth 2.1 + PKCE 與通行密鑰登入接入（僅申請 balances:read 權限，無需 API Key），呈現 Cash 與 Trading 金庫持倉、自淨權益中扣減的 USD 借款負債、匿名 DefiLlama 報價與 5 週期價格走勢圖，以及明確的部分覆蓋提示。"
+        ],
+        "ko": [
+          "macOS에서 브라우저 OAuth 2.1 + PKCE 및 패스키 로그인으로 연동하는 읽기 전용 ether.fi Cash 지원을 추가했습니다(API 키 없이 balances:read 권한만 요청). Cash 및 Trading 볼트 보유 자산, 순자산에서 차감되는 USD 대출 잔액, 익명 DefiLlama 시세 및 5개 구간 가격 차트, 그리고 명확한 부분 포함 표시를 제공합니다."
+        ],
+        "ru": [
+          "В macOS добавлена поддержка ether.fi Cash в режиме только чтения через OAuth 2.1 с PKCE и вход по ключу доступа (passkey) в браузере (запрашивается только balances:read, API-ключ не требуется): отображаются активы хранилищ Cash и Trading, сумма займа в USD с вычетом из чистого капитала, анонимные котировки и 5-периодные графики цен DefiLlama, а также явное указание частичного охвата."
+        ],
+        "pt-BR": [
+          "Adicionamos suporte somente leitura ao ether.fi Cash no macOS via OAuth 2.1 com PKCE e login com chave de acesso (passkey) no navegador (solicitando apenas balances:read, sem exigir chave de API), exibindo os saldos dos cofres Cash e Trading, o saldo emprestado em USD deduzido do patrimônio líquido, cotações anônimas da DefiLlama com gráficos de preços de 5 períodos e indicação explícita de cobertura parcial."
+        ],
+        "tr": [
+          "macOS’ta tarayıcı üzerinden OAuth 2.1 + PKCE ve geçiş anahtarı (passkey) ile giriş yapılabilen salt okunur ether.fi Cash desteği eklendi (API anahtarı gerekmeden yalnızca balances:read izni istenir); Cash ve Trading kasa varlıklarını, net özkaynaktan düşülen USD borç bakiyesini, anonim DefiLlama fiyatlarını ve 5 dönemlik fiyat grafiklerini, ayrıca açık kısmi kapsam bildirimini gösterir."
+        ],
+        "ja": [
+          "macOS でブラウザーの OAuth 2.1 + PKCE とパスキーによるサインインに対応した読み取り専用の ether.fi Cash サポートを追加しました（API キー不要で balances:read のみを要求）。Cash および Trading ボールトの保有資産、純資産から差し引かれる USD 借入額、匿名 DefiLlama による価格と 5 期間価格チャート、および明確な部分カバレッジ表示に対応します。"
+        ],
+        "de": [
+          "Schreibgeschützte Unterstützung für ether.fi Cash unter macOS per Browser-OAuth 2.1 mit PKCE und Passkey-Anmeldung hinzugefügt (fordert ohne API-Schlüssel ausschließlich balances:read an) – mit Anzeige der Cash- und Trading-Vault-Bestände, vom Nettovermögen abgezogenem USD-Kreditsaldo, anonymen DefiLlama-Kursen samt 5-Zeiträume-Kursdiagrammen sowie expliziter Kennzeichnung bei Teilabdeckung."
+        ],
+        "fr": [
+          "Ajout sur macOS de la prise en charge en lecture seule d’ether.fi Cash via OAuth 2.1 avec PKCE dans le navigateur et connexion par clé d’accès (passkey), en demandant uniquement balances:read et sans clé API, avec affichage des avoirs des coffres Cash et Trading, du solde emprunté en USD déduit de l’actif net, des cotations anonymes DefiLlama avec graphiques de prix sur 5 périodes et d’une indication explicite de couverture partielle."
+        ],
+        "es": [
+          "Se añadió compatibilidad de solo lectura con ether.fi Cash en macOS mediante OAuth 2.1 con PKCE en el navegador e inicio de sesión con llave de acceso (passkey), solicitando únicamente balances:read y sin requerir clave API; muestra las tenencias de las bóvedas Cash y Trading, el saldo prestado en USD deducido del patrimonio neto, cotizaciones anónimas de DefiLlama con gráficos de precios de 5 periodos y aviso explícito de cobertura parcial."
+        ]
+      }
+    },
+    {
+      "type": "improved",
+      "items": {
+        "en": [
+          "Unified wallet, contract, and vault address displays across Settings and asset details with consistent middle truncation, an immediate Liquid Glass hover tooltip showing the full address, and one-click copying with confirmation while keeping the address visible."
+        ],
+        "zh-Hans": [
+          "统一设置与资产详情中的钱包、合约及金库地址展示：采用一致的中间省略格式，鼠标悬停时即刻弹出 Liquid Glass 提示气泡显示完整地址，并支持一键复制与确认反馈，同时保持原地址可见。"
+        ],
+        "zh-Hant": [
+          "統一設定與資產詳情中的錢包、合約及金庫地址顯示：採用一致的中間省略格式，游標停留時即刻顯示完整地址的 Liquid Glass 提示氣泡，並支援一鍵複製與確認回饋，同時維持原地址可見。"
+        ],
+        "ko": [
+          "설정과 자산 상세 화면 전반의 지갑, 컨트랙트, 볼트 주소 표시를 통일해 일관된 중간 생략 형식을 적용하고, 마우스를 올리면 전체 주소를 즉시 보여 주는 Liquid Glass 호버 툴팁과 주소를 계속 표시한 채 확인 피드백을 제공하는 원클릭 복사 기능을 추가했습니다."
+        ],
+        "ru": [
+          "Унифицировано отображение адресов кошельков, контрактов и хранилищ в «Настройках» и деталях активов: применяется единообразное усечение по центру, мгновенная всплывающая подсказка Liquid Glass при наведении с полным адресом и копирование в один клик с подтверждением, не скрывающее сам адрес."
+        ],
+        "pt-BR": [
+          "Unificamos a exibição de endereços de carteira, contrato e cofre em Ajustes e nos detalhes de ativos com truncamento central consistente, dica instantânea em Liquid Glass ao passar o cursor exibindo o endereço completo e cópia em um clique com confirmação mantendo o endereço visível."
+        ],
+        "tr": [
+          "Ayarlar ve varlık ayrıntılarındaki cüzdan, sözleşme ve kasa adresi görünümleri tutarlı orta kısaltma, üzerine gelindiğinde tam adresi anında gösteren Liquid Glass ipucu ve adresi görünür tutarak onay geri bildirimiyle tek tıkla kopyalama özellikleriyle birleştirildi."
+        ],
+        "ja": [
+          "設定画面と資産詳細におけるウォレット・コントラクト・ボールトの各アドレス表示を統一し、一貫した中央省略、ポインタを合わせるとフルアドレスを即座に表示する Liquid Glass のホバーツールチップ、およびアドレスを表示したまま確認フィードバック付きでワンクリックコピーできる操作に対応しました。"
+        ],
+        "de": [
+          "Die Darstellung von Wallet-, Vertrags- und Vault-Adressen in den Einstellungen und Vermögenswertdetails wurde vereinheitlicht – mit konsistenter Kürzung in der Mitte, einem sofortigen Liquid-Glass-Hover-Tooltip für die vollständige Adresse und Ein-Klick-Kopieren mit Bestätigung bei weiterhin sichtbarer Adresse."
+        ],
+        "fr": [
+          "Harmonisation de l’affichage des adresses de portefeuille, de contrat et de coffre dans Réglages et les détails d’actifs, avec troncature centrale cohérente, infobulle Liquid Glass instantanée au survol affichant l’adresse complète et copie en un clic avec confirmation tout en gardant l’adresse visible."
+        ],
+        "es": [
+          "Se unificó la visualización de direcciones de billetera, contrato y bóveda en Ajustes y en los detalles de activos con truncamiento central coherente, una descripción emergente instantánea en Liquid Glass al pasar el cursor que muestra la dirección completa y copia en un clic con confirmación manteniendo visible la dirección."
+        ]
+      }
+    }
+  ],
+  "artifact": {
+    "appName": "PositionBar.app",
+    "bundleIdentifier": "com.positionbar.app",
+    "version": "0.12.1",
+    "build": "1876",
+    "architectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "minimumSystemVersion": "26.0.0",
+    "teamID": "TX6HZR5RB7",
+    "entitlements": {
+      "com.apple.application-identifier": "TX6HZR5RB7.com.positionbar.app",
+      "com.apple.developer.team-identifier": "TX6HZR5RB7",
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.application-groups": [
+        "TX6HZR5RB7.com.positionbar.app.widgets"
+      ],
+      "com.apple.security.network.client": true,
+      "com.apple.security.network.server": true,
+      "com.apple.security.temporary-exception.mach-lookup.global-name": [
+        "com.positionbar.app-spks",
+        "com.positionbar.app-spki"
+      ],
+      "keychain-access-groups": [
+        "TX6HZR5RB7.com.positionbar.app"
+      ]
+    },
+    "developerIDVerified": true,
+    "sparkleEmbedded": true,
+    "sparkleFeedURL": "https://positionbar.com/updates/macos/appcast.xml",
+    "sparklePublicEDKey": "VoAIW8gggrVrGAWdI0Zsvln6tOD9GHXQoHubQ+oG9KM=",
+    "notarizationStatus": "Accepted",
+    "stapled": true,
+    "gatekeeperVerified": true,
+    "name": "PositionBar-0.12.1-1876.dmg",
+    "url": "https://github.com/PositionBar/releases/releases/download/positionbar-0.12.1-1876/PositionBar-0.12.1-1876.dmg",
+    "sha256": "c76243677584027709787d1ec3d1d1b87584e7251b4c2295a26eaccc322544c3",
+    "length": 35658104
+  },
+  "appcast": "https://positionbar.com/updates/macos/appcast.xml",
+  "appcastSHA256": "14467b8f95c8f15ae16509815f3b659f6ca1211c8185529c5ad32ca24516d2cc",
+  "appcastLength": 4081,
+  "tapCommit": "0bf14696f9eef62ec57ae87a2ae59af44cf60b8f",
+  "releaseTarget": "a3d964940f29c685196c48f5a1d976b2232b8dbf"
+}
