@@ -1,0 +1,7 @@
+PositionBar 0.12.1
+
+Yeni
+- macOS’ta tarayıcı üzerinden OAuth 2.1 + PKCE ve geçiş anahtarı (passkey) ile giriş yapılabilen salt okunur ether.fi Cash desteği eklendi (API anahtarı gerekmeden yalnızca balances:read izni istenir); Cash ve Trading kasa varlıklarını, net özkaynaktan düşülen USD borç bakiyesini, anonim DefiLlama fiyatlarını ve 5 dönemlik fiyat grafiklerini, ayrıca açık kısmi kapsam bildirimini gösterir.
+
+İyileştirildi
+- Ayarlar ve varlık ayrıntılarındaki cüzdan, sözleşme ve kasa adresi görünümleri tutarlı orta kısaltma, üzerine gelindiğinde tam adresi anında gösteren Liquid Glass ipucu ve adresi görünür tutarak onay geri bildirimiyle tek tıkla kopyalama özellikleriyle birleştirildi.

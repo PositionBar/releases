@@ -1,0 +1,7 @@
+PositionBar 0.12.1
+
+新增
+- 在 macOS 端新增只读 ether.fi Cash 支持，通过浏览器 OAuth 2.1 + PKCE 与通行密钥登录接入（仅申请 balances:read 权限，无需 API Key），展示 Cash 与 Trading 金库持仓、从净权益中扣减的 USD 借款负债、匿名 DefiLlama 报价与 5 周期价格走势图，以及明确的部分覆盖提示。
+
+改进
+- 统一设置与资产详情中的钱包、合约及金库地址展示：采用一致的中间省略格式，鼠标悬停时即刻弹出 Liquid Glass 提示气泡显示完整地址，并支持一键复制与确认反馈，同时保持原地址可见。

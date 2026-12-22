@@ -1,0 +1,7 @@
+PositionBar 0.12.1
+
+Neu
+- Schreibgeschützte Unterstützung für ether.fi Cash unter macOS per Browser-OAuth 2.1 mit PKCE und Passkey-Anmeldung hinzugefügt (fordert ohne API-Schlüssel ausschließlich balances:read an) – mit Anzeige der Cash- und Trading-Vault-Bestände, vom Nettovermögen abgezogenem USD-Kreditsaldo, anonymen DefiLlama-Kursen samt 5-Zeiträume-Kursdiagrammen sowie expliziter Kennzeichnung bei Teilabdeckung.
+
+Verbessert
+- Die Darstellung von Wallet-, Vertrags- und Vault-Adressen in den Einstellungen und Vermögenswertdetails wurde vereinheitlicht – mit konsistenter Kürzung in der Mitte, einem sofortigen Liquid-Glass-Hover-Tooltip für die vollständige Adresse und Ein-Klick-Kopieren mit Bestätigung bei weiterhin sichtbarer Adresse.

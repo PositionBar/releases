@@ -1,0 +1,7 @@
+PositionBar 0.12.1
+
+Novedades
+- Se añadió compatibilidad de solo lectura con ether.fi Cash en macOS mediante OAuth 2.1 con PKCE en el navegador e inicio de sesión con llave de acceso (passkey), solicitando únicamente balances:read y sin requerir clave API; muestra las tenencias de las bóvedas Cash y Trading, el saldo prestado en USD deducido del patrimonio neto, cotizaciones anónimas de DefiLlama con gráficos de precios de 5 periodos y aviso explícito de cobertura parcial.
+
+Mejoras
+- Se unificó la visualización de direcciones de billetera, contrato y bóveda en Ajustes y en los detalles de activos con truncamiento central coherente, una descripción emergente instantánea en Liquid Glass al pasar el cursor que muestra la dirección completa y copia en un clic con confirmación manteniendo visible la dirección.

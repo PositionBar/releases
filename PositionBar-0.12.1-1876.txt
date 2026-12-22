@@ -1,0 +1,7 @@
+PositionBar 0.12.1
+
+New
+- Added read-only ether.fi Cash support on macOS via browser OAuth 2.1 with PKCE and passkey sign-in (requesting only balances:read, with no API key required), displaying Cash and Trading vault holdings, USD borrowed balance deducted from net equity, anonymous DefiLlama quotes and five-range price charts, and explicit partial-coverage reporting.
+
+Improved
+- Unified wallet, contract, and vault address displays across Settings and asset details with consistent middle truncation, an immediate Liquid Glass hover tooltip showing the full address, and one-click copying with confirmation while keeping the address visible.

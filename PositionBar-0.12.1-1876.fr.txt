@@ -1,0 +1,7 @@
+PositionBar 0.12.1
+
+Nouveautés
+- Ajout sur macOS de la prise en charge en lecture seule d’ether.fi Cash via OAuth 2.1 avec PKCE dans le navigateur et connexion par clé d’accès (passkey), en demandant uniquement balances:read et sans clé API, avec affichage des avoirs des coffres Cash et Trading, du solde emprunté en USD déduit de l’actif net, des cotations anonymes DefiLlama avec graphiques de prix sur 5 périodes et d’une indication explicite de couverture partielle.
+
+Améliorations
+- Harmonisation de l’affichage des adresses de portefeuille, de contrat et de coffre dans Réglages et les détails d’actifs, avec troncature centrale cohérente, infobulle Liquid Glass instantanée au survol affichant l’adresse complète et copie en un clic avec confirmation tout en gardant l’adresse visible.

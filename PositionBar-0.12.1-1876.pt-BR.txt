@@ -1,0 +1,7 @@
+PositionBar 0.12.1
+
+Novo
+- Adicionamos suporte somente leitura ao ether.fi Cash no macOS via OAuth 2.1 com PKCE e login com chave de acesso (passkey) no navegador (solicitando apenas balances:read, sem exigir chave de API), exibindo os saldos dos cofres Cash e Trading, o saldo emprestado em USD deduzido do patrimônio líquido, cotações anônimas da DefiLlama com gráficos de preços de 5 períodos e indicação explícita de cobertura parcial.
+
+Melhorado
+- Unificamos a exibição de endereços de carteira, contrato e cofre em Ajustes e nos detalhes de ativos com truncamento central consistente, dica instantânea em Liquid Glass ao passar o cursor exibindo o endereço completo e cópia em um clique com confirmação mantendo o endereço visível.
